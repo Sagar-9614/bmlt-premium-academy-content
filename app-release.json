@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "versionCode": 6,
-  "versionName": "2.4.0",
-  "apkUrl": "https://github.com/Sagar-9614/bmlt-premium-academy-content/releases/download/v2.4.0/bmlt-premium-academy-2.4.0.apk",
-  "sha256": "42a01ff781f7331330c5cb9b2ee51919f0df1f412274c9d38bba10fa975cb582",
+  "versionCode": 7,
+  "versionName": "2.4.1",
+  "apkUrl": "https://github.com/Sagar-9614/bmlt-premium-academy-content/releases/download/v2.4.1/bmlt-premium-academy-2.4.1.apk",
+  "sha256": "7f0915d05b79f2766a4e040a89dc60a4a652c229934fda730ef7299b68b160e4",
   "sizeBytes": 22062493,
-  "publishedAt": "2026-12-03T11:53:23Z",
-  "notes": "BMLT Premium Academy 2.4.0 adds in-app updates. Check Home or Settings, download the new version inside the app, and let Android install it after the checksum is verified. All 12 subjects, 83 chapters and 170 videos remain available offline."
+  "publishedAt": "2026-12-03T13:04:25Z",
+  "notes": "Student app 2.4.1 (versionCode 7).\n\nWhat's new\n- Google sign-in failures are now explained correctly. When \"Continue with Google\" cannot start, the app says whether the phone has no Google account or this build's signing fingerprint is not registered in Firebase, opens Android's account settings in one tap, and shows the exact SHA-1 with a Copy button so the owner can register it.\n- Email and password sign-in is unchanged and works without a Google account.\n- In-app updates, offline content and everything else are unchanged: all 12 subjects, 83 chapters and 170 videos remain available offline, and the bundled curriculum is the permanent fallback.\n\nInstall\n- Upgrades 2.4.0 and 2.3.0 in place (same signing certificate).\n- Users on 2.4.0 or newer can also install this release from the in-app update card.\n- Android may ask once to allow installs from BMLT Premium Academy.\n- The owner admin APK is not part of this release and is never published here.\n\nSHA-256\n7f0915d05b79f2766a4e040a89dc60a4a652c229934fda730ef7299b68b160e4"
 }
