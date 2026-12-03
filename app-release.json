@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "versionCode": 6,
+  "versionName": "2.4.0",
+  "apkUrl": "https://github.com/Sagar-9614/bmlt-premium-academy-content/releases/download/v2.4.0/bmlt-premium-academy-2.4.0.apk",
+  "sha256": "42a01ff781f7331330c5cb9b2ee51919f0df1f412274c9d38bba10fa975cb582",
+  "sizeBytes": 22062493,
+  "publishedAt": "2026-12-03T11:53:23Z",
+  "notes": "BMLT Premium Academy 2.4.0 adds in-app updates. Check Home or Settings, download the new version inside the app, and let Android install it after the checksum is verified. All 12 subjects, 83 chapters and 170 videos remain available offline."
+}
