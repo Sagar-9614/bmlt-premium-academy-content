@@ -10,7 +10,9 @@ changes.
 |---|---|
 | `curriculum.json` | The complete curriculum: 12 subjects, 83 chapters, lessons, MCQs, viva, practicals, 170 verified videos and mock exams. |
 | `version.json` | A small manifest the app checks on every launch: version, download URL, SHA-256 and size. |
+| `app-release.json` | Student APK manifest: latest versionCode, GitHub Release asset URL, SHA-256 and size. |
 | `.github/workflows/update-manifest.yml` | Rebuilds `version.json` automatically whenever `curriculum.json` changes. |
+| `.github/workflows/auto-merge-publish.yml` | Validates a short-lived `publish/…` branch from the admin app and merges it into `main`. |
 
 ## How the app updates
 
@@ -26,9 +28,11 @@ changes.
 
 ### From the BMLT Admin app (recommended)
 
-The owner-only admin app edits chapters and videos visually, bumps the
-`content_version`, commits `curriculum.json` to this repository and writes
-`version.json` in the same publish step. No computer is needed.
+The owner-only admin app edits chapters and videos visually and bumps the
+`content_version`. Publishing creates a short-lived `publish/…` branch with
+`curriculum.json` and `version.json` in one atomic commit. The
+`auto-merge-publish.yml` Action validates both files and merges the branch into
+`main`, then deletes the branch. No computer is needed.
 
 ### Directly on GitHub
 
@@ -40,6 +44,21 @@ The owner-only admin app edits chapters and videos visually, bumps the
 
 The version is compared numerically, so `2026.12.10` is newer than
 `2026.12.9`.
+
+## Student app releases
+
+Content updates do not need a new APK. When the student app itself changes:
+
+1. Raise `versionCode` and `versionName` in the Android project.
+2. Build and test the release APK.
+3. Publish it as a GitHub Release here and update `app-release.json` (the
+   maintainer script `tools/publish_student_release.sh` does both).
+4. On launch the app compares `versionCode`; a newer one shows an update card.
+   The student taps once, the APK is downloaded inside the app, its size and
+   SHA-256 are verified, and Android's installer opens.
+
+Only the student APK (`com.antigem.bmlt`) is attached to a public release.
+The owner admin APK (`com.antigem.bmlt.admin`) is never published here.
 
 ## Manual manifest rebuild
 
@@ -65,5 +84,7 @@ PY
   push, and the admin app uses a **fine-grained GitHub token** limited to this
   repository with `Contents: Read and write`.
 - The GitHub token is never placed in the student APK.
-- If the repository is renamed, the default URL in the app must be updated in a
+- The admin app never saves a Firebase session; opening it always requires the
+  owner's password, and the email must be verified.
+- If the repository is renamed, the default URLs in the app must be updated in a
   new build. Keeping this repository name stable is recommended.
