@@ -1,0 +1,209 @@
+{
+  "id": "m9-intro-lab-management",
+  "slug": "m9-intro-lab-management",
+  "title": "Introduction to Laboratory Management and Organisation",
+  "subtitle": "Running a diagnostic service",
+  "tier": "A",
+  "scope_label": "core",
+  "order": 1,
+  "estimated_minutes": 75,
+  "content_status": "expanded",
+  "version": 2,
+  "objectives": [
+    "Explain role of the laboratory manager",
+    "Explain laboratory organisation",
+    "Explain workflow and turnaround time",
+    "Explain policies and standard operating procedures",
+    "Explain communication and customer service"
+  ],
+  "bloom": {
+    "understand": [
+      "Role of the laboratory manager"
+    ],
+    "apply": [
+      "Laboratory organisation",
+      "Workflow and turnaround time",
+      "Policies and standard operating procedures"
+    ],
+    "evaluate": [
+      "Communication and customer service"
+    ]
+  },
+  "topics": [
+    {
+      "id": "m9-intro-lab-management-t1",
+      "slug": "role-of-the-laboratory-manager",
+      "title": "Role of the laboratory manager",
+      "tier": "A",
+      "bloom_level": "understand",
+      "summary": "Planning, organising, staffing, leading and controlling.",
+      "video_id": null
+    },
+    {
+      "id": "m9-intro-lab-management-t2",
+      "slug": "laboratory-organisation",
+      "title": "Laboratory organisation",
+      "tier": "A",
+      "bloom_level": "apply",
+      "summary": "Sections, reporting lines and interdisciplinary workflow.",
+      "video_id": null
+    },
+    {
+      "id": "m9-intro-lab-management-t3",
+      "slug": "workflow-and-turnaround-time",
+      "title": "Workflow and turnaround time",
+      "tier": "A",
+      "bloom_level": "apply",
+      "summary": "Specimen flow, bottlenecks and prioritisation.",
+      "video_id": null
+    },
+    {
+      "id": "m9-intro-lab-management-t4",
+      "slug": "policies-and-standard-operating-procedures",
+      "title": "Policies and standard operating procedures",
+      "tier": "A",
+      "bloom_level": "apply",
+      "summary": "Writing, approving and reviewing SOPs.",
+      "video_id": null
+    },
+    {
+      "id": "m9-intro-lab-management-t5",
+      "slug": "communication-and-customer-service",
+      "title": "Communication and customer service",
+      "tier": "A",
+      "bloom_level": "evaluate",
+      "summary": "Clinician liaison, complaint handling and reporting.",
+      "video_id": null
+    }
+  ],
+  "sections": {
+    "definitions": [
+      {
+        "term": "Laboratory management",
+        "definition": "Coordinated planning, organisation, staffing, leadership and control of laboratory resources to deliver accurate, timely and safe diagnostic services."
+      },
+      {
+        "term": "Turnaround time",
+        "definition": "Elapsed time between two defined points in the testing process, commonly specimen collection or receipt and release of the report."
+      },
+      {
+        "term": "Standard operating procedure",
+        "definition": "Controlled document that describes the approved method, responsibilities, materials, quality control and safety requirements for a specific task."
+      },
+      {
+        "term": "Policy",
+        "definition": "Statement of the laboratory's overall position, principle or requirement that guides decisions and procedures."
+      },
+      {
+        "term": "Quality indicator",
+        "definition": "Measurable characteristic used to monitor and evaluate the performance of a process or service against a defined target."
+      },
+      {
+        "term": "Service level agreement",
+        "definition": "Documented agreement between the laboratory and its users that defines expected services, turnaround times and responsibilities."
+      }
+    ],
+    "lab_principle": "",
+    "reagents": [],
+    "procedure": [],
+    "formulas": [],
+    "reference_ranges": [],
+    "clinical_significance": [],
+    "common_errors": [],
+    "quality_control": [],
+    "revision_notes": [
+      "This is an outline chapter. The verified scope is the 5 topics listed above.",
+      "Detailed theory, practical procedure and a full question bank are being authored.",
+      "Use the practice MCQ and viva questions to check recall before moving on.",
+      "A policy states what the laboratory requires, while a standard operating procedure describes exactly how a task is performed.",
+      "Turnaround time must be defined from stated start and end points, and STAT tests require separate targets.",
+      "Pre-analytical steps are a common source of delay and rejection, so specimen labelling, transport and accessioning should be monitored.",
+      "Critical results require documented notification with read-back of patient identifiers and the result."
+    ],
+    "theory": [
+      {
+        "heading": "Management functions and laboratory organisation",
+        "tier": "A",
+        "bloom_level": "understand",
+        "body": "Laboratory management is the process of planning, organising, staffing, leading and controlling resources to deliver a reliable diagnostic service. The laboratory director carries professional and legal responsibility for quality and clinical advice, while the manager coordinates daily operations and may delegate defined tasks. Planning defines the test menu, service hours, workload, budget and quality objectives. Organising groups work into sections such as haematology, biochemistry, microbiology and serology, with clear reporting lines and defined authority. Staffing ensures enough qualified people for the workload and skill mix. Leading includes communication, motivation, conflict resolution and change management. Controlling compares performance with plans through indicators such as turnaround time, error rates, cost per test and staff competency. Laboratory organisation should separate pre-analytical, analytical and post-analytical processes and define who may release results. Policies state the laboratory position, procedures describe how tasks are done, and work instructions support specific steps. In a hospital, the laboratory also interacts with clinical teams, infection control, procurement, information technology and biomedical engineering. Good management is visible in consistent practice, documented decisions, safe working conditions and timely, accurate reports rather than in titles alone.",
+        "source": "World Health Organization. Laboratory Quality Management System: Handbook."
+      },
+      {
+        "heading": "Workflow, turnaround time and SOPs",
+        "tier": "A",
+        "bloom_level": "apply",
+        "body": "Workflow describes the path of a specimen from request to report. It begins with clinical ordering and patient identification, continues through collection, labelling, transport, accessioning, analysis and verification, and ends with reporting and interpretation. Turnaround time is the interval between two defined points, usually collection to report or receipt to report, and the definition must be stated whenever it is monitored. STAT tests need separate targets and prioritisation. Bottlenecks are found by mapping each step, measuring waiting times and reviewing staffing, batching, equipment capacity and information flow. A standard operating procedure is a controlled document that states purpose, scope, responsibilities, materials, procedure, quality control, safety, references and revision history. It must reflect actual practice, be approved by authorised staff, be available at the bench and be reviewed at planned intervals or after a significant change. Training records should show that staff have read and been assessed on the current version. Pre-analytical errors such as mislabelled tubes, insufficient volume and delayed transport are common causes of poor turnaround and rejected samples. Monitoring rejection rates, rerun rates and critical value notification closes the loop between workflow design and patient care.",
+        "source": "International Organization for Standardization. ISO 15189:2022 Medical Laboratories."
+      },
+      {
+        "heading": "Communication, critical results and customer service",
+        "tier": "B",
+        "bloom_level": "evaluate",
+        "body": "Communication turns laboratory data into clinical action. The laboratory should define how critical results are telephoned, to whom, within what time, and how the call is documented. Read-back of the result and patient identifiers prevents transcription errors. Reports should be clear, unambiguous and include units, reference intervals, method-specific comments and interpretive advice where appropriate. Clinician liaison meetings, user surveys and complaint reviews identify problems that internal indicators miss. Complaints should be acknowledged, investigated, resolved and analysed for trends rather than dismissed. Customer service includes respectful interaction with patients, attention to privacy, reasonable explanation of collection procedures and timely response to queries. Service level agreements with clinical units can define expected turnaround, test menus and escalation pathways. Staff must also communicate across shifts through structured handover, especially for unfinished tests, instrument failures and pending critical results. Cultural and language differences affect understanding, so interpreters and plain language may be needed. Poor communication is a recurring root cause of laboratory incidents, and accreditation standards expect documented communication processes, confidentiality safeguards and evidence that concerns are acted upon.",
+        "source": "Clinical and Laboratory Standards Institute. Quality Management System documents."
+      }
+    ]
+  },
+  "mcqs": [
+    {
+      "id": "m9-intro-lab-management-q01",
+      "stem": "The primary responsibility of a laboratory manager is to:",
+      "options": [
+        "Maximise test volume at any cost",
+        "Ensure quality, safety and efficient service delivery",
+        "Perform every test personally",
+        "Purchase the cheapest reagents"
+      ],
+      "correct_index": 1,
+      "explanation": "Management balances quality, safety, timeliness and cost; volume alone is not a goal if accuracy or safety is compromised.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "difficulty": "easy",
+      "source_type": "practice_question",
+      "source_reference": ""
+    }
+  ],
+  "exam_questions": [
+    {
+      "id": "m9-intro-lab-management-e01",
+      "question": "Describe the main functions of a laboratory manager and explain why standard operating procedures are essential.",
+      "marks": 10,
+      "type": "long_answer",
+      "answer": "The manager plans services, organises workflow, manages staff and resources, leads quality improvement and controls performance. SOPs document the approved method, responsibilities, safety measures and acceptance criteria so that every staff member performs tests consistently and errors can be audited.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "source_type": "practice_question",
+      "source_reference": ""
+    }
+  ],
+  "viva": [
+    {
+      "id": "m9-intro-lab-management-v01",
+      "question": "What is the difference between a policy and an SOP?",
+      "answer": "A policy states the laboratory's overall position or requirement; an SOP describes exactly how a task is performed.",
+      "bloom_level": "understand",
+      "tier": "A"
+    },
+    {
+      "id": "m9-intro-lab-management-v02",
+      "question": "Why is turnaround time monitored?",
+      "answer": "It measures service responsiveness and helps identify workflow bottlenecks that affect clinical decisions.",
+      "bloom_level": "understand",
+      "tier": "A"
+    }
+  ],
+  "practicals": [],
+  "checklist": [
+    "Read each listed topic and write a one-line summary.",
+    "Define the key terms in your own words.",
+    "Attempt the practice MCQ and review the explanation.",
+    "Answer the viva questions aloud without looking at the model answers."
+  ],
+  "sources": [
+    "World Health Organization. Laboratory Quality Management System: Handbook.",
+    "International Organization for Standardization. ISO 15189: Medical Laboratories.",
+    "National Accreditation Board for Hospitals and Healthcare Providers. Laboratory Standards.",
+    "Burtis CA, Bruns DE. Tietz Fundamentals of Clinical Chemistry and Molecular Diagnostics."
+  ],
+  "subject_id": "mlaboratory_management"
+}

@@ -1,0 +1,211 @@
+{
+  "id": "m4-urine-microscopy",
+  "slug": "m4-urine-microscopy",
+  "title": "Urine Microscopy and Renal Disease",
+  "subtitle": "Cells, casts and crystals",
+  "tier": "A",
+  "scope_label": "core",
+  "order": 3,
+  "estimated_minutes": 75,
+  "content_status": "expanded",
+  "version": 2,
+  "objectives": [
+    "Explain microscopy technique",
+    "Explain cells and epithelial types",
+    "Explain casts",
+    "Explain crystals",
+    "Explain pattern recognition"
+  ],
+  "bloom": {
+    "understand": [
+      "Cells and epithelial types",
+      "Crystals"
+    ],
+    "apply": [
+      "Microscopy technique"
+    ],
+    "analyze": [
+      "Casts"
+    ],
+    "evaluate": [
+      "Pattern recognition"
+    ]
+  },
+  "topics": [
+    {
+      "id": "m4-urine-microscopy-t1",
+      "slug": "microscopy-technique",
+      "title": "Microscopy technique",
+      "tier": "A",
+      "bloom_level": "apply",
+      "summary": "Fresh sample, centrifuge speed, wet mount and phase contrast.",
+      "video_id": null
+    },
+    {
+      "id": "m4-urine-microscopy-t2",
+      "slug": "cells-and-epithelial-types",
+      "title": "Cells and epithelial types",
+      "tier": "A",
+      "bloom_level": "understand",
+      "summary": "RBC, WBC, squamous and transitional cells; dysmorphic red cells.",
+      "video_id": null
+    },
+    {
+      "id": "m4-urine-microscopy-t3",
+      "slug": "casts",
+      "title": "Casts",
+      "tier": "A",
+      "bloom_level": "analyze",
+      "summary": "Hyaline, granular, red cell, white cell and waxy casts and their significance.",
+      "video_id": null
+    },
+    {
+      "id": "m4-urine-microscopy-t4",
+      "slug": "crystals",
+      "title": "Crystals",
+      "tier": "A",
+      "bloom_level": "understand",
+      "summary": "Calcium oxalate, uric acid, phosphate, cystine and drug crystals.",
+      "video_id": null
+    },
+    {
+      "id": "m4-urine-microscopy-t5",
+      "slug": "pattern-recognition",
+      "title": "Pattern recognition",
+      "tier": "A",
+      "bloom_level": "evaluate",
+      "summary": "Glomerular, tubular, interstitial and lower urinary tract patterns.",
+      "video_id": null
+    }
+  ],
+  "sections": {
+    "definitions": [
+      {
+        "term": "Cast",
+        "definition": "A cylindrical structure formed in a renal tubule from precipitated Tamm-Horsfall mucoprotein and trapped cells or debris."
+      },
+      {
+        "term": "Red cell cast",
+        "definition": "A cast containing red blood cells, indicating bleeding within the nephron and strongly suggesting glomerular disease."
+      },
+      {
+        "term": "Dysmorphic red cell",
+        "definition": "A urinary red cell with an irregular or distorted membrane, typical of passage through the glomerulus."
+      },
+      {
+        "term": "Acanthocyte",
+        "definition": "A dysmorphic urinary red cell with a ring-shaped body and vesicle-like protrusions, associated with glomerular bleeding."
+      },
+      {
+        "term": "Renal tubular epithelial cell",
+        "definition": "An epithelial cell shed from the renal tubule, indicating tubular injury when numerous or seen in casts."
+      },
+      {
+        "term": "Crystal",
+        "definition": "A solid aggregate of urine solutes that forms when concentration, pH or temperature favours precipitation."
+      }
+    ],
+    "lab_principle": "",
+    "reagents": [],
+    "procedure": [],
+    "formulas": [],
+    "reference_ranges": [],
+    "clinical_significance": [],
+    "common_errors": [],
+    "quality_control": [],
+    "revision_notes": [
+      "This is an outline chapter. The verified scope is the 5 topics listed above.",
+      "Detailed theory, practical procedure and a full question bank are being authored.",
+      "Use the practice MCQ and viva questions to check recall before moving on.",
+      "Centrifuge about 10 mL of urine at 400 g for 5 minutes and resuspend the sediment in the residual drop.",
+      "Red cell casts localise bleeding to the glomerulus; isomorphic red cells alone do not.",
+      "Hyaline casts can be normal, especially in concentrated urine after exercise or fever.",
+      "Calcium oxalate monohydrate crystals are associated with ethylene glycol poisoning."
+    ],
+    "theory": [
+      {
+        "heading": "Standardised wet-mount microscopy",
+        "tier": "A",
+        "bloom_level": "apply",
+        "body": "Microscopy is performed on a fresh, well-mixed midstream specimen, because cells and casts lyse in dilute or alkaline urine and crystals may dissolve or precipitate on standing. A standard volume, commonly about ten millilitres, is centrifuged at approximately 400 g for five minutes; the supernatant is decanted, leaving a small residual volume in which the sediment is resuspended. A drop is placed on a clean slide, covered, and examined first at low power to assess cellularity and then at high power for detailed morphology. Phase-contrast microscopy improves contrast for hyaline casts and red cell ghosts, while polarised light identifies crystals such as urate and calcium oxalate. The number of formed elements is usually reported per high-power field, but this is semiquantitative because volume, centrifugation and resuspension all influence the count. Examining at least ten fields reduces sampling error. The slide should not dry out, and the microscope should be adjusted for low light because unstained elements are translucent. A separate uncentrifuged drop is useful when casts are suspected to have been damaged by centrifugation, and a cytocentrifuge preparation can concentrate cells for a differential count. Standard operating procedure must specify the volume, speed, time and reporting format so that serial results remain comparable.",
+        "source": "CLSI Urinalysis and Body Fluids; Henry's Clinical Diagnosis and Management by Laboratory Methods"
+      },
+      {
+        "heading": "Cells, casts and crystals",
+        "tier": "A",
+        "bloom_level": "analyze",
+        "body": "Red cells are normally few. Isomorphic red cells are uniform and biconcave and suggest bleeding from the lower urinary tract; dysmorphic red cells with irregular membranes, and acanthocytes with ring-shaped bodies and knobby protrusions, suggest glomerular bleeding. Red cell casts are the strongest evidence of glomerulonephritis because they form within tubules. White cells are mostly neutrophils; their presence indicates inflammation or infection, and white cell casts point to pyelonephritis or interstitial nephritis. Eosinophils may appear in drug-induced interstitial nephritis. Squamous epithelial cells indicate contamination from the genital tract, transitional cells come from the urinary tract, and renal tubular epithelial cells indicate tubular injury. Casts are cylindrical structures formed from Tamm-Horsfall mucoprotein in the distal tubule. Hyaline casts occur in normal concentrated urine and after exercise or fever. Granular casts reflect tubular cell breakdown, waxy casts suggest chronic stasis, broad casts indicate chronic renal failure, and fatty casts occur in nephrotic syndrome. Crystals vary with pH: calcium oxalate may be envelope-shaped or dumbbell-shaped, uric acid forms coloured plates, triple phosphate forms coffin lids in alkaline urine, and cystine forms hexagons in cystinuria. Drug crystals and artefacts such as starch or oil droplets must not be mistaken for pathology.",
+        "source": "Henry's Clinical Diagnosis and Management by Laboratory Methods; CLSI Urinalysis and Body Fluids"
+      },
+      {
+        "heading": "Patterns, artefacts and quality control",
+        "tier": "B",
+        "bloom_level": "evaluate",
+        "body": "Patterns are more useful than isolated findings. A glomerular pattern combines dysmorphic red cells, red cell casts and proteinuria, and warrants urgent clinical assessment. A tubular pattern shows renal tubular epithelial cells, granular or epithelial casts and dilute urine, as in acute tubular necrosis. An interstitial pattern shows white cells, white cell casts and sometimes bacteria, suggesting pyelonephritis or interstitial nephritis. A lower urinary tract pattern shows isomorphic red cells, squamous epithelial cells and few casts, often with bacteria and white cells in cystitis. Contamination is likely when squamous cells, mucus and mixed bacteria dominate without pyuria. A traumatic tap or vigorous catheterisation can produce red cells without renal disease, and menstrual blood can mimic haematuria. Amorphous urates produce a pinkish precipitate that dissolves on warming; amorphous phosphates dissolve on acidification; starch granules show a Maltese cross under polarised light; air bubbles and fibres are common artefacts. Quality control includes a calibrated microscope, a standardised counting procedure, a documented reporting scheme and correlation with dipstick chemistry. Positive and negative control slides or a reference atlas help maintain observer competence. A normal microscopy result does not exclude renal disease, and an abnormal result should be interpreted with protein, creatinine, culture and clinical context.",
+        "source": "CLSI Urinalysis and Body Fluids; Henry's Clinical Diagnosis and Management by Laboratory Methods"
+      }
+    ]
+  },
+  "mcqs": [
+    {
+      "id": "m4-urine-microscopy-q01",
+      "stem": "Red cell casts in urine most strongly suggest:",
+      "options": [
+        "Lower urinary tract infection",
+        "Glomerulonephritis",
+        "Renal stone",
+        "Contamination"
+      ],
+      "correct_index": 1,
+      "explanation": "Red cell casts form within renal tubules and indicate glomerular bleeding; isolated red cells without casts are less specific.",
+      "bloom_level": "analyze",
+      "tier": "A",
+      "difficulty": "medium",
+      "source_type": "practice_question",
+      "source_reference": ""
+    }
+  ],
+  "exam_questions": [
+    {
+      "id": "m4-urine-microscopy-e01",
+      "question": "Describe the urinary microscopic findings that help distinguish glomerular from lower urinary tract bleeding.",
+      "marks": 10,
+      "type": "long_answer",
+      "answer": "Glomerular bleeding typically shows dysmorphic red cells, red cell casts, proteinuria and sometimes acanthocytes. Lower urinary tract bleeding shows isomorphic red cells, clots and few casts, often with white cells and bacteria in infection. Casts are the most useful marker of a renal origin.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "source_type": "practice_question",
+      "source_reference": ""
+    }
+  ],
+  "viva": [
+    {
+      "id": "m4-urine-microscopy-v01",
+      "question": "What is a hyaline cast?",
+      "answer": "A proteinaceous cast of the renal tubule, seen in normal concentrated urine and in febrile or exercise-related states.",
+      "bloom_level": "understand",
+      "tier": "A"
+    },
+    {
+      "id": "m4-urine-microscopy-v02",
+      "question": "Which crystal is associated with ethylene glycol poisoning?",
+      "answer": "Calcium oxalate, particularly the monohydrate envelope or dumbbell forms.",
+      "bloom_level": "understand",
+      "tier": "A"
+    }
+  ],
+  "practicals": [],
+  "checklist": [
+    "Read each listed topic and write a one-line summary.",
+    "Define the key terms in your own words.",
+    "Attempt the practice MCQ and review the explanation.",
+    "Answer the viva questions aloud without looking at the model answers."
+  ],
+  "sources": [
+    "Henry JB. Clinical Diagnosis and Management by Laboratory Methods. Elsevier.",
+    "World Health Organization. Manual of Basic Techniques for a Health Laboratory. 2nd ed.",
+    "Clinical and Laboratory Standards Institute. Urinalysis and Body Fluids.",
+    "World Health Organization. WHO Laboratory Manual for the Examination and Processing of Human Semen. 6th ed."
+  ],
+  "subject_id": "mclinical_pathology"
+}

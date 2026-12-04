@@ -1,0 +1,322 @@
+[
+  {
+    "id": "video-X_XWM2hhq4Y-m7-blood-components",
+    "youtube_id": "X_XWM2hhq4Y",
+    "url": "https://www.youtube.com/watch?v=X_XWM2hhq4Y",
+    "title": "Blood Products - Fresh Frozen Plasma (FFP), Packed RBCs (pRBC), Cryoprecipitate, and more - Hemato",
+    "channel": "Medicosis Perfectionalis",
+    "duration_seconds": 833,
+    "language": "English",
+    "difficulty": "beginner",
+    "topic": "Blood Components and Component Therapy",
+    "objectives": [],
+    "verified_at": "2026-12-02",
+    "verification_source": "YouTube oEmbed + watch page (title, channel, duration) on 2026-12-02",
+    "chapter_ids": [
+      "m7-blood-components"
+    ],
+    "chapter_id": "m7-blood-components",
+    "view_count": 206399,
+    "relevance_note": "Explains packed red cells, FFP, platelets and cryoprecipitate and when each component is used."
+  },
+  {
+    "id": "video-YrrLAlOzgHY-m7-collection-processing",
+    "youtube_id": "YrrLAlOzgHY",
+    "url": "https://www.youtube.com/watch?v=YrrLAlOzgHY",
+    "title": "Blood Products Collection Processing & Storage of Whole Human Blood-(English)-Biotech. B.Pharm 6 Sem",
+    "channel": "MS Science Academy",
+    "duration_seconds": 2036,
+    "language": "English",
+    "difficulty": "intermediate",
+    "topic": "Blood Collection, Processing and Storage",
+    "objectives": [],
+    "verified_at": "2026-12-02",
+    "verification_source": "YouTube oEmbed + watch page (title, channel, duration) on 2026-12-02",
+    "chapter_ids": [
+      "m7-collection-processing"
+    ],
+    "chapter_id": "m7-collection-processing",
+    "view_count": 10684,
+    "relevance_note": "Lecture on whole-blood collection, component separation, storage and transport in the blood bank."
+  },
+  {
+    "id": "video-g-61CDnGXrY-m7-transfusion-reactions",
+    "youtube_id": "g-61CDnGXrY",
+    "url": "https://www.youtube.com/watch?v=g-61CDnGXrY",
+    "title": "Blood Transfusion Reactions",
+    "channel": "Dirty Medicine",
+    "duration_seconds": 567,
+    "language": "English",
+    "difficulty": "beginner",
+    "topic": "Transfusion Reactions and Haemovigilance",
+    "objectives": [],
+    "verified_at": "2026-12-02",
+    "verification_source": "YouTube oEmbed + watch page (title, channel, duration) on 2026-12-02",
+    "chapter_ids": [
+      "m7-transfusion-reactions"
+    ],
+    "chapter_id": "m7-transfusion-reactions",
+    "view_count": 558496,
+    "relevance_note": "Reviews acute and delayed transfusion reactions, their mechanisms and immediate management."
+  },
+  {
+    "id": "video-nP-HQPZ8-0I-m7-abo-rh",
+    "youtube_id": "nP-HQPZ8-0I",
+    "url": "https://www.youtube.com/watch?v=nP-HQPZ8-0I",
+    "title": "Blood Types (ABO and Rh) - Antigens and Antibodies",
+    "channel": "Siebert Science",
+    "duration_seconds": 601,
+    "language": "English",
+    "difficulty": "beginner",
+    "topic": "ABO and Rh Blood Group Systems",
+    "objectives": [],
+    "verified_at": "2026-12-02",
+    "verification_source": "YouTube oEmbed + watch page (title, channel, duration) on 2026-12-02",
+    "chapter_ids": [
+      "m7-abo-rh"
+    ],
+    "chapter_id": "m7-abo-rh",
+    "view_count": 486860,
+    "relevance_note": "Clear explanation of ABO and Rh antigens, antibodies and compatible blood types."
+  },
+  {
+    "id": "video-XUzIw8Mgy4s-m7-blood-bank-qc",
+    "youtube_id": "XUzIw8Mgy4s",
+    "url": "https://www.youtube.com/watch?v=XUzIw8Mgy4s",
+    "title": "Quality Management | Blood Banking",
+    "channel": "Data Driven Management",
+    "duration_seconds": 1533,
+    "language": "English",
+    "difficulty": "beginner",
+    "topic": "Quality Management and Regulatory Standards in Blood Banking",
+    "objectives": [],
+    "verified_at": "2026-12-02",
+    "verification_source": "YouTube oEmbed + watch page (title, channel, duration) on 2026-12-02",
+    "chapter_ids": [
+      "m7-blood-bank-qc"
+    ],
+    "chapter_id": "m7-blood-bank-qc",
+    "view_count": 7491,
+    "relevance_note": "Lecture on quality-control methods and quality management practices in the blood bank."
+  },
+  {
+    "id": "video-VkDa32WGtFc-m7-crossmatch",
+    "youtube_id": "VkDa32WGtFc",
+    "url": "https://www.youtube.com/watch?v=VkDa32WGtFc",
+    "title": "Blood Bank - Crossmatch",
+    "channel": "Patrick Tracy",
+    "duration_seconds": 562,
+    "language": "English",
+    "difficulty": "beginner",
+    "topic": "Crossmatching and Compatibility Testing",
+    "objectives": [],
+    "verified_at": "2026-12-02",
+    "verification_source": "YouTube oEmbed + watch page (title, channel, duration) on 2026-12-02",
+    "chapter_ids": [
+      "m7-crossmatch"
+    ],
+    "chapter_id": "m7-crossmatch",
+    "view_count": 407372,
+    "relevance_note": "Demonstrates the blood-bank crossmatch procedure and the basis of compatibility testing."
+  },
+  {
+    "id": "video-otspGeTXqe0-m7-donor-selection",
+    "youtube_id": "otspGeTXqe0",
+    "url": "https://www.youtube.com/watch?v=otspGeTXqe0",
+    "title": "Who Can Donate Blood? Eligibility Requirements Explained | Interview with Dr. Courtney Lawrence",
+    "channel": "American Red Cross",
+    "duration_seconds": 447,
+    "language": "English",
+    "difficulty": "beginner",
+    "topic": "Introduction to Blood Banking and Donor Selection",
+    "objectives": [],
+    "verified_at": "2026-12-02",
+    "verification_source": "YouTube oEmbed + watch page (title, channel, duration) on 2026-12-02",
+    "chapter_ids": [
+      "m7-donor-selection"
+    ],
+    "chapter_id": "m7-donor-selection",
+    "view_count": 2721,
+    "relevance_note": "American Red Cross physician explains donor eligibility criteria, health screening and common deferral reasons."
+  },
+  {
+    "id": "video-xtLtX-M3NbA-m7-collection-processing",
+    "youtube_id": "xtLtX-M3NbA",
+    "url": "https://www.youtube.com/watch?v=xtLtX-M3NbA",
+    "title": "Blood Products Collection Processing & Storage of Whole Human Blood-(Hindi)-Biotech. B. Pharm 6 Sem",
+    "channel": "MS Science Academy",
+    "duration_seconds": 2189,
+    "language": "Hindi",
+    "difficulty": "beginner",
+    "topic": "Blood Collection, Processing and Storage",
+    "objectives": [],
+    "verified_at": "2026-12-02",
+    "verification_source": "YouTube oEmbed + watch page (title, channel, duration) on 2026-12-02",
+    "chapter_ids": [
+      "m7-collection-processing"
+    ],
+    "chapter_id": "m7-collection-processing",
+    "view_count": 32766,
+    "relevance_note": "Covers collection, processing and storage of whole blood and its components."
+  },
+  {
+    "id": "video-HrwL6svkELI-m7-blood-components",
+    "youtube_id": "HrwL6svkELI",
+    "url": "https://www.youtube.com/watch?v=HrwL6svkELI",
+    "title": "Blood Banking : PRBCs | Platelets | FFP | Cryoprecipitate | In Hindi",
+    "channel": "Mednurture",
+    "duration_seconds": 1019,
+    "language": "Hindi",
+    "difficulty": "beginner",
+    "topic": "Blood Components and Component Therapy",
+    "objectives": [],
+    "verified_at": "2026-12-02",
+    "verification_source": "YouTube oEmbed + watch page (title, channel, duration) on 2026-12-02",
+    "chapter_ids": [
+      "m7-blood-components"
+    ],
+    "chapter_id": "m7-blood-components",
+    "view_count": 114424,
+    "relevance_note": "Reviews PRBC, platelet, FFP and cryoprecipitate preparation and indications."
+  },
+  {
+    "id": "video-Jkp6wAHGqOc-m7-other-blood-groups",
+    "youtube_id": "Jkp6wAHGqOc",
+    "url": "https://www.youtube.com/watch?v=Jkp6wAHGqOc",
+    "title": "Duffy Blood Group System | Blood Groups | duffy antigens | duffy blood group genetics",
+    "channel": "ZAIUA MED",
+    "duration_seconds": 1106,
+    "language": "Hindi",
+    "difficulty": "intermediate",
+    "topic": "Other Blood Group Systems and Antibody Screening",
+    "objectives": [],
+    "verified_at": "2026-12-02",
+    "verification_source": "YouTube oEmbed + watch page (title, channel, duration) on 2026-12-02",
+    "chapter_ids": [
+      "m7-other-blood-groups"
+    ],
+    "chapter_id": "m7-other-blood-groups",
+    "view_count": 8529,
+    "relevance_note": "Details the Duffy blood group system, a clinically important minor antigen."
+  },
+  {
+    "id": "video-CzeYynJJmwY-m7-blood-bank-qc",
+    "youtube_id": "CzeYynJJmwY",
+    "url": "https://www.youtube.com/watch?v=CzeYynJJmwY",
+    "title": "Quality Control of Blood Bank | Quality Control | Quality Control in Blood Bank | Laboratory",
+    "channel": "All Medical Lecture By Amit",
+    "duration_seconds": 370,
+    "language": "Hindi",
+    "difficulty": "beginner",
+    "topic": "Quality Management and Regulatory Standards in Blood Banking",
+    "objectives": [],
+    "verified_at": "2026-12-02",
+    "verification_source": "YouTube oEmbed + watch page (title, channel, duration) on 2026-12-02",
+    "chapter_ids": [
+      "m7-blood-bank-qc"
+    ],
+    "chapter_id": "m7-blood-bank-qc",
+    "view_count": 6526,
+    "relevance_note": "Outlines quality control checks for blood bank reagents, components and records."
+  },
+  {
+    "id": "video-jl4KwjTvJPw-m7-donor-selection",
+    "youtube_id": "jl4KwjTvJPw",
+    "url": "https://www.youtube.com/watch?v=jl4KwjTvJPw",
+    "title": "Blood Donor Selection and blood donor referral | Blood Bank 01",
+    "channel": "Lab Tech Adda Dinesh Sir",
+    "duration_seconds": 1427,
+    "language": "Hindi",
+    "difficulty": "beginner",
+    "topic": "Introduction to Blood Banking and Donor Selection",
+    "objectives": [],
+    "verified_at": "2026-12-02",
+    "verification_source": "YouTube oEmbed + watch page (title, channel, duration) on 2026-12-02",
+    "chapter_ids": [
+      "m7-donor-selection"
+    ],
+    "chapter_id": "m7-donor-selection",
+    "view_count": 5533,
+    "relevance_note": "Covers donor eligibility, medical history, examination and deferral criteria."
+  },
+  {
+    "id": "video-4G9ZXFfLpQM-m7-abo-rh",
+    "youtube_id": "4G9ZXFfLpQM",
+    "url": "https://www.youtube.com/watch?v=4G9ZXFfLpQM",
+    "title": "Blood Group | RH-factor (+ve/-ve) in Hindi",
+    "channel": "Khan GS Research Centre",
+    "duration_seconds": 1274,
+    "language": "Hindi",
+    "difficulty": "beginner",
+    "topic": "ABO and Rh Blood Group Systems",
+    "objectives": [],
+    "verified_at": "2026-12-02",
+    "verification_source": "YouTube oEmbed + watch page (title, channel, duration) on 2026-12-02",
+    "chapter_ids": [
+      "m7-abo-rh"
+    ],
+    "chapter_id": "m7-abo-rh",
+    "view_count": 6605323,
+    "relevance_note": "Explains ABO groups, Rh factor, donor-recipient compatibility and Landsteiner's rule."
+  },
+  {
+    "id": "video-uBQ6NquRPKU-m7-transfusion-reactions",
+    "youtube_id": "uBQ6NquRPKU",
+    "url": "https://www.youtube.com/watch?v=uBQ6NquRPKU",
+    "title": "Blood Transfusion Reaction | Types of Blood Transfusion Reaction | Complication | Blood Bank | Hindi",
+    "channel": "Paramedical Vigyan",
+    "duration_seconds": 1191,
+    "language": "Hindi",
+    "difficulty": "beginner",
+    "topic": "Transfusion Reactions and Haemovigilance",
+    "objectives": [],
+    "verified_at": "2026-12-02",
+    "verification_source": "YouTube oEmbed + watch page (title, channel, duration) on 2026-12-02",
+    "chapter_ids": [
+      "m7-transfusion-reactions"
+    ],
+    "chapter_id": "m7-transfusion-reactions",
+    "view_count": 15613,
+    "relevance_note": "Covers types, signs, investigation and management of transfusion reactions."
+  },
+  {
+    "id": "video-BvtRvMvDzVQ-m7-crossmatch",
+    "youtube_id": "BvtRvMvDzVQ",
+    "url": "https://www.youtube.com/watch?v=BvtRvMvDzVQ",
+    "title": "Cross Match Test in blood bank | Technique of cross matching | cross matching blood procedure",
+    "channel": "MLT Education Point",
+    "duration_seconds": 580,
+    "language": "Hindi",
+    "difficulty": "beginner",
+    "topic": "Crossmatching and Compatibility Testing",
+    "objectives": [],
+    "verified_at": "2026-12-02",
+    "verification_source": "YouTube oEmbed + watch page (title, channel, duration) on 2026-12-02",
+    "chapter_ids": [
+      "m7-crossmatch"
+    ],
+    "chapter_id": "m7-crossmatch",
+    "view_count": 299349,
+    "relevance_note": "Explains major and minor crossmatching technique and compatibility testing."
+  },
+  {
+    "id": "video-Ez23YqAfe6w-m7-other-blood-groups",
+    "youtube_id": "Ez23YqAfe6w",
+    "url": "https://www.youtube.com/watch?v=Ez23YqAfe6w",
+    "title": "Blood Bank Lecture 7 Other Blood Groups",
+    "channel": "Dr. Kelli Hiller",
+    "duration_seconds": 2113,
+    "language": "English",
+    "difficulty": "intermediate",
+    "topic": "Other Blood Group Systems and Antibody Screening",
+    "objectives": [],
+    "verified_at": "2026-12-02",
+    "verification_source": "YouTube oEmbed + watch page (title, channel, duration) on 2026-12-02",
+    "chapter_ids": [
+      "m7-other-blood-groups"
+    ],
+    "chapter_id": "m7-other-blood-groups",
+    "view_count": 0,
+    "relevance_note": "Covers Kell, Kidd, Duffy, Lutheran, MNSs, P and Ii, the minor systems in this chapter."
+  }
+]

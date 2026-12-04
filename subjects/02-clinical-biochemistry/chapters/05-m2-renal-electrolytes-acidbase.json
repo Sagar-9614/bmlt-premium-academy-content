@@ -1,0 +1,226 @@
+{
+  "id": "m2-renal-electrolytes-acidbase",
+  "slug": "m2-renal-electrolytes-acidbase",
+  "title": "Renal Function, Electrolytes and Acid-Base Balance",
+  "subtitle": "Creatinine, sodium, potassium and the blood gas",
+  "tier": "A",
+  "scope_label": "core",
+  "order": 5,
+  "estimated_minutes": 95,
+  "content_status": "expanded",
+  "version": 2,
+  "objectives": [
+    "Explain creatinine and eGFR.",
+    "Explain urea and uric acid.",
+    "Explain sodium, potassium and chloride.",
+    "Explain anion gap and metabolic acidosis.",
+    "Explain blood gas analysis."
+  ],
+  "bloom": {
+    "understand": [
+      "Creatinine and eGFR"
+    ],
+    "apply": [
+      "Urea and uric acid"
+    ],
+    "analyze": [
+      "Sodium, potassium and chloride",
+      "Anion gap and metabolic acidosis"
+    ],
+    "evaluate": [
+      "Blood gas analysis"
+    ]
+  },
+  "topics": [
+    {
+      "id": "m2-renal-electrolytes-acidbase-t1",
+      "slug": "creatinine-and-egfr",
+      "title": "Creatinine and eGFR",
+      "tier": "A",
+      "bloom_level": "understand",
+      "summary": "Production, filtration, assays and limitations.",
+      "video_id": null
+    },
+    {
+      "id": "m2-renal-electrolytes-acidbase-t2",
+      "slug": "urea-and-uric-acid",
+      "title": "Urea and uric acid",
+      "tier": "A",
+      "bloom_level": "apply",
+      "summary": "Nitrogen metabolism and pre-renal versus renal patterns.",
+      "video_id": null
+    },
+    {
+      "id": "m2-renal-electrolytes-acidbase-t3",
+      "slug": "sodium-potassium-and-chloride",
+      "title": "Sodium, potassium and chloride",
+      "tier": "A",
+      "bloom_level": "analyze",
+      "summary": "Water balance, osmolality and electrolyte interpretation.",
+      "video_id": null
+    },
+    {
+      "id": "m2-renal-electrolytes-acidbase-t4",
+      "slug": "anion-gap-and-metabolic-acidosis",
+      "title": "Anion gap and metabolic acidosis",
+      "tier": "A",
+      "bloom_level": "analyze",
+      "summary": "Calculation, albumin correction and differential diagnosis.",
+      "video_id": null
+    },
+    {
+      "id": "m2-renal-electrolytes-acidbase-t5",
+      "slug": "blood-gas-analysis",
+      "title": "Blood gas analysis",
+      "tier": "A",
+      "bloom_level": "evaluate",
+      "summary": "pH, PaCO2, bicarbonate, compensation and oxygen status.",
+      "video_id": null
+    }
+  ],
+  "sections": {
+    "definitions": [
+      {
+        "term": "Estimated glomerular filtration rate",
+        "definition": "An estimate of glomerular filtration rate calculated from serum creatinine with age and sex, used for chronic kidney disease staging and drug dosing."
+      },
+      {
+        "term": "Anion gap",
+        "definition": "Sodium minus the sum of chloride and bicarbonate, an estimate of unmeasured anions; it is corrected for albumin."
+      },
+      {
+        "term": "Osmolality",
+        "definition": "The concentration of osmotically active particles per kilogram of solvent, measured by freezing-point depression or calculated from sodium, glucose and urea."
+      },
+      {
+        "term": "Pseudohyponatraemia",
+        "definition": "A falsely low sodium result caused by an increased plasma lipid or protein volume fraction when an indirect ion-selective electrode is used, with normal osmolality."
+      },
+      {
+        "term": "Ion-selective electrode",
+        "definition": "An electrochemical sensor whose potential changes with the activity of a specific ion in solution."
+      },
+      {
+        "term": "Winter's formula",
+        "definition": "A bedside calculation of the PaCO2 expected during metabolic acidosis, approximately 1.5 times bicarbonate plus 8, with a range of plus or minus 2."
+      }
+    ],
+    "lab_principle": "Creatinine is measured by Jaffe or enzymatic methods; eGFR equations use creatinine with age and sex. Electrolytes are measured by ion-selective electrodes. Blood gases are measured by direct electrodes and bicarbonate is calculated from pH and PaCO2. Pre-analytical errors include air bubbles, delayed analysis, haemolysis and improper heparin volume.",
+    "reagents": [],
+    "procedure": [],
+    "formulas": [],
+    "reference_ranges": [],
+    "clinical_significance": [
+      "A high anion gap metabolic acidosis suggests accumulation of unmeasured acids; a normal gap suggests bicarbonate loss or renal tubular acidosis.",
+      "Hyponatraemia requires assessment of volume status and osmolality; pseudohyponatraemia occurs with severe hyperlipidaemia or hyperproteinaemia."
+    ],
+    "common_errors": [
+      "Using eGFR in unstable kidney function without caution.",
+      "Interpreting potassium from a haemolysed sample.",
+      "Ignoring air bubbles in a blood gas syringe, which falsely raise PaO2 and lower PaCO2."
+    ],
+    "quality_control": [
+      "Run QC for creatinine, electrolytes and blood gases.",
+      "Check for haemolysis and lipaemia.",
+      "Document FiO2 and sample site for blood gases."
+    ],
+    "revision_notes": [
+      "Anion gap = Na − (Cl + HCO3); normal ≈8–12 mmol/L.",
+      "Winter's formula: expected PaCO2 = 1.5 × HCO3 + 8 ± 2.",
+      "Creatinine lags behind acute GFR changes.",
+      "Air bubbles raise PaO2 and lower PaCO2.",
+      "Creatinine is partly secreted by the proximal tubule, so creatinine clearance overestimates GFR; cystatin C is less dependent on muscle mass and can be used when creatinine is misleading.",
+      "A normal anion gap does not exclude a metabolic acidosis when albumin is low; correct the gap for albumin and calculate the delta gap to look for a mixed disorder.",
+      "Direct ion-selective electrodes measure sodium in plasma water and avoid pseudohyponatraemia, while indirect electrodes are affected by severe lipaemia or hyperproteinaemia.",
+      "Delayed blood gas analysis lets leucocytes and platelets consume oxygen and produce carbon dioxide, lowering pH and PaO2; analyse promptly or cool the syringe according to local policy."
+    ],
+    "theory": [
+      {
+        "heading": "Creatinine, urea and estimation of GFR",
+        "tier": "A",
+        "bloom_level": "understand",
+        "body": "Creatinine is a waste product of creatine phosphate metabolism in muscle. It is produced at a relatively constant rate, filtered freely at the glomerulus and only partly secreted by the proximal tubule, so creatinine clearance slightly overestimates true glomerular filtration. Serum creatinine therefore lags behind acute changes in glomerular filtration and depends on muscle mass, diet and drugs. Urea is produced in the liver from protein catabolism, filtered and partially reabsorbed; its concentration is influenced by hydration, catabolic state and protein intake as well as by kidney function. Uric acid is the end product of purine metabolism and is raised in renal impairment, increased cell turnover and some inherited disorders. Estimated glomerular filtration rate uses creatinine with age and sex in a validated equation and is reported automatically by most laboratories. Modern equations avoid a race coefficient. eGFR is useful for chronic kidney disease staging and drug dosing but is unreliable in unstable kidney function, extremes of muscle mass and pregnancy. Cystatin C is an alternative filtration marker that is less dependent on muscle mass and can be combined with creatinine in a confirmatory equation.",
+        "source": "KDIGO. Clinical Practice Guidelines for Kidney Disease"
+      },
+      {
+        "heading": "Electrolytes, osmolality and pseudohyponatraemia",
+        "tier": "A",
+        "bloom_level": "analyze",
+        "body": "Sodium is the main extracellular cation and determines plasma osmolality; potassium is mainly intracellular and its plasma concentration is tightly regulated because small changes affect cardiac and neuromuscular excitability. Chloride is the main extracellular anion and pairs with sodium. Electrolytes are measured by ion-selective electrodes. Direct electrodes measure sodium in undiluted plasma water and are not affected by the volume occupied by lipids or protein, whereas indirect electrodes dilute the sample and can give falsely low sodium in severe hyperlipidaemia or hyperproteinaemia, the classic pseudohyponatraemia. Potassium is released from cells by haemolysis, prolonged storage, fist clenching and traumatic venepuncture, and can be introduced by EDTA contamination from an incorrectly filled tube. Serum potassium is higher than plasma potassium because clotting releases potassium from platelets and red cells, so the tube type must be consistent when trends are compared. Osmolality can be measured by freezing-point depression or calculated from sodium, glucose and urea; a measured osmolality much higher than the calculated value suggests an unmeasured osmole such as ethanol, methanol or ethylene glycol.",
+        "source": "Tietz Fundamentals of Clinical Chemistry and Molecular Diagnostics"
+      },
+      {
+        "heading": "Acid-base interpretation and blood gas pitfalls",
+        "tier": "A",
+        "bloom_level": "evaluate",
+        "body": "Acid-base interpretation starts with pH to identify acidaemia or alkalaemia, then uses PaCO2 and bicarbonate to identify the respiratory or metabolic component and the direction of compensation. The anion gap, sodium minus chloride minus bicarbonate, estimates unmeasured anions; it must be corrected for albumin because hypoalbuminaemia lowers the baseline gap. A raised gap suggests accumulation of acids such as ketones, lactate, retained organic acids or toxins, while a normal gap with hyperchloraemia suggests bicarbonate loss or a renal tubular acidosis. Winter's formula predicts the PaCO2 expected for a given bicarbonate and helps detect a second disorder. Blood gas samples are heparinised arterial blood analysed promptly; air bubbles lower PaCO2 and raise PaO2, delayed analysis increases PaCO2 and lowers pH as cells metabolise, and excessive heparin dilutes the sample. Oxygen status requires the inspired oxygen concentration and the sample site, and pulse oximetry and co-oximetry answer different questions. Post-analytically, critical values such as severe acidaemia, hyperkalaemia or hypoxaemia must be communicated at once. The compensation expected for a primary respiratory disorder can be checked in the same way, and an unexpected value suggests a mixed disorder.",
+        "source": "Henry's Clinical Diagnosis and Management by Laboratory Methods"
+      }
+    ]
+  },
+  "mcqs": [
+    {
+      "id": "m2-renal-electrolytes-acidbase-q01",
+      "stem": "The anion gap is calculated as:",
+      "options": [
+        "Na+ − (Cl− + HCO3−)",
+        "Na+ + Cl− − HCO3−",
+        "K+ − (Cl− + HCO3−)",
+        "Na+ − Cl− + HCO3−"
+      ],
+      "correct_index": 0,
+      "explanation": "The anion gap is the difference between the main measured cation and the main measured anions: Na+ − (Cl− + HCO3−).",
+      "bloom_level": "apply",
+      "tier": "A",
+      "difficulty": "easy",
+      "source_type": "practice_question",
+      "source_reference": ""
+    }
+  ],
+  "exam_questions": [
+    {
+      "id": "m2-renal-electrolytes-acidbase-e01",
+      "question": "Interpret a blood gas showing pH 7.20, PaCO2 30 mmHg and HCO3− 11 mmol/L, and explain the expected compensation.",
+      "answer": "The low pH indicates acidaemia; the low bicarbonate indicates a primary metabolic acidosis. The low PaCO2 is respiratory compensation (hyperventilation). The anion gap should be calculated to identify a high-gap cause such as ketoacidosis, lactic acidosis, renal failure or toxin ingestion, or a normal-gap cause such as diarrhoea or renal tubular acidosis. Compensation is assessed using Winter's formula: expected PaCO2 = 1.5 × HCO3− + 8 ± 2. A PaCO2 outside this range suggests a mixed disorder.",
+      "marks": 10,
+      "type": "long_answer",
+      "bloom_level": "understand",
+      "tier": "A",
+      "source_type": "practice_question",
+      "source_reference": ""
+    }
+  ],
+  "viva": [
+    {
+      "id": "m2-renal-electrolytes-acidbase-v1",
+      "question": "Why does serum creatinine lag behind a fall in GFR?",
+      "answer": "Creatinine accumulates over hours to days; a normal value early in acute kidney injury does not exclude significant injury.",
+      "bloom_level": "understand",
+      "tier": "A"
+    },
+    {
+      "id": "m2-renal-electrolytes-acidbase-v2",
+      "question": "What is the measured osmolality gap useful for?",
+      "answer": "It detects unmeasured osmoles such as ethanol, methanol, ethylene glycol or isopropanol.",
+      "bloom_level": "understand",
+      "tier": "A"
+    }
+  ],
+  "practicals": [],
+  "checklist": [
+    "I can explain: Creatinine and eGFR.",
+    "I can explain: Urea and uric acid.",
+    "I can explain: Sodium, potassium and chloride.",
+    "I can explain: Anion gap and metabolic acidosis.",
+    "I can explain: Blood gas analysis.",
+    "I have attempted the practice MCQ and reviewed the explanation."
+  ],
+  "sources": [
+    "Rifai N, Horvath AR, Wittwer CT, eds. Tietz Textbook of Clinical Chemistry and Molecular Diagnostics. 6th ed. Elsevier.",
+    "Burtis CA, Bruns DE. Tietz Fundamentals of Clinical Chemistry and Molecular Diagnostics. 8th ed. Elsevier.",
+    "American Diabetes Association. Standards of Care in Diabetes.",
+    "KDIGO. Clinical Practice Guidelines for Kidney Disease.",
+    "World Health Organization. Use of Glycated Haemoglobin (HbA1c) in the Diagnosis of Diabetes Mellitus."
+  ],
+  "subject_id": "mclinical_biochemistry"
+}

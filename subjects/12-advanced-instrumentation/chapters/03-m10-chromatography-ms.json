@@ -1,0 +1,209 @@
+{
+  "id": "m10-chromatography-ms",
+  "slug": "m10-chromatography-ms",
+  "title": "Chromatography and Mass Spectrometry",
+  "subtitle": "Separating and identifying molecules",
+  "tier": "A",
+  "scope_label": "core",
+  "order": 3,
+  "estimated_minutes": 75,
+  "content_status": "expanded",
+  "version": 2,
+  "objectives": [
+    "Explain chromatography principles",
+    "Explain hPLC and GC",
+    "Explain mass spectrometry",
+    "Explain lC-MS/MS",
+    "Explain clinical applications"
+  ],
+  "bloom": {
+    "understand": [
+      "Chromatography principles",
+      "Mass spectrometry"
+    ],
+    "apply": [
+      "HPLC and GC",
+      "LC-MS/MS"
+    ],
+    "analyze": [
+      "Clinical applications"
+    ]
+  },
+  "topics": [
+    {
+      "id": "m10-chromatography-ms-t1",
+      "slug": "chromatography-principles",
+      "title": "Chromatography principles",
+      "tier": "A",
+      "bloom_level": "understand",
+      "summary": "Partition, adsorption, mobile and stationary phases.",
+      "video_id": null
+    },
+    {
+      "id": "m10-chromatography-ms-t2",
+      "slug": "hplc-and-gc",
+      "title": "HPLC and GC",
+      "tier": "A",
+      "bloom_level": "apply",
+      "summary": "Columns, detectors and applications.",
+      "video_id": null
+    },
+    {
+      "id": "m10-chromatography-ms-t3",
+      "slug": "mass-spectrometry",
+      "title": "Mass spectrometry",
+      "tier": "A",
+      "bloom_level": "understand",
+      "summary": "Ionisation, mass analysers and detection.",
+      "video_id": null
+    },
+    {
+      "id": "m10-chromatography-ms-t4",
+      "slug": "lc-ms-ms",
+      "title": "LC-MS/MS",
+      "tier": "A",
+      "bloom_level": "apply",
+      "summary": "Tandem mass spectrometry and quantification.",
+      "video_id": null
+    },
+    {
+      "id": "m10-chromatography-ms-t5",
+      "slug": "clinical-applications",
+      "title": "Clinical applications",
+      "tier": "A",
+      "bloom_level": "analyze",
+      "summary": "Therapeutic drug monitoring, toxicology and steroids.",
+      "video_id": null
+    }
+  ],
+  "sections": {
+    "definitions": [
+      {
+        "term": "Retention time",
+        "definition": "The time from injection to detection of a compound under defined chromatographic conditions, used as one identification criterion."
+      },
+      {
+        "term": "Stationary phase",
+        "definition": "The solid or liquid phase fixed in the column or on the plate over which the mobile phase moves."
+      },
+      {
+        "term": "Mass-to-charge ratio",
+        "definition": "The ratio of an ion's mass to its charge, which determines its behaviour in a mass analyser and is the basis of the mass spectrum."
+      },
+      {
+        "term": "Electrospray ionisation",
+        "definition": "An ionisation technique in which a liquid sample is sprayed under high voltage to form charged droplets and then gas-phase ions."
+      },
+      {
+        "term": "Multiple reaction monitoring",
+        "definition": "A tandem mass spectrometry mode that monitors specific precursor-to-product ion transitions, giving high specificity for quantification."
+      },
+      {
+        "term": "Internal standard",
+        "definition": "A known amount of a related compound, ideally stable isotope-labelled, added before preparation to correct for recovery and ionisation variability."
+      }
+    ],
+    "lab_principle": "",
+    "reagents": [],
+    "procedure": [],
+    "formulas": [],
+    "reference_ranges": [],
+    "clinical_significance": [],
+    "common_errors": [],
+    "quality_control": [],
+    "revision_notes": [
+      "This is an outline chapter. The verified scope is the 5 topics listed above.",
+      "Detailed theory, practical procedure and a full question bank are being authored.",
+      "Use the practice MCQ and viva questions to check recall before moving on.",
+      "Retention time supports identification but is not sufficient alone; confirmation requires the expected MS/MS transition and ion ratio.",
+      "A stable isotope-labelled internal standard corrects extraction and ionisation variability; low internal standard recovery signals a preparation problem.",
+      "Matrix effects and ion suppression can produce false low or false high results, so sample type and co-medication must be considered.",
+      "Immunoassay and LC-MS/MS results for the same analyte may differ; the method should be stated on the report and used consistently in monitoring."
+    ],
+    "theory": [
+      {
+        "heading": "Separation before detection",
+        "tier": "A",
+        "bloom_level": "understand",
+        "body": "Chromatography separates components between a mobile phase and a stationary phase. In partition chromatography the analyte distributes between the two phases, while adsorption, ion exchange, size exclusion and affinity are other retention mechanisms. Compounds with different affinities move at different rates and reach the detector at different retention times. Resolution depends on selectivity, efficiency and retention, and improves with appropriate column chemistry, flow rate, temperature and gradient. HPLC uses a liquid mobile phase pumped at high pressure through a packed column, usually with a C18 stationary phase for reversed-phase separation; detectors include ultraviolet, diode array, fluorescence and mass spectrometry. Gas chromatography uses a gas mobile phase and a heated capillary column, with flame ionisation, electron capture or mass spectrometric detection, and requires volatile or derivatised analytes. In the clinical laboratory, chromatography is used when a method must separate closely related compounds, such as drugs, steroids, vitamins or haemoglobin variants, rather than measure a class of analytes together. Mobile phase composition and pH control ionisation and interaction with the stationary phase, so small changes can shift retention times, and column equilibration with a stable baseline is required before the first injection.",
+        "source": "Tietz Fundamentals of Clinical Chemistry and Molecular Diagnostics"
+      },
+      {
+        "heading": "Mass spectrometry and tandem LC-MS/MS",
+        "tier": "B",
+        "bloom_level": "apply",
+        "body": "Mass spectrometry ionises molecules, separates the ions by mass-to-charge ratio and counts them. Electrospray ionisation is common for liquid samples and produces multiply charged ions; atmospheric pressure chemical ionisation suits less polar compounds; electron ionisation is used in gas chromatography; matrix-assisted laser desorption ionisation is used for large molecules and imaging. Quadrupole, ion trap, time-of-flight and Orbitrap analysers differ in resolution, speed and mass accuracy. Tandem mass spectrometry selects a precursor ion, fragments it by collision and monitors a product ion, which gives high specificity. Multiple reaction monitoring follows several precursor-product transitions, one for quantification and others for confirmation. A stable isotope-labelled internal standard corrects for extraction recovery and ionisation variability. Calibration curves, quality control materials and retention time windows complete the method. LC-MS/MS is widely used for therapeutic drug monitoring, vitamin D, steroids, catecholamines, toxicology and newborn screening. Ion suppression is assessed by comparing analyte response in matrix with response in neat solution, and quantification uses the ratio of analyte to internal standard rather than absolute signal. The product-ion scan provides structural confirmation, while the precursor ion alone is less specific.",
+        "source": "CLSI C62 Liquid Chromatography-Mass Spectrometry Methods; Tietz Fundamentals of Clinical Chemistry and Molecular Diagnostics"
+      },
+      {
+        "heading": "Clinical use, pitfalls and quality control",
+        "tier": "A",
+        "bloom_level": "analyze",
+        "body": "LC-MS/MS offers specificity and the ability to measure several analytes in one run, but it is not free of interference. Matrix effects and ion suppression can change the signal, especially with haemolysed, lipaemic or icteric samples; co-eluting isobaric compounds can mimic the target. Retention time drift, column deterioration, carryover and inconsistent derivatisation are common analytical problems. Pre-analytically, the tube type, timing of collection, haemolysis and contamination matter; for therapeutic drugs, trough or peak timing and steady state must be documented. Post-analytically, results need the correct units, reference interval and critical limits, and the report should state the method because immunoassay and mass spectrometry results may not be interchangeable. Quality control includes internal standard recovery, calibration verification, at least two control levels, proficiency testing and periodic comparison with an alternative method. ISO 15189 and CLSI C62 provide the quality framework. A result below the limit of quantification should be reported as such, not as zero, and carryover can be detected by injecting blank solvent after a high calibrator. For drugs with active metabolites, the assay should measure the metabolite if it contributes to effect or toxicity.",
+        "source": "CLSI C62 Liquid Chromatography-Mass Spectrometry Methods; ISO 15189 Medical laboratories"
+      }
+    ]
+  },
+  "mcqs": [
+    {
+      "id": "m10-chromatography-ms-q01",
+      "stem": "Mass spectrometry identifies compounds primarily by their:",
+      "options": [
+        "Colour",
+        "Mass-to-charge ratio",
+        "Refractive index",
+        "Viscosity"
+      ],
+      "correct_index": 1,
+      "explanation": "Ions are separated according to mass-to-charge ratio, and fragmentation patterns provide structural information for identification and quantification.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "difficulty": "medium",
+      "source_type": "practice_question",
+      "source_reference": ""
+    }
+  ],
+  "exam_questions": [
+    {
+      "id": "m10-chromatography-ms-e01",
+      "question": "Describe the principles of HPLC and mass spectrometry and one clinical application.",
+      "marks": 10,
+      "type": "long_answer",
+      "answer": "HPLC separates compounds between a mobile phase and a stationary phase, and a detector measures eluting peaks. Mass spectrometry ionises molecules and separates ions by mass-to-charge ratio. LC-MS/MS combines separation with highly specific detection and is used for therapeutic drug monitoring, vitamin D and steroid assays.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "source_type": "practice_question",
+      "source_reference": ""
+    }
+  ],
+  "viva": [
+    {
+      "id": "m10-chromatography-ms-v01",
+      "question": "What is retention time?",
+      "answer": "The time a compound takes to pass through the chromatographic column under specified conditions, used for identification.",
+      "bloom_level": "understand",
+      "tier": "A"
+    },
+    {
+      "id": "m10-chromatography-ms-v02",
+      "question": "Why is an internal standard used in mass spectrometry?",
+      "answer": "It corrects for variation in sample preparation, ionisation and instrument response.",
+      "bloom_level": "understand",
+      "tier": "A"
+    }
+  ],
+  "practicals": [],
+  "checklist": [
+    "Read each listed topic and write a one-line summary.",
+    "Define the key terms in your own words.",
+    "Attempt the practice MCQ and review the explanation.",
+    "Answer the viva questions aloud without looking at the model answers."
+  ],
+  "sources": [
+    "Burtis CA, Bruns DE. Tietz Fundamentals of Clinical Chemistry and Molecular Diagnostics. Elsevier.",
+    "Burtis CA, Ashwood ER, Bruns DE. Tietz Textbook of Clinical Chemistry and Molecular Diagnostics.",
+    "Clinical and Laboratory Standards Institute. Molecular Diagnostic Methods.",
+    "World Health Organization. Point-of-Care Testing: Landscape and Guidance."
+  ],
+  "subject_id": "madvanced_instrumentation"
+}

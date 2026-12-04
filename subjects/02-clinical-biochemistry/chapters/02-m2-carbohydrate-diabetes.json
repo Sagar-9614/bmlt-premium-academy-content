@@ -1,0 +1,224 @@
+{
+  "id": "m2-carbohydrate-diabetes",
+  "slug": "m2-carbohydrate-diabetes",
+  "title": "Carbohydrate Metabolism and Diabetes Mellitus",
+  "subtitle": "Glucose homeostasis, diagnosis and monitoring",
+  "tier": "A",
+  "scope_label": "core",
+  "order": 2,
+  "estimated_minutes": 90,
+  "content_status": "expanded",
+  "version": 2,
+  "objectives": [
+    "Explain glucose homeostasis.",
+    "Explain diagnostic criteria for diabetes.",
+    "Explain hbA1c.",
+    "Explain oral glucose tolerance test.",
+    "Explain hypoglycaemia."
+  ],
+  "bloom": {
+    "understand": [
+      "Glucose homeostasis"
+    ],
+    "apply": [
+      "Diagnostic criteria for diabetes",
+      "Oral glucose tolerance test"
+    ],
+    "analyze": [
+      "HbA1c",
+      "Hypoglycaemia"
+    ]
+  },
+  "topics": [
+    {
+      "id": "m2-carbohydrate-diabetes-t1",
+      "slug": "glucose-homeostasis",
+      "title": "Glucose homeostasis",
+      "tier": "A",
+      "bloom_level": "understand",
+      "summary": "Insulin, glucagon, counter-regulatory hormones and fasting versus postprandial glucose.",
+      "video_id": null
+    },
+    {
+      "id": "m2-carbohydrate-diabetes-t2",
+      "slug": "diagnostic-criteria-for-diabetes",
+      "title": "Diagnostic criteria for diabetes",
+      "tier": "A",
+      "bloom_level": "apply",
+      "summary": "Fasting glucose, 2-hour OGTT glucose, HbA1c and random glucose with symptoms.",
+      "video_id": null
+    },
+    {
+      "id": "m2-carbohydrate-diabetes-t3",
+      "slug": "hba1c",
+      "title": "HbA1c",
+      "tier": "A",
+      "bloom_level": "analyze",
+      "summary": "Glycation, standardisation, interferences and estimated average glucose.",
+      "video_id": null
+    },
+    {
+      "id": "m2-carbohydrate-diabetes-t4",
+      "slug": "oral-glucose-tolerance-test",
+      "title": "Oral glucose tolerance test",
+      "tier": "A",
+      "bloom_level": "apply",
+      "summary": "Preparation, timing, indications and interpretation.",
+      "video_id": null
+    },
+    {
+      "id": "m2-carbohydrate-diabetes-t5",
+      "slug": "hypoglycaemia",
+      "title": "Hypoglycaemia",
+      "tier": "B",
+      "bloom_level": "analyze",
+      "summary": "Whipple triad, causes and laboratory confirmation.",
+      "video_id": null
+    }
+  ],
+  "sections": {
+    "definitions": [
+      {
+        "term": "HbA1c",
+        "definition": "Haemoglobin glycated at the N-terminal valine of the beta chain; its concentration reflects average plasma glucose over the preceding two to three months."
+      },
+      {
+        "term": "IFCC reference system",
+        "definition": "The international reference measurement procedure and network that anchor HbA1c results to a defined higher-order standard so that methods are comparable."
+      },
+      {
+        "term": "Oral glucose tolerance test",
+        "definition": "A standardised test in which plasma glucose is measured fasting and at fixed intervals after a defined oral glucose load."
+      },
+      {
+        "term": "Insulin resistance",
+        "definition": "Reduced biological response of tissues to insulin, compensated initially by increased insulin secretion."
+      },
+      {
+        "term": "Counter-regulatory hormones",
+        "definition": "Hormones such as glucagon, adrenaline, cortisol and growth hormone that oppose insulin and raise blood glucose."
+      },
+      {
+        "term": "Whipple triad",
+        "definition": "The combination of symptoms of hypoglycaemia, a documented low plasma glucose at the time of symptoms, and relief of symptoms when glucose is restored."
+      }
+    ],
+    "lab_principle": "Plasma glucose is measured by glucose oxidase, hexokinase or glucose dehydrogenase methods. HbA1c is measured by HPLC, capillary electrophoresis, immunoassay or enzymatic methods and must be standardised to the IFCC reference system. OGTT samples must be collected at the specified times with the patient rested and appropriately prepared.",
+    "reagents": [],
+    "procedure": [],
+    "formulas": [],
+    "reference_ranges": [],
+    "clinical_significance": [
+      "Prediabetes (impaired fasting glucose or impaired glucose tolerance) identifies people at high risk who need lifestyle intervention.",
+      "Diabetic ketoacidosis shows hyperglycaemia, ketonaemia, metabolic acidosis and an increased anion gap."
+    ],
+    "common_errors": [
+      "Diagnosing diabetes from a single capillary glucose meter reading.",
+      "Using HbA1c in a patient with recent blood transfusion or haemoglobinopathy without interpretation.",
+      "Delaying glucose analysis without a fluoride tube or prompt separation."
+    ],
+    "quality_control": [
+      "Run glucose and HbA1c QC at the start of the shift.",
+      "Verify HbA1c method certification and interference profile.",
+      "Document fasting status and OGTT timing."
+    ],
+    "revision_notes": [
+      "Fasting glucose ≥126 mg/dL; 2-hour OGTT ≥200 mg/dL; HbA1c ≥6.5%.",
+      "HbA1c reflects 2–3 months of average glucose.",
+      "Fluoride inhibits glycolysis.",
+      "HbA1c is unreliable in haemolysis, pregnancy and haemoglobin variants.",
+      "Glycolysis continues in an unseparated tube, lowering glucose by roughly 5 to 7 percent per hour at room temperature; fluoride slows but does not instantly stop it.",
+      "HbA1c results in NGSP percent and IFCC mmol/mol are related by a master equation, but only methods traceable to the IFCC system are comparable.",
+      "The two-hour OGTT sample detects impaired glucose tolerance, while the fasting sample detects impaired fasting glucose; neither sample alone gives the full picture.",
+      "Hypoglycaemia should be documented with a plasma sample taken at the time of symptoms, because a delayed or retrospective glucose cannot establish the diagnosis."
+    ],
+    "theory": [
+      {
+        "heading": "Glucose homeostasis and its hormonal control",
+        "tier": "A",
+        "bloom_level": "understand",
+        "body": "Plasma glucose is held within a narrow range by a balance between hepatic glucose output and tissue uptake. After a meal, rising glucose stimulates insulin secretion from pancreatic beta cells. Insulin promotes glucose uptake in muscle and adipose tissue, glycogen synthesis in liver and muscle, and lipogenesis, while suppressing hepatic glucose production. Between meals and during fasting, glucagon, adrenaline, cortisol and growth hormone act as counter-regulatory hormones: they stimulate glycogenolysis and gluconeogenesis and oppose insulin action. The kidney contributes to glucose homeostasis by reabsorbing filtered glucose and, during prolonged fasting, by gluconeogenesis. The renal threshold is the plasma glucose concentration above which filtered glucose exceeds tubular reabsorptive capacity and appears in urine; it is a physiological concept, not a fixed diagnostic limit. Insulin resistance describes reduced responsiveness of tissues to insulin; the beta cell compensates by secreting more insulin, and diabetes develops when this compensation fails. This physiology explains why fasting and postprandial samples answer different questions and why stress, infection and steroids can raise glucose without primary diabetes. Postprandial sampling therefore tests the ability to dispose of a glucose load, while a fasting sample mainly reflects hepatic glucose output.",
+        "source": "Tietz Fundamentals of Clinical Chemistry and Molecular Diagnostics"
+      },
+      {
+        "heading": "Glucose measurement, OGTT and HbA1c",
+        "tier": "A",
+        "bloom_level": "apply",
+        "body": "Glucose is measured by enzymatic methods. Glucose oxidase produces hydrogen peroxide, which is detected with a peroxidase-linked chromogen; hexokinase and glucose dehydrogenase methods are also widely used. Whole blood continues to consume glucose after collection, so the sample should be centrifuged and separated promptly or collected in a tube containing an antiglycolytic agent. Fluoride inhibits enolase and slows glycolysis, but it does not stop it immediately, so prompt separation remains important. The oral glucose tolerance test assesses the response to a standard glucose load after an overnight fast. The patient should avoid smoking and strenuous exercise during the test, and samples are taken at defined intervals, usually fasting and two hours. HbA1c is formed by non-enzymatic glycation of haemoglobin and reflects average glucose over the lifespan of the red cell, roughly two to three months. It is measured by HPLC, capillary electrophoresis, immunoassay or enzymatic methods, and results are standardised through the IFCC reference system, with NGSP units used in some countries. The glucose load and the sampling times must be recorded on the request so that the laboratory can interpret the curve correctly.",
+        "source": "WHO. Use of Glycated Haemoglobin (HbA1c) in the Diagnosis of Diabetes Mellitus"
+      },
+      {
+        "heading": "Diagnostic interpretation and pitfalls",
+        "tier": "A",
+        "bloom_level": "evaluate",
+        "body": "Diagnostic thresholds for diabetes are applied to plasma glucose or HbA1c measured in an accredited laboratory; a capillary meter reading is for monitoring, not diagnosis. In an asymptomatic person, an abnormal result should be confirmed on a second sample unless the value is unequivocally high. Prediabetes identifies people at increased risk and is an opportunity for lifestyle intervention. HbA1c must be interpreted with caution when red cell survival is abnormal: haemolysis, recent transfusion, pregnancy, iron deficiency and haemoglobin variants can all shift the result, and some variants interfere with particular methods. The oral glucose tolerance test is indicated when fasting glucose is equivocal, during pregnancy using locally validated criteria, and in some patients with symptoms but non-diagnostic random glucose. Hypoglycaemia is confirmed only when documented low plasma glucose coincides with symptoms and resolves when glucose is given, the Whipple triad. Diabetic ketoacidosis is a biochemical emergency with hyperglycaemia, ketones, acidosis and a raised anion gap; the laboratory should report potassium and bicarbonate urgently because treatment changes them quickly. Ketones should be measured in blood or urine when glucose is high and the patient is unwell, because ketoacidosis can occur with only moderate hyperglycaemia in some circumstances.",
+        "source": "American Diabetes Association. Standards of Care in Diabetes"
+      }
+    ]
+  },
+  "mcqs": [
+    {
+      "id": "m2-carbohydrate-diabetes-q01",
+      "stem": "Which fasting plasma glucose value meets the ADA diagnostic threshold for diabetes mellitus?",
+      "options": [
+        "100 mg/dL",
+        "110 mg/dL",
+        "126 mg/dL",
+        "140 mg/dL"
+      ],
+      "correct_index": 2,
+      "explanation": "The ADA diagnostic threshold is fasting plasma glucose ≥126 mg/dL, confirmed on a second test unless the diagnosis is unequivocal.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "easy",
+      "source_type": "practice_question",
+      "source_reference": ""
+    }
+  ],
+  "exam_questions": [
+    {
+      "id": "m2-carbohydrate-diabetes-e01",
+      "question": "Describe the laboratory diagnosis and monitoring of diabetes mellitus, including the limitations of HbA1c.",
+      "answer": "Diagnosis uses fasting plasma glucose ≥126 mg/dL, 2-hour plasma glucose ≥200 mg/dL during an OGTT, HbA1c ≥6.5%, or random glucose ≥200 mg/dL with classic symptoms, confirmed on a repeat test unless unequivocal. Monitoring uses HbA1c, self-monitoring glucose, continuous glucose monitoring and urine albumin. HbA1c reflects 2–3 months of glycaemia but is unreliable in haemolysis, recent transfusion, pregnancy, haemoglobin variants and advanced kidney disease. Capillary meters are for monitoring, not diagnosis.",
+      "marks": 10,
+      "type": "long_answer",
+      "bloom_level": "understand",
+      "tier": "A",
+      "source_type": "practice_question",
+      "source_reference": ""
+    }
+  ],
+  "viva": [
+    {
+      "id": "m2-carbohydrate-diabetes-v1",
+      "question": "Why is HbA1c unreliable in a patient with haemolytic anaemia?",
+      "answer": "Shortened red cell survival reduces the time available for glycation, so HbA1c is falsely low.",
+      "bloom_level": "understand",
+      "tier": "A"
+    },
+    {
+      "id": "m2-carbohydrate-diabetes-v2",
+      "question": "Why is sodium fluoride used for glucose tubes?",
+      "answer": "Fluoride inhibits glycolysis, preventing a falsely low glucose if analysis is delayed.",
+      "bloom_level": "understand",
+      "tier": "A"
+    }
+  ],
+  "practicals": [],
+  "checklist": [
+    "I can explain: Glucose homeostasis.",
+    "I can explain: Diagnostic criteria for diabetes.",
+    "I can explain: HbA1c.",
+    "I can explain: Oral glucose tolerance test.",
+    "I can explain: Hypoglycaemia.",
+    "I have attempted the practice MCQ and reviewed the explanation."
+  ],
+  "sources": [
+    "Rifai N, Horvath AR, Wittwer CT, eds. Tietz Textbook of Clinical Chemistry and Molecular Diagnostics. 6th ed. Elsevier.",
+    "Burtis CA, Bruns DE. Tietz Fundamentals of Clinical Chemistry and Molecular Diagnostics. 8th ed. Elsevier.",
+    "American Diabetes Association. Standards of Care in Diabetes.",
+    "KDIGO. Clinical Practice Guidelines for Kidney Disease.",
+    "World Health Organization. Use of Glycated Haemoglobin (HbA1c) in the Diagnosis of Diabetes Mellitus."
+  ],
+  "subject_id": "mclinical_biochemistry"
+}

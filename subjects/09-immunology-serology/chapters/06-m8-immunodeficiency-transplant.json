@@ -1,0 +1,209 @@
+{
+  "id": "m8-immunodeficiency-transplant",
+  "slug": "m8-immunodeficiency-transplant",
+  "title": "Immunodeficiency and Transplantation Immunology",
+  "subtitle": "Defects and grafts",
+  "tier": "A",
+  "scope_label": "core",
+  "order": 6,
+  "estimated_minutes": 75,
+  "content_status": "expanded",
+  "version": 2,
+  "objectives": [
+    "Explain primary immunodeficiency",
+    "Explain secondary immunodeficiency",
+    "Explain hLA typing",
+    "Explain graft rejection",
+    "Explain graft-versus-host disease"
+  ],
+  "bloom": {
+    "understand": [
+      "Primary immunodeficiency",
+      "Graft-versus-host disease"
+    ],
+    "apply": [
+      "Secondary immunodeficiency",
+      "HLA typing"
+    ],
+    "analyze": [
+      "Graft rejection"
+    ]
+  },
+  "topics": [
+    {
+      "id": "m8-immunodeficiency-transplant-t1",
+      "slug": "primary-immunodeficiency",
+      "title": "Primary immunodeficiency",
+      "tier": "A",
+      "bloom_level": "understand",
+      "summary": "Antibody, T cell, phagocyte and complement defects.",
+      "video_id": null
+    },
+    {
+      "id": "m8-immunodeficiency-transplant-t2",
+      "slug": "secondary-immunodeficiency",
+      "title": "Secondary immunodeficiency",
+      "tier": "A",
+      "bloom_level": "apply",
+      "summary": "HIV, malnutrition, drugs and malignancy.",
+      "video_id": null
+    },
+    {
+      "id": "m8-immunodeficiency-transplant-t3",
+      "slug": "hla-typing",
+      "title": "HLA typing",
+      "tier": "A",
+      "bloom_level": "apply",
+      "summary": "Class I and II matching and crossmatching.",
+      "video_id": null
+    },
+    {
+      "id": "m8-immunodeficiency-transplant-t4",
+      "slug": "graft-rejection",
+      "title": "Graft rejection",
+      "tier": "A",
+      "bloom_level": "analyze",
+      "summary": "Hyperacute, acute and chronic rejection.",
+      "video_id": null
+    },
+    {
+      "id": "m8-immunodeficiency-transplant-t5",
+      "slug": "graft-versus-host-disease",
+      "title": "Graft-versus-host disease",
+      "tier": "A",
+      "bloom_level": "understand",
+      "summary": "Mechanism, risk factors and prevention.",
+      "video_id": null
+    }
+  ],
+  "sections": {
+    "definitions": [
+      {
+        "term": "Primary immunodeficiency",
+        "definition": "Inherited disorder of one or more components of the immune system that causes increased susceptibility to infection, autoimmunity or malignancy."
+      },
+      {
+        "term": "Secondary immunodeficiency",
+        "definition": "Acquired loss of immune function caused by another disease, malnutrition, medication, malignancy or environmental exposure."
+      },
+      {
+        "term": "HLA typing",
+        "definition": "Laboratory identification of the HLA alleles carried by an individual, used for transplant matching, disease association and drug hypersensitivity testing."
+      },
+      {
+        "term": "Crossmatch",
+        "definition": "Test of recipient serum against donor lymphocytes to detect preformed donor-specific antibodies that could cause hyperacute rejection."
+      },
+      {
+        "term": "Panel-reactive antibody",
+        "definition": "Estimate of the proportion of a reference panel of HLA antigens to which a patient's serum contains antibodies, reflecting sensitisation."
+      },
+      {
+        "term": "Graft-versus-host disease",
+        "definition": "Immune attack by donor T cells against recipient tissues, chiefly skin, gastrointestinal tract and liver, after haematopoietic stem cell transplantation."
+      }
+    ],
+    "lab_principle": "",
+    "reagents": [],
+    "procedure": [],
+    "formulas": [],
+    "reference_ranges": [],
+    "clinical_significance": [],
+    "common_errors": [],
+    "quality_control": [],
+    "revision_notes": [
+      "This is an outline chapter. The verified scope is the 5 topics listed above.",
+      "Detailed theory, practical procedure and a full question bank are being authored.",
+      "Use the practice MCQ and viva questions to check recall before moving on.",
+      "Primary immunodeficiency is inherited and often presents in childhood with recurrent, severe or unusual infections, whereas secondary immunodeficiency is acquired.",
+      "X-linked agammaglobulinaemia causes absent B cells and very low immunoglobulins, while common variable immunodeficiency presents later with low IgG and poor specific antibody responses.",
+      "Hyperacute rejection is caused by preformed antibodies, acute rejection is mainly T-cell mediated, and chronic rejection involves fibrosis and vascular narrowing.",
+      "Graft-versus-host disease is caused by donor T cells attacking recipient skin, gut and liver and is prevented by HLA matching, T-cell depletion and immunosuppression."
+    ],
+    "theory": [
+      {
+        "heading": "Primary and secondary immunodeficiency",
+        "tier": "A",
+        "bloom_level": "understand",
+        "body": "Primary immunodeficiencies are inherited defects of the immune system. Antibody defects are the commonest group. X-linked agammaglobulinaemia results from a BTK mutation, causing absent B cells and very low immunoglobulins. Common variable immunodeficiency presents later with low IgG and poor specific antibody responses. Selective IgA deficiency is often asymptomatic but can cause mucosal infection or transfusion reactions. T-cell defects include severe combined immunodeficiency, which presents in infancy with failure to thrive, diarrhoea and opportunistic infection, and DiGeorge syndrome with thymic hypoplasia. Phagocyte defects include chronic granulomatous disease and leukocyte adhesion deficiency. Complement defects were considered earlier. Secondary immunodeficiency is far more common and results from another condition or treatment: HIV infection, malnutrition, immunosuppressive drugs, corticosteroids, malignancy, diabetes, renal failure and burns. Laboratory investigation begins with a complete blood count and immunoglobulin levels, then specific antibody titres, lymphocyte subsets, HIV testing, oxidative burst testing and complement assays. Age-specific reference intervals are essential, because young children normally have lower immunoglobulin levels and fewer memory cells. Genetic counselling and family screening follow diagnosis, especially for X-linked disorders.",
+        "source": "Abbas AK, Lichtman AH, Pillai S. Cellular and Molecular Immunology. Elsevier."
+      },
+      {
+        "heading": "HLA typing and pre-transplant testing",
+        "tier": "A",
+        "bloom_level": "apply",
+        "body": "HLA typing identifies the alleles of the major histocompatibility complex that a donor and recipient carry. Class I loci HLA-A, HLA-B and HLA-C are expressed on nucleated cells and present peptides to CD8 T cells. Class II loci HLA-DR, HLA-DQ and HLA-DP are expressed on antigen-presenting cells and present peptides to CD4 T cells. The genes are inherited as haplotypes, so siblings have a one-in-four chance of matching both haplotypes. Serological typing used antisera and complement-mediated cytotoxicity; modern practice uses molecular methods such as sequence-specific oligonucleotide probing, sequence-specific priming or next-generation sequencing. Before transplantation, ABO compatibility is checked, HLA typing is performed, and the recipient is screened for antibodies against common HLA antigens to calculate panel-reactive antibody. A donor-specific crossmatch is then performed. Complement-dependent lymphocytotoxicity uses donor lymphocytes and recipient serum; flow cytometric crossmatch is more sensitive. A virtual crossmatch compares the recipient antibody profile with the donor HLA type. Pre-analytically, EDTA is usual for molecular typing and viable cells are needed for cytotoxicity. Recent transfusion can confuse typing and antibody screening, so timing must be documented.",
+        "source": "McPherson RA, Pincus MR. Henry's Clinical Diagnosis and Management by Laboratory Methods. Elsevier."
+      },
+      {
+        "heading": "Rejection, GVHD and post-transplant monitoring",
+        "tier": "B",
+        "bloom_level": "analyze",
+        "body": "Graft rejection is classified by timing and mechanism. Hyperacute rejection occurs within minutes to hours and is caused by preformed recipient antibodies, such as anti-ABO or anti-HLA, binding graft endothelium, activating complement and causing thrombosis. It is prevented by crossmatching and ABO compatibility. Acute rejection occurs days to weeks later. T-cell mediated rejection shows interstitial inflammation and tubulitis in kidney grafts, while antibody-mediated rejection shows capillary inflammation and C4d deposition. Chronic rejection develops over months to years with fibrosis, vascular narrowing and graft dysfunction, and both immune and non-immune factors contribute. Graft-versus-host disease is the reverse process: donor T cells recognise recipient tissue as foreign and attack skin, gut and liver. It occurs mainly after haematopoietic stem cell transplantation and is more likely with HLA mismatch and higher donor T-cell dose. Prevention includes HLA matching, T-cell depletion and immunosuppressive prophylaxis. Laboratory monitoring after transplantation includes graft function tests, drug levels, donor-specific antibody, viral load and chimerism. Pitfalls include confusing rejection with infection or drug toxicity, sampling drug levels at the wrong time, and interpreting a negative crossmatch without considering antibodies formed after transplantation.",
+        "source": "Kindt TJ, Goldsby RA, Osborne BA, Kuby J. Kuby Immunology. Macmillan."
+      }
+    ]
+  },
+  "mcqs": [
+    {
+      "id": "m8-immunodeficiency-transplant-q01",
+      "stem": "Hyperacute graft rejection is caused by:",
+      "options": [
+        "Preformed recipient antibodies against donor antigens",
+        "T cell infiltration",
+        "Chronic fibrosis",
+        "Opportunistic infection"
+      ],
+      "correct_index": 0,
+      "explanation": "Preformed antibodies, such as anti-ABO or anti-HLA, bind graft endothelium and activate complement within minutes to hours, causing thrombosis and graft loss.",
+      "bloom_level": "analyze",
+      "tier": "A",
+      "difficulty": "medium",
+      "source_type": "practice_question",
+      "source_reference": ""
+    }
+  ],
+  "exam_questions": [
+    {
+      "id": "m8-immunodeficiency-transplant-e01",
+      "question": "Explain the immunological basis of graft rejection and the tests performed before transplantation.",
+      "marks": 10,
+      "type": "long_answer",
+      "answer": "Rejection results from recognition of donor HLA antigens by recipient T cells and antibodies. Pre-transplant testing includes ABO compatibility, HLA typing, panel-reactive antibody screening and a lymphocytotoxic crossmatch. Immunosuppression reduces acute rejection but increases infection and malignancy risk.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "source_type": "practice_question",
+      "source_reference": ""
+    }
+  ],
+  "viva": [
+    {
+      "id": "m8-immunodeficiency-transplant-v01",
+      "question": "What is graft-versus-host disease?",
+      "answer": "Donor T cells recognise recipient tissues as foreign and attack them, typically affecting skin, gut and liver after stem cell transplantation.",
+      "bloom_level": "understand",
+      "tier": "A"
+    },
+    {
+      "id": "m8-immunodeficiency-transplant-v02",
+      "question": "Why is HLA matching important in transplantation?",
+      "answer": "The closer the HLA match, the lower the risk of T cell-mediated rejection and the less immunosuppression may be required.",
+      "bloom_level": "understand",
+      "tier": "A"
+    }
+  ],
+  "practicals": [],
+  "checklist": [
+    "Read each listed topic and write a one-line summary.",
+    "Define the key terms in your own words.",
+    "Attempt the practice MCQ and review the explanation.",
+    "Answer the viva questions aloud without looking at the model answers."
+  ],
+  "sources": [
+    "Abbas AK, Lichtman AH, Pillai S. Cellular and Molecular Immunology. Elsevier.",
+    "Kindt TJ, Goldsby RA, Osborne BA, Kuby J. Kuby Immunology. Macmillan.",
+    "Clinical and Laboratory Standards Institute. Detection and Quantitation of Immunoglobulins.",
+    "World Health Organization. Manual for the Laboratory Diagnosis of Immunological Disorders."
+  ],
+  "subject_id": "mimmunology_serology"
+}

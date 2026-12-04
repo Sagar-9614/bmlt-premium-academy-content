@@ -1,0 +1,109 @@
+name: Assemble curriculum from split files
+
+# The split files under subjects/ and _meta.json are the source of truth.
+# Editing any chapter, subject or video on github.com triggers this workflow,
+# which rebuilds curriculum.json + version.json and commits them back.
+#
+# Editing curriculum.json directly is also supported: if only that file changed,
+# it is split back into the subject folders. Do not edit curriculum.json and the
+# split files in the same commit; split files win.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "subjects/**"
+      - "_meta.json"
+      - "curriculum.json"
+      - "version.json"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "auto, assemble (split files -> JSON), or split (JSON -> split files)"
+        required: true
+        default: auto
+        type: choice
+        options:
+          - auto
+          - assemble
+          - split
+
+permissions:
+  contents: write
+
+concurrency:
+  group: content-write
+  cancel-in-progress: false
+
+jobs:
+  assemble:
+    # Only the owner may change shared content.
+    if: github.actor == 'Sagar-9614'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Decide which direction to run
+        id: direction
+        env:
+          BEFORE: ${{ github.event.before }}
+          AFTER: ${{ github.sha }}
+          REQUESTED: ${{ github.event.inputs.mode }}
+        run: |
+          set -euo pipefail
+          mode="${REQUESTED:-auto}"
+          if [[ "$mode" == "auto" ]]; then
+            if [[ "$BEFORE" =~ ^0+$ || -z "$BEFORE" ]]; then
+              changed="$(git ls-tree -r --name-only HEAD)"
+            else
+              changed="$(git diff --name-only "$BEFORE" "$AFTER")"
+            fi
+            echo "Changed files:"
+            echo "$changed"
+            if grep -qE '^(subjects/|_meta\.json)' <<<"$changed"; then
+              mode="assemble"
+            elif grep -q '^curriculum\.json$' <<<"$changed"; then
+              mode="split"
+            else
+              mode="none"
+            fi
+          fi
+          echo "mode=$mode" >> "$GITHUB_OUTPUT"
+          echo "Running mode: $mode"
+
+      - name: Rebuild generated files
+        if: steps.direction.outputs.mode != 'none'
+        env:
+          MODE: ${{ steps.direction.outputs.mode }}
+        run: |
+          set -euo pipefail
+          if [[ "$MODE" == "assemble" ]]; then
+            python3 tools/curriculum.py assemble
+          else
+            python3 tools/curriculum.py split
+          fi
+          python3 tools/curriculum.py verify
+
+      - name: Commit generated files
+        if: steps.direction.outputs.mode != 'none'
+        env:
+          MODE: ${{ steps.direction.outputs.mode }}
+        run: |
+          set -euo pipefail
+          git config user.name "BMLT Content Bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Nothing to commit; generated files were already current."
+            exit 0
+          fi
+          if [[ "$MODE" == "assemble" ]]; then
+            message="content: rebuild curriculum.json from split files"
+          else
+            message="content: split curriculum.json into subject files"
+          fi
+          git commit -m "$message"
+          git push origin main

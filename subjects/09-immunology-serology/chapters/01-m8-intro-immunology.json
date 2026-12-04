@@ -1,0 +1,209 @@
+{
+  "id": "m8-intro-immunology",
+  "slug": "m8-intro-immunology",
+  "title": "Introduction to Immunology and Immune Cells",
+  "subtitle": "The body's defence network",
+  "tier": "A",
+  "scope_label": "core",
+  "order": 1,
+  "estimated_minutes": 75,
+  "content_status": "expanded",
+  "version": 2,
+  "objectives": [
+    "Explain innate versus adaptive immunity",
+    "Explain immune cells",
+    "Explain lymphoid organs",
+    "Explain major histocompatibility complex",
+    "Explain cytokines and chemokines"
+  ],
+  "bloom": {
+    "remember": [
+      "Immune cells"
+    ],
+    "understand": [
+      "Innate versus adaptive immunity",
+      "Lymphoid organs",
+      "Cytokines and chemokines"
+    ],
+    "apply": [
+      "Major histocompatibility complex"
+    ]
+  },
+  "topics": [
+    {
+      "id": "m8-intro-immunology-t1",
+      "slug": "innate-versus-adaptive-immunity",
+      "title": "Innate versus adaptive immunity",
+      "tier": "A",
+      "bloom_level": "understand",
+      "summary": "Speed, specificity, memory and effector mechanisms.",
+      "video_id": null
+    },
+    {
+      "id": "m8-intro-immunology-t2",
+      "slug": "immune-cells",
+      "title": "Immune cells",
+      "tier": "A",
+      "bloom_level": "remember",
+      "summary": "Neutrophils, macrophages, dendritic cells, lymphocytes and natural killer cells.",
+      "video_id": null
+    },
+    {
+      "id": "m8-intro-immunology-t3",
+      "slug": "lymphoid-organs",
+      "title": "Lymphoid organs",
+      "tier": "A",
+      "bloom_level": "understand",
+      "summary": "Thymus, bone marrow, lymph nodes, spleen and mucosa-associated tissue.",
+      "video_id": null
+    },
+    {
+      "id": "m8-intro-immunology-t4",
+      "slug": "major-histocompatibility-complex",
+      "title": "Major histocompatibility complex",
+      "tier": "A",
+      "bloom_level": "apply",
+      "summary": "MHC class I and II presentation pathways.",
+      "video_id": null
+    },
+    {
+      "id": "m8-intro-immunology-t5",
+      "slug": "cytokines-and-chemokines",
+      "title": "Cytokines and chemokines",
+      "tier": "A",
+      "bloom_level": "understand",
+      "summary": "Signalling, cell recruitment and therapeutic relevance.",
+      "video_id": null
+    }
+  ],
+  "sections": {
+    "definitions": [
+      {
+        "term": "Innate immunity",
+        "definition": "Immediate, germline-encoded defence that recognises conserved microbial patterns and acts without prior exposure or immunological memory."
+      },
+      {
+        "term": "Adaptive immunity",
+        "definition": "Antigen-specific defence mediated by T and B lymphocytes that develops after exposure and generates immunological memory."
+      },
+      {
+        "term": "Antigen-presenting cell",
+        "definition": "Cell that processes antigen and displays peptide on MHC molecules to T lymphocytes; dendritic cells, macrophages and B cells are the main professional types."
+      },
+      {
+        "term": "Major histocompatibility complex",
+        "definition": "Cluster of highly polymorphic genes encoding cell-surface molecules that present peptides to T cells and determine transplant compatibility."
+      },
+      {
+        "term": "Cytokine",
+        "definition": "Small secreted protein that regulates immune cell growth, differentiation or function through specific receptors, usually acting locally at low concentration."
+      },
+      {
+        "term": "Chemokine",
+        "definition": "Cytokine that induces directed cell migration by signalling through G-protein-coupled chemokine receptors."
+      }
+    ],
+    "lab_principle": "",
+    "reagents": [],
+    "procedure": [],
+    "formulas": [],
+    "reference_ranges": [],
+    "clinical_significance": [],
+    "common_errors": [],
+    "quality_control": [],
+    "revision_notes": [
+      "This is an outline chapter. The verified scope is the 5 topics listed above.",
+      "Detailed theory, practical procedure and a full question bank are being authored.",
+      "Use the practice MCQ and viva questions to check recall before moving on.",
+      "Innate immunity acts within minutes and has no memory; adaptive immunity takes days, is antigen-specific and generates memory.",
+      "MHC class I presents endogenous peptides to CD8 T cells on nearly all nucleated cells; MHC class II presents exogenous peptides to CD4 T cells and is concentrated on antigen-presenting cells.",
+      "Bone marrow and thymus are primary lymphoid organs; lymph nodes, spleen and mucosa-associated lymphoid tissue are secondary lymphoid organs where antigen is encountered.",
+      "Cytokines act through autocrine, paracrine and endocrine routes, and their short half-life and sensitivity to sample handling limit routine diagnostic measurement."
+    ],
+    "theory": [
+      {
+        "heading": "Innate and adaptive immunity compared",
+        "tier": "A",
+        "bloom_level": "understand",
+        "body": "Innate immunity is the first line of defence and acts within minutes to hours. It is germline encoded, recognises conserved microbial patterns through receptors such as Toll-like receptors, and does not improve with repeated exposure. Its effectors include physical barriers, neutrophils, macrophages, dendritic cells, natural killer cells, complement and acute-phase proteins. Adaptive immunity develops over days, uses somatic rearrangement of T-cell receptor and immunoglobulin genes, and is highly specific. Clonal selection expands lymphocytes whose receptors fit the antigen, and memory cells persist after the infection resolves. The two systems are not separate: dendritic cells present antigen to T cells, antibodies activate complement, and innate cytokines shape the type of adaptive response. In the laboratory, a complete blood count with differential gives the first clue to which arm is active. Neutrophilia suggests bacterial infection, lymphocytosis suggests viral infection, and eosinophilia suggests allergy or parasites. Flow cytometry and immunoglobulin measurement assess adaptive subsets when the history suggests immunodeficiency. The distinction also explains why live vaccines are risky in T-cell deficiency and why antibody deficiency causes recurrent sinopulmonary infection rather than viral illness.",
+        "source": "Abbas AK, Lichtman AH, Pillai S. Cellular and Molecular Immunology. Elsevier."
+      },
+      {
+        "heading": "Lymphoid organs and MHC presentation",
+        "tier": "A",
+        "bloom_level": "understand",
+        "body": "Primary lymphoid organs are the bone marrow and thymus. B lymphocytes mature in the bone marrow, while T-cell precursors migrate to the thymus, where positive selection retains cells able to recognise self MHC and negative selection deletes strongly self-reactive clones. Secondary lymphoid organs, including lymph nodes, spleen, tonsils and mucosa-associated lymphoid tissue, are where mature lymphocytes meet antigen. Lymph nodes filter lymph and organise B-cell follicles and T-cell zones; the spleen filters blood and mounts responses to encapsulated organisms; mucosal tissue produces secretory IgA. Major histocompatibility complex molecules display peptides to T cells. MHC class I is expressed on nearly all nucleated cells, presents endogenous peptides derived from cytosolic proteins, and engages CD8 cytotoxic T cells. MHC class II is expressed mainly on dendritic cells, macrophages and B cells, presents peptides from endocytosed material, and engages CD4 helper T cells. HLA genes are highly polymorphic, which explains transplant matching and disease associations. Laboratory applications include HLA typing, flow cytometric CD4 and CD8 counts, and lymph node immunohistochemistry. The thymus is largest in childhood and involutes with age, while the bone marrow remains a lifelong source of B cells.",
+        "source": "Kindt TJ, Goldsby RA, Osborne BA, Kuby J. Kuby Immunology. Macmillan."
+      },
+      {
+        "heading": "Cytokines, chemokines and laboratory limits",
+        "tier": "B",
+        "bloom_level": "analyze",
+        "body": "Cytokines are small secreted proteins that act in autocrine, paracrine or endocrine fashion to regulate immune responses. Interleukin-1, tumour necrosis factor and interleukin-6 drive fever and acute-phase protein synthesis. Interleukin-2 supports T-cell proliferation, interferon gamma activates macrophages and increases MHC expression, and interleukin-4, interleukin-5 and interleukin-13 promote IgE production and eosinophilia. Transforming growth factor beta and interleukin-10 restrain inflammation. Chemokines are a subset that direct cell migration through G-protein-coupled receptors; CXCL8 attracts neutrophils and CCL2 attracts monocytes. Excessive cytokine release produces a cytokine storm with fever, hypotension and organ dysfunction, seen in severe sepsis and after some immunotherapies. Laboratory measurement is difficult because cytokines have short half-lives, show circadian variation and are affected by sample handling. Serum and plasma give different results, and repeated freeze-thaw cycles cause loss. Cytokine tests are therefore used mainly in research and selected clinical settings rather than as routine diagnostic tests. Interpretation requires a matched sample type, timed collection and a validated assay, and results must be read with the clinical picture rather than in isolation.",
+        "source": "McPherson RA, Pincus MR. Henry's Clinical Diagnosis and Management by Laboratory Methods. Elsevier."
+      }
+    ]
+  },
+  "mcqs": [
+    {
+      "id": "m8-intro-immunology-q01",
+      "stem": "Antigen-presenting cells present exogenous peptides to CD4 T cells using:",
+      "options": [
+        "MHC class I",
+        "MHC class II",
+        "CD40",
+        "Fc receptors"
+      ],
+      "correct_index": 1,
+      "explanation": "Exogenous antigens are processed in endosomes and loaded onto MHC class II for presentation to CD4 helper T cells; endogenous antigens use MHC class I and CD8 T cells.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "difficulty": "medium",
+      "source_type": "practice_question",
+      "source_reference": ""
+    }
+  ],
+  "exam_questions": [
+    {
+      "id": "m8-intro-immunology-e01",
+      "question": "Describe the cells and organs of the immune system and their main functions.",
+      "marks": 10,
+      "type": "long_answer",
+      "answer": "Innate cells include neutrophils, macrophages, dendritic cells and natural killer cells; adaptive cells are T and B lymphocytes. Primary lymphoid organs are the thymus and bone marrow, where lymphocytes mature. Secondary organs such as lymph nodes, spleen and mucosa-associated tissue provide sites for antigen encounter and immune responses.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "source_type": "practice_question",
+      "source_reference": ""
+    }
+  ],
+  "viva": [
+    {
+      "id": "m8-intro-immunology-v01",
+      "question": "What is the difference between MHC class I and class II?",
+      "answer": "MHC class I is expressed on nearly all nucleated cells and presents endogenous peptides to CD8 T cells; MHC class II is mainly on antigen-presenting cells and presents exogenous peptides to CD4 T cells.",
+      "bloom_level": "understand",
+      "tier": "A"
+    },
+    {
+      "id": "m8-intro-immunology-v02",
+      "question": "Which organs are primary lymphoid organs?",
+      "answer": "Bone marrow and thymus, where B and T lymphocytes mature respectively.",
+      "bloom_level": "understand",
+      "tier": "A"
+    }
+  ],
+  "practicals": [],
+  "checklist": [
+    "Read each listed topic and write a one-line summary.",
+    "Define the key terms in your own words.",
+    "Attempt the practice MCQ and review the explanation.",
+    "Answer the viva questions aloud without looking at the model answers."
+  ],
+  "sources": [
+    "Abbas AK, Lichtman AH, Pillai S. Cellular and Molecular Immunology. Elsevier.",
+    "Kindt TJ, Goldsby RA, Osborne BA, Kuby J. Kuby Immunology. Macmillan.",
+    "Clinical and Laboratory Standards Institute. Detection and Quantitation of Immunoglobulins.",
+    "World Health Organization. Manual for the Laboratory Diagnosis of Immunological Disorders."
+  ],
+  "subject_id": "mimmunology_serology"
+}

@@ -1,0 +1,211 @@
+{
+  "id": "m5-virology-serology-qc",
+  "slug": "m5-virology-serology-qc",
+  "title": "Virology, Serology of Infection and Quality Control",
+  "subtitle": "Viruses and the diagnostic laboratory",
+  "tier": "A",
+  "scope_label": "core",
+  "order": 8,
+  "estimated_minutes": 75,
+  "content_status": "expanded",
+  "version": 2,
+  "objectives": [
+    "Explain viral structure and replication",
+    "Explain cell culture",
+    "Explain antigen and antibody tests",
+    "Explain molecular testing",
+    "Explain biosafety and quality control"
+  ],
+  "bloom": {
+    "remember": [
+      "Viral structure and replication"
+    ],
+    "understand": [
+      "Cell culture"
+    ],
+    "apply": [
+      "Antigen and antibody tests",
+      "Molecular testing"
+    ],
+    "evaluate": [
+      "Biosafety and quality control"
+    ]
+  },
+  "topics": [
+    {
+      "id": "m5-virology-serology-qc-t1",
+      "slug": "viral-structure-and-replication",
+      "title": "Viral structure and replication",
+      "tier": "A",
+      "bloom_level": "remember",
+      "summary": "Nucleic acid, capsid, envelope and host cell tropism.",
+      "video_id": null
+    },
+    {
+      "id": "m5-virology-serology-qc-t2",
+      "slug": "cell-culture",
+      "title": "Cell culture",
+      "tier": "A",
+      "bloom_level": "understand",
+      "summary": "Cytopathic effects, shell vials and viral isolation.",
+      "video_id": null
+    },
+    {
+      "id": "m5-virology-serology-qc-t3",
+      "slug": "antigen-and-antibody-tests",
+      "title": "Antigen and antibody tests",
+      "tier": "A",
+      "bloom_level": "apply",
+      "summary": "ELISA, rapid tests and seroconversion.",
+      "video_id": null
+    },
+    {
+      "id": "m5-virology-serology-qc-t4",
+      "slug": "molecular-testing",
+      "title": "Molecular testing",
+      "tier": "A",
+      "bloom_level": "apply",
+      "summary": "PCR, viral load and genotyping.",
+      "video_id": null
+    },
+    {
+      "id": "m5-virology-serology-qc-t5",
+      "slug": "biosafety-and-quality-control",
+      "title": "Biosafety and quality control",
+      "tier": "A",
+      "bloom_level": "evaluate",
+      "summary": "Containment, contamination control and EQA.",
+      "video_id": null
+    }
+  ],
+  "sections": {
+    "definitions": [
+      {
+        "term": "Capsid",
+        "definition": "The protein coat that surrounds and protects the viral nucleic acid genome."
+      },
+      {
+        "term": "Envelope",
+        "definition": "A lipid membrane derived from host cells that surrounds some viruses and carries viral glycoproteins."
+      },
+      {
+        "term": "Cytopathic effect",
+        "definition": "Morphological changes in cultured cells caused by viral infection, used to detect and identify viruses."
+      },
+      {
+        "term": "Window period",
+        "definition": "The interval after infection before viral markers or antibodies become detectable, during which tests may be negative."
+      },
+      {
+        "term": "Viral load",
+        "definition": "The quantity of viral nucleic acid in a specimen, usually expressed as copies or international units per millilitre."
+      },
+      {
+        "term": "Seroconversion",
+        "definition": "The appearance of detectable antibodies or a rise in antibody titre after infection or vaccination."
+      }
+    ],
+    "lab_principle": "",
+    "reagents": [],
+    "procedure": [],
+    "formulas": [],
+    "reference_ranges": [],
+    "clinical_significance": [],
+    "common_errors": [],
+    "quality_control": [],
+    "revision_notes": [
+      "This is an outline chapter. The verified scope is the 5 topics listed above.",
+      "Detailed theory, practical procedure and a full question bank are being authored.",
+      "Use the practice MCQ and viva questions to check recall before moving on.",
+      "PCR detects viral nucleic acid directly and can be positive before antibodies appear.",
+      "A single IgM result should be interpreted with caution, while paired sera showing seroconversion are more reliable.",
+      "Unidirectional workflow and controls are essential to prevent and detect contamination in molecular testing.",
+      "Fourth-generation HIV assays detect p24 antigen and antibody, shortening the window period."
+    ],
+    "theory": [
+      {
+        "heading": "Viral structure and replication",
+        "tier": "A",
+        "bloom_level": "remember",
+        "body": "Viruses are obligate intracellular parasites consisting of a nucleic acid genome surrounded by a protein capsid, sometimes enclosed in a lipid envelope. The genome may be DNA or RNA, single-stranded or double-stranded, segmented or non-segmented, and its organisation determines replication strategy. The capsid is built from repeating protein subunits and protects the genome; the envelope is derived from host membranes and carries viral glycoproteins that mediate attachment and entry. Replication begins with adsorption to a specific cell receptor, followed by penetration, uncoating, synthesis of viral nucleic acid and proteins, assembly and release. DNA viruses usually replicate in the nucleus, while RNA viruses replicate in the cytoplasm, though there are many exceptions. Viral tropism depends on receptors, intracellular factors and immune defences. Some viruses establish latency and reactivate later, and some integrate into host DNA. These features explain why antiviral drugs target specific steps and why vaccines often target surface glycoproteins. Laboratory diagnosis detects the virus itself by culture, antigen or nucleic acid testing, or detects the immune response by serology. The choice depends on the virus, the stage of infection and the clinical question.",
+        "source": "Jawetz, Melnick and Adelberg's Medical Microbiology; Fields Virology"
+      },
+      {
+        "heading": "Cell culture, molecular and serological methods",
+        "tier": "A",
+        "bloom_level": "apply",
+        "body": "Cell culture remains a reference method for viral isolation. Monolayers of susceptible cells are inoculated with clinical material and examined for cytopathic effect, such as rounding, syncytium formation or detachment. Shell vial cultures use centrifugation to enhance adsorption and immunofluorescence to detect viral antigens earlier. Culture is sensitive but slow, labour-intensive and requires experienced staff and appropriate containment. Molecular methods have largely replaced culture for diagnosis. Polymerase chain reaction and reverse transcription PCR detect viral nucleic acid directly, are highly sensitive and can be used before antibodies appear. Quantitative PCR measures viral load and is essential for monitoring HIV, hepatitis B, hepatitis C, cytomegalovirus and other infections. Genotyping detects resistance mutations and distinguishes strains. Antigen tests such as rapid influenza and hepatitis B surface antigen tests provide quick results but are less sensitive than nucleic acid testing. Serology detects IgM and IgG antibodies; IgM suggests recent infection but can be falsely positive, and IgG indicates past infection or vaccination. Paired sera showing seroconversion or a rising titre are more informative than a single IgG. The window period is the interval before detectable markers appear.",
+        "source": "Bailey & Scott's Diagnostic Microbiology; CLSI Molecular Diagnostic Methods for Infectious Diseases"
+      },
+      {
+        "heading": "Quality control, contamination and biosafety",
+        "tier": "B",
+        "bloom_level": "evaluate",
+        "body": "Quality control in virology and serology begins with specimen collection and transport. Swabs should be placed in viral transport medium, blood should be collected in the correct tube, and specimens for nucleic acid testing should be transported cold and processed within the validated stability period. Contamination is a major risk in molecular laboratories, so workflows should be unidirectional, with separate areas for reagent preparation, extraction, amplification and analysis. Uracil-N-glycosylase and positive and negative controls help detect contamination and inhibition. Internal controls confirm that extraction and amplification worked, while external quality assessment compares performance with other laboratories. Serological assays require controls for positive and negative results, and confirmatory testing for reactive screens. HIV screening uses a fourth-generation antigen-antibody assay, with reactive results confirmed by a supplementary assay or nucleic acid testing according to the national algorithm. Hepatitis B and C testing follows similar principles. Biosafety depends on the agent and procedure; culture and high-concentration work need higher containment than routine serology. Results must be reported with the assay method, interpretation and any limitation, and critical results must be communicated promptly.",
+        "source": "WHO Laboratory Biosafety Manual, 4th ed.; CLSI Molecular Diagnostic Methods for Infectious Diseases"
+      }
+    ]
+  },
+  "mcqs": [
+    {
+      "id": "m5-virology-serology-qc-q01",
+      "stem": "The recommended screening test for HIV infection is:",
+      "options": [
+        "Western blot",
+        "Fourth-generation antigen-antibody immunoassay",
+        "CD4 count",
+        "Viral culture"
+      ],
+      "correct_index": 1,
+      "explanation": "Fourth-generation assays detect HIV p24 antigen and antibodies, shortening the window period; reactive results are confirmed with a supplementary assay such as HIV-1/2 differentiation or nucleic acid testing.",
+      "bloom_level": "apply",
+      "tier": "A",
+      "difficulty": "medium",
+      "source_type": "practice_question",
+      "source_reference": ""
+    }
+  ],
+  "exam_questions": [
+    {
+      "id": "m5-virology-serology-qc-e01",
+      "question": "Describe the laboratory diagnosis of HIV infection and the meaning of the window period.",
+      "marks": 10,
+      "type": "long_answer",
+      "answer": "Screening uses a fourth-generation immunoassay detecting p24 antigen and HIV antibodies. A reactive screen is confirmed with a supplementary test, and nucleic acid testing is used in early infection or indeterminate cases. The window period is the interval after infection before markers become detectable; antigen and RNA appear earlier than antibody.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "source_type": "practice_question",
+      "source_reference": ""
+    }
+  ],
+  "viva": [
+    {
+      "id": "m5-virology-serology-qc-v01",
+      "question": "What is the window period?",
+      "answer": "The time between infection and the appearance of detectable viral markers or antibodies, during which a test may be negative despite infectiousness.",
+      "bloom_level": "understand",
+      "tier": "A"
+    },
+    {
+      "id": "m5-virology-serology-qc-v02",
+      "question": "Why is PCR useful for viral diagnosis?",
+      "answer": "It detects viral nucleic acid directly, is highly sensitive and can be used before antibodies appear and for quantifying viral load.",
+      "bloom_level": "understand",
+      "tier": "A"
+    }
+  ],
+  "practicals": [],
+  "checklist": [
+    "Read each listed topic and write a one-line summary.",
+    "Define the key terms in your own words.",
+    "Attempt the practice MCQ and review the explanation.",
+    "Answer the viva questions aloud without looking at the model answers."
+  ],
+  "sources": [
+    "Collee JG, Fraser AG, Marmion BP, Simmons A. Mackie and McCartney Practical Medical Microbiology. Elsevier.",
+    "Koneman EW, Allen SD, Janda WM, et al. Koneman's Color Atlas and Textbook of Diagnostic Microbiology. Wolters Kluwer.",
+    "World Health Organization. Laboratory Biosafety Manual. 4th ed.",
+    "Clinical and Laboratory Standards Institute. Performance Standards for Antimicrobial Susceptibility Testing."
+  ],
+  "subject_id": "mmicrobiology"
+}

@@ -1,0 +1,322 @@
+[
+  {
+    "id": "video-cfHnIEelH48-m8-hypersensitivity-autoimmunity",
+    "youtube_id": "cfHnIEelH48",
+    "url": "https://www.youtube.com/watch?v=cfHnIEelH48",
+    "title": "Hypersensitivity Reactions (Type I, II, III, IV HSN) - Allergy - Most Comprehensive Explanation!",
+    "channel": "Medicosis Perfectionalis",
+    "duration_seconds": 1851,
+    "language": "English",
+    "difficulty": "intermediate",
+    "topic": "Hypersensitivity Reactions and Autoimmunity",
+    "objectives": [],
+    "verified_at": "2026-12-02",
+    "verification_source": "YouTube oEmbed + watch page (title, channel, duration) on 2026-12-02",
+    "chapter_ids": [
+      "m8-hypersensitivity-autoimmunity"
+    ],
+    "chapter_id": "m8-hypersensitivity-autoimmunity",
+    "view_count": 338538,
+    "relevance_note": "Covers all four hypersensitivity types with mechanisms and clinical examples."
+  },
+  {
+    "id": "video-Z_SNpo0aW34-m8-immunofluorescence-flow",
+    "youtube_id": "Z_SNpo0aW34",
+    "url": "https://www.youtube.com/watch?v=Z_SNpo0aW34",
+    "title": "Immunofluorescence | Direct and Indirect Immunofluorescence | clinical application of IF.",
+    "channel": "Animated biology With arpan",
+    "duration_seconds": 439,
+    "language": "English",
+    "difficulty": "beginner",
+    "topic": "Immunofluorescence, Flow Cytometry and Quality Control",
+    "objectives": [],
+    "verified_at": "2026-12-02",
+    "verification_source": "YouTube oEmbed + watch page (title, channel, duration) on 2026-12-02",
+    "chapter_ids": [
+      "m8-immunofluorescence-flow"
+    ],
+    "chapter_id": "m8-immunofluorescence-flow",
+    "view_count": 147915,
+    "relevance_note": "Explains direct and indirect immunofluorescence, their principles and clinical applications."
+  },
+  {
+    "id": "video-zg61a3BoR8Y-m8-antigens-antibodies",
+    "youtube_id": "zg61a3BoR8Y",
+    "url": "https://www.youtube.com/watch?v=zg61a3BoR8Y",
+    "title": "Immunology | Antibody Structure & Function",
+    "channel": "Ninja Nerd",
+    "duration_seconds": 2276,
+    "language": "English",
+    "difficulty": "intermediate",
+    "topic": "Antigens, Antibodies and Immunoglobulin Classes",
+    "objectives": [],
+    "verified_at": "2026-12-02",
+    "verification_source": "YouTube oEmbed + watch page (title, channel, duration) on 2026-12-02",
+    "chapter_ids": [
+      "m8-antigens-antibodies"
+    ],
+    "chapter_id": "m8-antigens-antibodies",
+    "view_count": 1295643,
+    "relevance_note": "Detailed lecture on antibody structure, antigen-binding sites and the five immunoglobulin classes."
+  },
+  {
+    "id": "video-Uc4nq4Lazo4-m8-complement",
+    "youtube_id": "Uc4nq4Lazo4",
+    "url": "https://www.youtube.com/watch?v=Uc4nq4Lazo4",
+    "title": "The Complement System: Classical, Lectin, and Alternative Pathways",
+    "channel": "Professor Dave Explains",
+    "duration_seconds": 1149,
+    "language": "English",
+    "difficulty": "beginner",
+    "topic": "Complement System and Immune Responses",
+    "objectives": [],
+    "verified_at": "2026-12-02",
+    "verification_source": "YouTube oEmbed + watch page (title, channel, duration) on 2026-12-02",
+    "chapter_ids": [
+      "m8-complement"
+    ],
+    "chapter_id": "m8-complement",
+    "view_count": 781532,
+    "relevance_note": "Explains the classical, lectin and alternative complement pathways and their immune functions."
+  },
+  {
+    "id": "video-9_uTdCHp7vI-m8-innate-adaptive",
+    "youtube_id": "9_uTdCHp7vI",
+    "url": "https://www.youtube.com/watch?v=9_uTdCHp7vI",
+    "title": "The Immune System: Innate Defenses and Adaptive Defenses",
+    "channel": "Professor Dave Explains",
+    "duration_seconds": 823,
+    "language": "English",
+    "difficulty": "beginner",
+    "topic": "Innate and Adaptive Immunity",
+    "objectives": [],
+    "verified_at": "2026-12-02",
+    "verification_source": "YouTube oEmbed + watch page (title, channel, duration) on 2026-12-02",
+    "chapter_ids": [
+      "m8-innate-adaptive"
+    ],
+    "chapter_id": "m8-innate-adaptive",
+    "view_count": 673439,
+    "relevance_note": "Compares innate and adaptive defences, including barriers, phagocytosis and lymphocyte responses."
+  },
+  {
+    "id": "video-gR84OJ_EGxk-m8-intro-immunology",
+    "youtube_id": "gR84OJ_EGxk",
+    "url": "https://www.youtube.com/watch?v=gR84OJ_EGxk",
+    "title": "Introduction to the immune system",
+    "channel": "Osmosis from Elsevier",
+    "duration_seconds": 990,
+    "language": "English",
+    "difficulty": "beginner",
+    "topic": "Introduction to Immunology and Immune Cells",
+    "objectives": [],
+    "verified_at": "2026-12-02",
+    "verification_source": "YouTube oEmbed + watch page (title, channel, duration) on 2026-12-02",
+    "chapter_ids": [
+      "m8-intro-immunology"
+    ],
+    "chapter_id": "m8-intro-immunology",
+    "view_count": 669087,
+    "relevance_note": "Overview of immune organs, cells and the innate and adaptive response for beginners."
+  },
+  {
+    "id": "video-b6XbuS34TGo-m8-immunodeficiency-transplant",
+    "youtube_id": "b6XbuS34TGo",
+    "url": "https://www.youtube.com/watch?v=b6XbuS34TGo",
+    "title": "Transplant Immunology",
+    "channel": "Maureen Richards",
+    "duration_seconds": 1741,
+    "language": "English",
+    "difficulty": "intermediate",
+    "topic": "Immunodeficiency and Transplantation Immunology",
+    "objectives": [],
+    "verified_at": "2026-12-02",
+    "verification_source": "YouTube oEmbed + watch page (title, channel, duration) on 2026-12-02",
+    "chapter_ids": [
+      "m8-immunodeficiency-transplant"
+    ],
+    "chapter_id": "m8-immunodeficiency-transplant",
+    "view_count": 107133,
+    "relevance_note": "Lecture on transplant immunology, HLA matching, rejection types and graft-versus-host disease."
+  },
+  {
+    "id": "video-5H9UPlA6-Sc-m8-innate-adaptive",
+    "youtube_id": "5H9UPlA6-Sc",
+    "url": "https://www.youtube.com/watch?v=5H9UPlA6-Sc",
+    "title": "Immunity - रोग प्रतिरोधक क्षमता || Types -  (Innate, Acquired, Active, Passive, Natural, Artificial)",
+    "channel": "Paramedical Vigyan",
+    "duration_seconds": 1222,
+    "language": "Hindi",
+    "difficulty": "beginner",
+    "topic": "Innate and Adaptive Immunity",
+    "objectives": [],
+    "verified_at": "2026-12-02",
+    "verification_source": "YouTube oEmbed + watch page (title, channel, duration) on 2026-12-02",
+    "chapter_ids": [
+      "m8-innate-adaptive"
+    ],
+    "chapter_id": "m8-innate-adaptive",
+    "view_count": 104165,
+    "relevance_note": "Distinguishes innate and acquired immunity with active and passive subtypes."
+  },
+  {
+    "id": "video-djt8wnP2DOo-m8-intro-immunology",
+    "youtube_id": "djt8wnP2DOo",
+    "url": "https://www.youtube.com/watch?v=djt8wnP2DOo",
+    "title": "Cells of immune system in hindi | B lymphocytes | T lymphocytes | Macrophages | Immunology",
+    "channel": "MLT Education Point",
+    "duration_seconds": 924,
+    "language": "Hindi",
+    "difficulty": "beginner",
+    "topic": "Introduction to Immunology and Immune Cells",
+    "objectives": [],
+    "verified_at": "2026-12-02",
+    "verification_source": "YouTube oEmbed + watch page (title, channel, duration) on 2026-12-02",
+    "chapter_ids": [
+      "m8-intro-immunology"
+    ],
+    "chapter_id": "m8-intro-immunology",
+    "view_count": 100019,
+    "relevance_note": "Introduces the main immune cells, including B and T lymphocytes and macrophages."
+  },
+  {
+    "id": "video-ncL98_r-pLs-m8-serology-techniques",
+    "youtube_id": "ncL98_r-pLs",
+    "url": "https://www.youtube.com/watch?v=ncL98_r-pLs",
+    "title": "Serology Tests - method of Ag-Ab Detection - Agglutination - ELISA - Immuno chromatography",
+    "channel": "Monu Tutorials Academy",
+    "duration_seconds": 816,
+    "language": "Hindi",
+    "difficulty": "beginner",
+    "topic": "Serological Techniques: Agglutination, Precipitation and ELISA",
+    "objectives": [],
+    "verified_at": "2026-12-02",
+    "verification_source": "YouTube oEmbed + watch page (title, channel, duration) on 2026-12-02",
+    "chapter_ids": [
+      "m8-serology-techniques"
+    ],
+    "chapter_id": "m8-serology-techniques",
+    "view_count": 73722,
+    "relevance_note": "Compares agglutination, precipitation, ELISA and rapid immunochromatographic methods."
+  },
+  {
+    "id": "video-iDOOPo0ceKw-m8-immunodeficiency-transplant",
+    "youtube_id": "iDOOPo0ceKw",
+    "url": "https://www.youtube.com/watch?v=iDOOPo0ceKw",
+    "title": "Organ and Tissue Transplantation | Definition,Types, Immune Reactions | Graft Rejection In Hindi",
+    "channel": "SOUL By SWATI",
+    "duration_seconds": 2303,
+    "language": "Hindi",
+    "difficulty": "intermediate",
+    "topic": "Immunodeficiency and Transplantation Immunology",
+    "objectives": [],
+    "verified_at": "2026-12-02",
+    "verification_source": "YouTube oEmbed + watch page (title, channel, duration) on 2026-12-02",
+    "chapter_ids": [
+      "m8-immunodeficiency-transplant"
+    ],
+    "chapter_id": "m8-immunodeficiency-transplant",
+    "view_count": 2445,
+    "relevance_note": "Covers transplant types, MHC matching and hyperacute, acute and chronic graft rejection."
+  },
+  {
+    "id": "video-RABbSY9zrL4-m8-hypersensitivity-autoimmunity",
+    "youtube_id": "RABbSY9zrL4",
+    "url": "https://www.youtube.com/watch?v=RABbSY9zrL4",
+    "title": "Hypersensitivity reactions | Hypersensitivity in hindi | Hypersensitivity",
+    "channel": "Monu Tutorials Academy",
+    "duration_seconds": 1517,
+    "language": "Hindi",
+    "difficulty": "beginner",
+    "topic": "Hypersensitivity Reactions and Autoimmunity",
+    "objectives": [],
+    "verified_at": "2026-12-02",
+    "verification_source": "YouTube oEmbed + watch page (title, channel, duration) on 2026-12-02",
+    "chapter_ids": [
+      "m8-hypersensitivity-autoimmunity"
+    ],
+    "chapter_id": "m8-hypersensitivity-autoimmunity",
+    "view_count": 281627,
+    "relevance_note": "Classifies and explains types I-IV hypersensitivity reactions with examples."
+  },
+  {
+    "id": "video-wL0TvCugLkw-m8-complement",
+    "youtube_id": "wL0TvCugLkw",
+    "url": "https://www.youtube.com/watch?v=wL0TvCugLkw",
+    "title": "Complement system in Hindi | complement pathway",
+    "channel": "Shomu's Biology",
+    "duration_seconds": 1631,
+    "language": "Hindi",
+    "difficulty": "beginner",
+    "topic": "Complement System and Immune Responses",
+    "objectives": [],
+    "verified_at": "2026-12-02",
+    "verification_source": "YouTube oEmbed + watch page (title, channel, duration) on 2026-12-02",
+    "chapter_ids": [
+      "m8-complement"
+    ],
+    "chapter_id": "m8-complement",
+    "view_count": 78820,
+    "relevance_note": "Explains the complement pathways, membrane attack complex and biological effects."
+  },
+  {
+    "id": "video-YPh1H-a0nnk-m8-antigens-antibodies",
+    "youtube_id": "YPh1H-a0nnk",
+    "url": "https://www.youtube.com/watch?v=YPh1H-a0nnk",
+    "title": "Antibody | Immunoglobin | Agglutinin | Structure | Function | Types | एंटीबॉडी क्या है?",
+    "channel": "Paramedical Vigyan",
+    "duration_seconds": 1303,
+    "language": "Hindi",
+    "difficulty": "beginner",
+    "topic": "Antigens, Antibodies and Immunoglobulin Classes",
+    "objectives": [],
+    "verified_at": "2026-12-02",
+    "verification_source": "YouTube oEmbed + watch page (title, channel, duration) on 2026-12-02",
+    "chapter_ids": [
+      "m8-antigens-antibodies"
+    ],
+    "chapter_id": "m8-antigens-antibodies",
+    "view_count": 35920,
+    "relevance_note": "Explains antibody structure, immunoglobulin classes and their functions."
+  },
+  {
+    "id": "video-_0Kw77NaiQU-m8-immunofluorescence-flow",
+    "youtube_id": "_0Kw77NaiQU",
+    "url": "https://www.youtube.com/watch?v=_0Kw77NaiQU",
+    "title": "Flowcytometry in Hindi | Mechanism | Forward & Side Scattering | MLT| NURSING | Pharmacy",
+    "channel": "Jiyashanky MEDICAL EDUCATION",
+    "duration_seconds": 682,
+    "language": "Hindi",
+    "difficulty": "beginner",
+    "topic": "Immunofluorescence, Flow Cytometry and Quality Control",
+    "objectives": [],
+    "verified_at": "2026-12-02",
+    "verification_source": "YouTube oEmbed + watch page (title, channel, duration) on 2026-12-02",
+    "chapter_ids": [
+      "m8-immunofluorescence-flow"
+    ],
+    "chapter_id": "m8-immunofluorescence-flow",
+    "view_count": 11405,
+    "relevance_note": "Explains flow cytometry optics, forward and side scatter, and fluorescence-based cell analysis."
+  },
+  {
+    "id": "video-g00Y-bytGXw-m8-serology-techniques",
+    "youtube_id": "g00Y-bytGXw",
+    "url": "https://www.youtube.com/watch?v=g00Y-bytGXw",
+    "title": "Lecture On Mechanisms of Ag-Ab Reactions Explained | Diagnostic Immunology & Serology | MBBS | Santiniketan Medical College",
+    "channel": "Santiniketan Medical College",
+    "duration_seconds": 2879,
+    "language": "English",
+    "difficulty": "intermediate",
+    "topic": "Serological Techniques: Agglutination, Precipitation and ELISA",
+    "objectives": [],
+    "verified_at": "2026-12-02",
+    "verification_source": "YouTube oEmbed + watch page (title, channel, duration) on 2026-12-02",
+    "chapter_ids": [
+      "m8-serology-techniques"
+    ],
+    "chapter_id": "m8-serology-techniques",
+    "view_count": 0,
+    "relevance_note": "Explains precipitation, agglutination, complement fixation and ELISA/immunofluorescence as antigen-antibody detection methods."
+  }
+]

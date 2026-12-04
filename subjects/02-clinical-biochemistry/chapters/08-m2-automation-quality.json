@@ -1,0 +1,226 @@
+{
+  "id": "m2-automation-quality",
+  "slug": "m2-automation-quality",
+  "title": "Automation, Quality Control and Laboratory Informatics",
+  "subtitle": "Analysers, Westgard rules and the electronic result",
+  "tier": "A",
+  "scope_label": "core",
+  "order": 8,
+  "estimated_minutes": 75,
+  "content_status": "expanded",
+  "version": 2,
+  "objectives": [
+    "Explain analyser types.",
+    "Explain calibration and traceability.",
+    "Explain internal quality control.",
+    "Explain external quality assessment.",
+    "Explain laboratory information systems."
+  ],
+  "bloom": {
+    "understand": [
+      "Analyser types",
+      "Laboratory information systems"
+    ],
+    "apply": [
+      "Calibration and traceability"
+    ],
+    "analyze": [
+      "Internal quality control"
+    ],
+    "evaluate": [
+      "External quality assessment"
+    ]
+  },
+  "topics": [
+    {
+      "id": "m2-automation-quality-t1",
+      "slug": "analyser-types",
+      "title": "Analyser types",
+      "tier": "A",
+      "bloom_level": "understand",
+      "summary": "Continuous flow, discrete, random access and total laboratory automation.",
+      "video_id": null
+    },
+    {
+      "id": "m2-automation-quality-t2",
+      "slug": "calibration-and-traceability",
+      "title": "Calibration and traceability",
+      "tier": "A",
+      "bloom_level": "apply",
+      "summary": "Calibrators, metrological traceability and calibration verification.",
+      "video_id": null
+    },
+    {
+      "id": "m2-automation-quality-t3",
+      "slug": "internal-quality-control",
+      "title": "Internal quality control",
+      "tier": "A",
+      "bloom_level": "analyze",
+      "summary": "Control materials, Levey-Jennings charts and Westgard rules.",
+      "video_id": null
+    },
+    {
+      "id": "m2-automation-quality-t4",
+      "slug": "external-quality-assessment",
+      "title": "External quality assessment",
+      "tier": "A",
+      "bloom_level": "evaluate",
+      "summary": "Proficiency testing, peer groups and corrective action.",
+      "video_id": null
+    },
+    {
+      "id": "m2-automation-quality-t5",
+      "slug": "laboratory-information-systems",
+      "title": "Laboratory information systems",
+      "tier": "B",
+      "bloom_level": "understand",
+      "summary": "Order entry, interfaces, autoverification and data security.",
+      "video_id": null
+    }
+  ],
+  "sections": {
+    "definitions": [
+      {
+        "term": "Calibration",
+        "definition": "The process of establishing the relationship between an analytical signal and the concentration of the analyte using materials of known value."
+      },
+      {
+        "term": "Metrological traceability",
+        "definition": "An unbroken chain of calibrations, each contributing to the measurement uncertainty, linking a result to a defined reference."
+      },
+      {
+        "term": "Commutable control material",
+        "definition": "A control material that behaves like a patient sample in the assay, so that bias estimates apply to clinical specimens."
+      },
+      {
+        "term": "External quality assessment",
+        "definition": "An inter-laboratory programme in which unknown samples are analysed and results compared with peers or a reference value to assess performance."
+      },
+      {
+        "term": "Random error",
+        "definition": "Imprecision that varies unpredictably in direction and magnitude between runs, producing scatter around the mean."
+      },
+      {
+        "term": "Systematic error",
+        "definition": "A consistent bias in one direction caused by calibration, reagent, instrument or method factors."
+      }
+    ],
+    "lab_principle": "Automated analysers pipette samples and reagents, incubate, measure and calculate results. Middleware applies rules such as delta checks and autoverification. Calibration must be traceable to a reference material or method. QC materials should be commutable and stored correctly.",
+    "reagents": [],
+    "procedure": [],
+    "formulas": [],
+    "reference_ranges": [],
+    "clinical_significance": [
+      "Autoverification rules must be validated and reviewed; they should flag implausible or critical results.",
+      "A QC failure can be random or systematic; the pattern of failure guides the investigation."
+    ],
+    "common_errors": [
+      "Releasing patient results after a failed QC without investigation.",
+      "Using expired or improperly stored control material.",
+      "Treating a warning rule as a rejection rule without checking the pattern."
+    ],
+    "quality_control": [
+      "Run two levels of QC at the start of the shift and after maintenance.",
+      "Apply Westgard rules and document corrective action.",
+      "Participate in EQA and review unacceptable results."
+    ],
+    "revision_notes": [
+      "1-3s, 2-2s, R-4s, 4-1s and 10x are rejection rules; 1-2s is a warning.",
+      "Calibration ≠ QC.",
+      "EQA assesses inter-laboratory comparability.",
+      "Autoverification rules must be validated.",
+      "Carry-over is assessed by analysing a high-concentration sample followed by a low-concentration sample; a rise in the low sample indicates inadequate probe washing.",
+      "A shift in the Levey-Jennings mean suggests a systematic problem such as a new reagent lot or calibration; increasing scatter suggests random error such as pipetting or bubbles.",
+      "Commutability matters in EQA: a material that behaves differently from patient samples can give a misleading picture of method agreement.",
+      "Autoverification rules must be validated against manual review before release and must include delta checks, interference limits and critical value alerts."
+    ],
+    "theory": [
+      {
+        "heading": "Analyser designs and the analytical workflow",
+        "tier": "A",
+        "bloom_level": "understand",
+        "body": "Automated chemistry analysers differ in how they move samples and reagents. Continuous-flow systems pump samples and reagents through a common manifold in a stream separated by air bubbles; they are historically important but have largely been replaced. Discrete analysers process each sample in its own reaction cuvette, which reduces carry-over and allows random access to different tests on the same sample. Random-access analysers can perform any combination of assays in any order, which suits busy laboratories, while batch analysers are efficient for large runs of a single test. Total laboratory automation connects sample sorting, centrifugation, aliquoting, analysis and storage with track systems and middleware. Whatever the design, the analytical chain includes positive sample identification, clot detection, pipetting, incubation, measurement and calculation. Carry-over from a high-concentration sample to the next can cause false results, so probe washing and carry-over checks are part of verification. The choice of platform depends on workload, test menu, turnaround time, space and the ability to integrate with the laboratory information system. Sample barcoding and two-way interfaces reduce transcription errors, but the analyser still needs a valid sample volume and a clot-free aspirate.",
+        "source": "Tietz Fundamentals of Clinical Chemistry and Molecular Diagnostics"
+      },
+      {
+        "heading": "Calibration, traceability and verification",
+        "tier": "A",
+        "bloom_level": "apply",
+        "body": "Calibration establishes the relationship between the signal produced by the analyser and the concentration of the analyte. Calibrators are materials with assigned values, and those values should be traceable through an unbroken chain of comparisons to a reference material or reference measurement procedure of higher order. Metrological traceability is what allows results from different laboratories and different platforms to be comparable. A calibrator is not a control: calibration sets the scale, whereas control materials monitor whether the scale remains valid over time. Calibration verification confirms that a new lot, a new reagent or a major maintenance event has not changed the relationship, and linearity studies check the range over which the method remains proportional. The limit of detection and limit of quantification describe the lowest concentrations that can be reliably detected or measured. Calibration must be repeated after lot changes, major repairs and at intervals defined by the manufacturer and the laboratory's own verification data. A calibration curve that is forced through zero or extrapolated beyond the highest standard can hide a real bias.",
+        "source": "Henry's Clinical Diagnosis and Management by Laboratory Methods"
+      },
+      {
+        "heading": "Internal QC, external assessment and interpretation",
+        "tier": "A",
+        "bloom_level": "analyze",
+        "body": "Internal quality control uses stabilised materials with known target values, analysed alongside patient samples, to detect analytical error. Results are plotted on Levey-Jennings charts, and Westgard rules define when a run should be rejected. A 1-2s result is a warning; 1-3s, 2-2s, R-4s, 4-1s and 10x indicate systematic or random error depending on the pattern. Random error produces scattered results and often points to pipetting, bubbles or electrical noise; systematic error shifts the mean and suggests calibration, reagent or temperature problems. Control materials should be commutable, stored correctly and run at clinically relevant concentrations, usually at least two levels. External quality assessment, also called proficiency testing, sends unknown samples to many laboratories and compares each result with a peer group or reference value. Poor EQA performance requires root-cause analysis and documented corrective action, not simply a repeat run. Results should not be released while QC is out of control unless the laboratory has a documented, authorised process for handling the affected samples. The choice of Westgard rules should reflect the assay's precision and the clinical consequence of an error, not a single universal set.",
+        "source": "CLSI. Statistical Quality Control for Quantitative Measurement Procedures"
+      }
+    ]
+  },
+  "mcqs": [
+    {
+      "id": "m2-automation-quality-q01",
+      "stem": "A single QC result exceeding the mean by more than 3 SD should be:",
+      "options": [
+        "Accepted",
+        "Rejected and investigated",
+        "Repeated without action",
+        "Ignored if the patient looks well"
+      ],
+      "correct_index": 1,
+      "explanation": "The 1-3s Westgard rule indicates rejection; the run should be investigated before patient results are released.",
+      "bloom_level": "apply",
+      "tier": "A",
+      "difficulty": "easy",
+      "source_type": "practice_question",
+      "source_reference": ""
+    }
+  ],
+  "exam_questions": [
+    {
+      "id": "m2-automation-quality-e01",
+      "question": "Describe internal quality control and the main Westgard rules.",
+      "answer": "Internal QC uses control materials at clinically relevant levels, analysed with each run. Results are plotted on Levey-Jennings charts and assessed with statistical rules. The 1-2s rule is a warning; 1-3s, 2-2s, R-4s, 4-1s and 10x indicate rejection. The laboratory must investigate, correct and document before releasing patient results. QC is not the same as calibration: calibration establishes the measurement relationship, while QC verifies that the measurement remains in control.",
+      "marks": 10,
+      "type": "long_answer",
+      "bloom_level": "understand",
+      "tier": "A",
+      "source_type": "practice_question",
+      "source_reference": ""
+    }
+  ],
+  "viva": [
+    {
+      "id": "m2-automation-quality-v1",
+      "question": "What is the difference between calibration and quality control?",
+      "answer": "Calibration establishes the relationship between signal and concentration; QC verifies ongoing performance against expected values.",
+      "bloom_level": "understand",
+      "tier": "A"
+    },
+    {
+      "id": "m2-automation-quality-v2",
+      "question": "Why is EQA important?",
+      "answer": "It provides an external, independent check of accuracy and comparability that internal QC cannot provide.",
+      "bloom_level": "understand",
+      "tier": "A"
+    }
+  ],
+  "practicals": [],
+  "checklist": [
+    "I can explain: Analyser types.",
+    "I can explain: Calibration and traceability.",
+    "I can explain: Internal quality control.",
+    "I can explain: External quality assessment.",
+    "I can explain: Laboratory information systems.",
+    "I have attempted the practice MCQ and reviewed the explanation."
+  ],
+  "sources": [
+    "Rifai N, Horvath AR, Wittwer CT, eds. Tietz Textbook of Clinical Chemistry and Molecular Diagnostics. 6th ed. Elsevier.",
+    "Burtis CA, Bruns DE. Tietz Fundamentals of Clinical Chemistry and Molecular Diagnostics. 8th ed. Elsevier.",
+    "American Diabetes Association. Standards of Care in Diabetes.",
+    "KDIGO. Clinical Practice Guidelines for Kidney Disease.",
+    "World Health Organization. Use of Glycated Haemoglobin (HbA1c) in the Diagnosis of Diabetes Mellitus."
+  ],
+  "subject_id": "mclinical_biochemistry"
+}

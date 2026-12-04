@@ -1,0 +1,209 @@
+{
+  "id": "m10-electrophoresis-blotting",
+  "slug": "m10-electrophoresis-blotting",
+  "title": "Electrophoresis and Blotting Techniques",
+  "subtitle": "Separating by charge and size",
+  "tier": "A",
+  "scope_label": "core",
+  "order": 1,
+  "estimated_minutes": 75,
+  "content_status": "expanded",
+  "version": 2,
+  "objectives": [
+    "Explain electrophoresis principles",
+    "Explain agarose and polyacrylamide gels",
+    "Explain immunofixation and haemoglobin electrophoresis",
+    "Explain blotting techniques",
+    "Explain clinical applications"
+  ],
+  "bloom": {
+    "understand": [
+      "Electrophoresis principles",
+      "Blotting techniques"
+    ],
+    "apply": [
+      "Agarose and polyacrylamide gels",
+      "Immunofixation and haemoglobin electrophoresis"
+    ],
+    "analyze": [
+      "Clinical applications"
+    ]
+  },
+  "topics": [
+    {
+      "id": "m10-electrophoresis-blotting-t1",
+      "slug": "electrophoresis-principles",
+      "title": "Electrophoresis principles",
+      "tier": "A",
+      "bloom_level": "understand",
+      "summary": "Charge, size, gel matrix and buffer pH.",
+      "video_id": null
+    },
+    {
+      "id": "m10-electrophoresis-blotting-t2",
+      "slug": "agarose-and-polyacrylamide-gels",
+      "title": "Agarose and polyacrylamide gels",
+      "tier": "A",
+      "bloom_level": "apply",
+      "summary": "Separation ranges and applications.",
+      "video_id": null
+    },
+    {
+      "id": "m10-electrophoresis-blotting-t3",
+      "slug": "immunofixation-and-haemoglobin-electrophoresis",
+      "title": "Immunofixation and haemoglobin electrophoresis",
+      "tier": "A",
+      "bloom_level": "apply",
+      "summary": "Monoclonal proteins and haemoglobin variants.",
+      "video_id": null
+    },
+    {
+      "id": "m10-electrophoresis-blotting-t4",
+      "slug": "blotting-techniques",
+      "title": "Blotting techniques",
+      "tier": "A",
+      "bloom_level": "understand",
+      "summary": "Southern, Northern and Western blotting.",
+      "video_id": null
+    },
+    {
+      "id": "m10-electrophoresis-blotting-t5",
+      "slug": "clinical-applications",
+      "title": "Clinical applications",
+      "tier": "A",
+      "bloom_level": "analyze",
+      "summary": "Protein disorders, haemoglobinopathies and confirmation tests.",
+      "video_id": null
+    }
+  ],
+  "sections": {
+    "definitions": [
+      {
+        "term": "Electrophoresis",
+        "definition": "Migration of charged molecules through a supporting medium under the influence of an electric field."
+      },
+      {
+        "term": "Isoelectric point",
+        "definition": "The pH at which a molecule carries no net charge and therefore does not migrate in an electric field."
+      },
+      {
+        "term": "SDS-PAGE",
+        "definition": "Polyacrylamide gel electrophoresis in which sodium dodecyl sulfate denatures proteins and gives them a uniform negative charge, so separation depends mainly on molecular mass."
+      },
+      {
+        "term": "Immunofixation electrophoresis",
+        "definition": "Electrophoresis followed by application of specific antisera to precipitate and identify the heavy and light chain type of a monoclonal immunoglobulin."
+      },
+      {
+        "term": "M protein",
+        "definition": "A homogeneous immunoglobulin produced by a single clone of plasma cells, seen as a narrow band on serum protein electrophoresis."
+      },
+      {
+        "term": "Western blot",
+        "definition": "Transfer of proteins from a gel to a membrane followed by antibody-based detection of a specific protein."
+      }
+    ],
+    "lab_principle": "",
+    "reagents": [],
+    "procedure": [],
+    "formulas": [],
+    "reference_ranges": [],
+    "clinical_significance": [],
+    "common_errors": [],
+    "quality_control": [],
+    "revision_notes": [
+      "This is an outline chapter. The verified scope is the 5 topics listed above.",
+      "Detailed theory, practical procedure and a full question bank are being authored.",
+      "Use the practice MCQ and viva questions to check recall before moving on.",
+      "Mobility reflects the charge-to-mass ratio; SDS-PAGE removes charge differences so proteins separate by molecular mass.",
+      "A monoclonal band is narrow and restricted; immunofixation identifies its heavy and light chain, but a band alone does not prove malignancy.",
+      "HbA2 is raised in beta-thalassaemia trait but can be lowered by iron deficiency, and a normal HbA2 does not exclude alpha-thalassaemia.",
+      "Southern blotting detects DNA, Northern blotting RNA and Western blotting protein; each needs a positive control and a size marker."
+    ],
+    "theory": [
+      {
+        "heading": "Migration depends on charge, size and the gel matrix",
+        "tier": "A",
+        "bloom_level": "understand",
+        "body": "In an electric field, a charged molecule moves toward the electrode of opposite charge. Mobility depends on charge, size, shape, buffer pH and the supporting matrix. A protein's net charge is set by pH relative to its isoelectric point; above the pI it is negative and migrates to the anode, below it positive and migrates to the cathode. Agarose has large pores and separates proteins and DNA fragments over a wide size range. Polyacrylamide has smaller, controllable pores and, with sodium dodecyl sulfate, gives proteins a uniform negative charge so that separation follows molecular mass. In SDS-PAGE, smaller proteins travel farther. Buffer ionic strength, voltage, temperature and electroendosmosis affect migration and reproducibility. In the laboratory, samples and controls must run on the same gel with the same buffer, voltage and time; a shifted albumin band or a distorted pattern often indicates a buffer or gel problem rather than disease. Capillary electrophoresis performs the same separation in a narrow tube with on-line detection and is widely used for serum proteins and haemoglobin. The gel is both a sieve and a support, and its concentration is chosen for the size range of interest.",
+        "source": "Tietz Fundamentals of Clinical Chemistry and Molecular Diagnostics"
+      },
+      {
+        "heading": "Serum protein electrophoresis, immunofixation and haemoglobin separation",
+        "tier": "B",
+        "bloom_level": "apply",
+        "body": "Serum protein electrophoresis separates albumin, alpha-1, alpha-2, beta and gamma fractions. A narrow, restricted band in the gamma or beta region suggests a monoclonal protein. Immunofixation uses antisera against IgG, IgA, IgM, kappa and lambda to identify the heavy and light chain type, while capillary systems give similar information with better resolution. Haemoglobin electrophoresis separates variants according to charge. Alkaline pH is usual, and acid pH or capillary methods help distinguish variants with similar mobility. HbA2 measurement supports beta-thalassaemia trait, while HbF and variant bands are interpreted with the blood count. Blotting extends separation: DNA is transferred to a membrane for Southern blotting, RNA for Northern blotting and protein for Western blotting, followed by hybridisation or antibody detection. Each step needs a positive control and a size marker. Transfer efficiency, blocking, washing stringency and probe or antibody specificity determine whether a band is true or artefact. Quantitation of the monoclonal band, together with serum free light chains where appropriate, is more useful for monitoring than the presence of the band alone, and urine immunofixation is often needed when serum studies are negative. For haemoglobin, the migration position is compared with known controls and variant quantification is method-specific.",
+        "source": "Keren DF, Protein Electrophoresis in Clinical Diagnosis; Tietz Fundamentals of Clinical Chemistry and Molecular Diagnostics"
+      },
+      {
+        "heading": "Interpretation, pitfalls and quality control",
+        "tier": "A",
+        "bloom_level": "analyze",
+        "body": "A monoclonal band must be interpreted with its size, immunoglobulin type, serum free light chains, urine studies and clinical features. A small band can be missed when it co-migrates with a normal fraction, and a polyclonal increase caused by inflammation should not be called monoclonal. In haemoglobinopathy testing, recent transfusion, iron deficiency and age alter the pattern; a normal HbA2 does not exclude alpha-thalassaemia, and silent or compound variants may need DNA testing. Pre-analytical problems include haemolysis, lipaemia, fibrin and prolonged storage, which produce extra bands or poor resolution. Analytical problems include incorrect buffer pH, exhausted buffer, overloading, uneven cooling and incomplete staining or destaining. Quality control includes a normal and an abnormal control on each run, checks of buffer and gel lot, and documented acceptance criteria. Post-analytically, reflex testing should follow a written algorithm, and a new monoclonal protein or a variant haemoglobin should be communicated as a critical finding and confirmed by an appropriate method. A normal control confirms that the method can separate and stain correctly, but it does not prove that a low-abundance band would be detected, so the sensitivity limit should be known. Clinical details such as immunosuppression, renal failure and recent vaccination help distinguish a transient reactive pattern from a clonal one.",
+        "source": "Bain BJ, Haemoglobinopathy Diagnosis; Keren DF, Protein Electrophoresis in Clinical Diagnosis; CLSI EP07 Interference Testing in Clinical Chemistry"
+      }
+    ]
+  },
+  "mcqs": [
+    {
+      "id": "m10-electrophoresis-blotting-q01",
+      "stem": "Haemoglobin electrophoresis is used mainly to:",
+      "options": [
+        "Measure iron stores",
+        "Detect haemoglobin variants",
+        "Count reticulocytes",
+        "Assess platelet function"
+      ],
+      "correct_index": 1,
+      "explanation": "Different haemoglobins migrate differently according to charge, allowing detection of variants such as HbS, HbC and HbE and quantification of HbA2 and HbF.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "easy",
+      "source_type": "practice_question",
+      "source_reference": ""
+    }
+  ],
+  "exam_questions": [
+    {
+      "id": "m10-electrophoresis-blotting-e01",
+      "question": "Explain the principle of electrophoresis and describe its use in protein disorders.",
+      "marks": 10,
+      "type": "long_answer",
+      "answer": "Electrophoresis separates charged molecules in an electric field; the gel matrix and buffer determine mobility. Serum protein electrophoresis separates albumin, alpha, beta and gamma globulins, and immunofixation identifies monoclonal bands. Capillary electrophoresis is now common and offers high resolution and automation.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "source_type": "practice_question",
+      "source_reference": ""
+    }
+  ],
+  "viva": [
+    {
+      "id": "m10-electrophoresis-blotting-v01",
+      "question": "Why is SDS used in polyacrylamide gel electrophoresis?",
+      "answer": "SDS denatures proteins and gives them a uniform negative charge, so separation depends mainly on molecular size.",
+      "bloom_level": "understand",
+      "tier": "A"
+    },
+    {
+      "id": "m10-electrophoresis-blotting-v02",
+      "question": "What is a monoclonal band?",
+      "answer": "A narrow band produced by a single clone of plasma cells secreting a homogeneous immunoglobulin, seen in myeloma and related disorders.",
+      "bloom_level": "understand",
+      "tier": "A"
+    }
+  ],
+  "practicals": [],
+  "checklist": [
+    "Read each listed topic and write a one-line summary.",
+    "Define the key terms in your own words.",
+    "Attempt the practice MCQ and review the explanation.",
+    "Answer the viva questions aloud without looking at the model answers."
+  ],
+  "sources": [
+    "Burtis CA, Bruns DE. Tietz Fundamentals of Clinical Chemistry and Molecular Diagnostics. Elsevier.",
+    "Burtis CA, Ashwood ER, Bruns DE. Tietz Textbook of Clinical Chemistry and Molecular Diagnostics.",
+    "Clinical and Laboratory Standards Institute. Molecular Diagnostic Methods.",
+    "World Health Organization. Point-of-Care Testing: Landscape and Guidance."
+  ],
+  "subject_id": "mmolecular_diagnostics"
+}

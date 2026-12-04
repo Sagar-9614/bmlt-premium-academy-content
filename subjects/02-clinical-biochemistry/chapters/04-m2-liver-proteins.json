@@ -1,0 +1,228 @@
+{
+  "id": "m2-liver-proteins",
+  "slug": "m2-liver-proteins",
+  "title": "Proteins, Liver Function and Plasma Enzymes",
+  "subtitle": "Albumin, bilirubin and the patterns of liver injury",
+  "tier": "A",
+  "scope_label": "core",
+  "order": 4,
+  "estimated_minutes": 95,
+  "content_status": "expanded",
+  "version": 2,
+  "objectives": [
+    "Explain plasma proteins.",
+    "Explain bilirubin metabolism.",
+    "Explain hepatocellular enzymes.",
+    "Explain cholestatic enzymes.",
+    "Explain synthetic function."
+  ],
+  "bloom": {
+    "remember": [
+      "Plasma proteins"
+    ],
+    "understand": [
+      "Bilirubin metabolism"
+    ],
+    "apply": [
+      "Hepatocellular enzymes"
+    ],
+    "analyze": [
+      "Cholestatic enzymes"
+    ],
+    "evaluate": [
+      "Synthetic function"
+    ]
+  },
+  "topics": [
+    {
+      "id": "m2-liver-proteins-t1",
+      "slug": "plasma-proteins",
+      "title": "Plasma proteins",
+      "tier": "A",
+      "bloom_level": "remember",
+      "summary": "Albumin, globulins, fibrinogen and transport proteins.",
+      "video_id": null
+    },
+    {
+      "id": "m2-liver-proteins-t2",
+      "slug": "bilirubin-metabolism",
+      "title": "Bilirubin metabolism",
+      "tier": "A",
+      "bloom_level": "understand",
+      "summary": "Unconjugated and conjugated bilirubin, urobilinogen and jaundice.",
+      "video_id": null
+    },
+    {
+      "id": "m2-liver-proteins-t3",
+      "slug": "hepatocellular-enzymes",
+      "title": "Hepatocellular enzymes",
+      "tier": "A",
+      "bloom_level": "apply",
+      "summary": "ALT, AST and their tissue distribution.",
+      "video_id": null
+    },
+    {
+      "id": "m2-liver-proteins-t4",
+      "slug": "cholestatic-enzymes",
+      "title": "Cholestatic enzymes",
+      "tier": "A",
+      "bloom_level": "analyze",
+      "summary": "Alkaline phosphatase and gamma-glutamyl transferase.",
+      "video_id": null
+    },
+    {
+      "id": "m2-liver-proteins-t5",
+      "slug": "synthetic-function",
+      "title": "Synthetic function",
+      "tier": "A",
+      "bloom_level": "evaluate",
+      "summary": "Albumin, INR, cholinesterase and prognostic value.",
+      "video_id": null
+    }
+  ],
+  "sections": {
+    "definitions": [
+      {
+        "term": "Unconjugated bilirubin",
+        "definition": "The lipid-soluble bilirubin-albumin complex produced from haem before hepatic conjugation; it is not filtered by the kidney in significant amounts."
+      },
+      {
+        "term": "Conjugated bilirubin",
+        "definition": "Bilirubin esterified with glucuronic acid in the liver, water-soluble and excreted in bile; it appears in urine when plasma levels rise."
+      },
+      {
+        "term": "Alanine aminotransferase",
+        "definition": "A cytosolic aminotransferase concentrated in hepatocytes that catalyses transfer of an amino group from alanine to alpha-ketoglutarate; a sensitive marker of hepatocellular injury."
+      },
+      {
+        "term": "Alkaline phosphatase",
+        "definition": "A membrane-bound phosphatase active at alkaline pH, present in bile canaliculi, bone, placenta and intestine; raised in cholestasis and increased bone turnover."
+      },
+      {
+        "term": "INR",
+        "definition": "The prothrombin time ratio raised to the power of the international sensitivity index, standardising thromboplastin reagents for monitoring vitamin K antagonist therapy."
+      },
+      {
+        "term": "Cholestasis",
+        "definition": "Impaired bile formation or flow, intrahepatic or extrahepatic, producing raised ALP and GGT and often conjugated hyperbilirubinaemia."
+      }
+    ],
+    "lab_principle": "Albumin is measured by dye-binding methods such as bromocresol green or purple. Bilirubin is measured by diazo or enzymatic methods, with fractionation when needed. ALT, AST, ALP and GGT are measured by IFCC-recommended enzymatic assays. Haemolysis and lipaemia can interfere.",
+    "reagents": [],
+    "procedure": [],
+    "formulas": [],
+    "reference_ranges": [],
+    "clinical_significance": [
+      "A raised ALT with a normal ALP suggests hepatocellular injury; a raised ALP with a normal ALT suggests cholestasis or a non-hepatic source.",
+      "Low albumin and prolonged INR in chronic liver disease indicate impaired synthetic function and worse prognosis."
+    ],
+    "common_errors": [
+      "Attributing a raised AST only to the liver; AST is also present in skeletal and cardiac muscle.",
+      "Ignoring haemolysis as a cause of falsely raised AST and LDH.",
+      "Interpreting bilirubin without fractionation when classifying jaundice."
+    ],
+    "quality_control": [
+      "Run two levels of chemistry QC and apply Westgard rules.",
+      "Check sample integrity for haemolysis, lipaemia and icterus.",
+      "Participate in EQA for liver enzymes and bilirubin."
+    ],
+    "revision_notes": [
+      "ALT/AST predominant = hepatocellular; ALP/GGT predominant = cholestatic.",
+      "Albumin half-life ≈20 days; INR reflects clotting factor synthesis.",
+      "Unconjugated bilirubin is albumin-bound; conjugated bilirubin is water-soluble.",
+      "AST is also found in muscle and red cells.",
+      "AST is not liver-specific; a raised AST with a normal ALT should prompt consideration of muscle injury, haemolysis or macro-AST.",
+      "GGT is induced by alcohol and anticonvulsants and can be raised with a normal ALP; it supports a hepatobiliary source but is not specific.",
+      "Conjugated hyperbilirubinaemia with dark urine and pale stools suggests cholestasis, while unconjugated hyperbilirubinaemia without bilirubinuria suggests haemolysis or impaired conjugation.",
+      "Delta bilirubin, covalently bound to albumin, can keep serum bilirubin raised after cholestasis has resolved because it is cleared with albumin rather than by the liver."
+    ],
+    "theory": [
+      {
+        "heading": "Bilirubin metabolism and plasma proteins",
+        "tier": "A",
+        "bloom_level": "understand",
+        "body": "Bilirubin is produced when haem from senescent red cells is converted to biliverdin and then bilirubin in the reticuloendothelial system. Unconjugated bilirubin is poorly water-soluble and travels bound to albumin; it cannot be excreted in urine. In the liver, uridine diphosphate glucuronosyltransferase conjugates bilirubin with glucuronic acid, making it water-soluble for excretion in bile. Conjugated bilirubin reaching the gut is reduced by bacteria to urobilinogen; most is lost in faeces as stercobilin, and a small fraction is reabsorbed and re-excreted, with a little appearing in urine. Jaundice becomes visible when bilirubin accumulates, and the pattern of conjugated and unconjugated fractions, together with urine bilirubin and urobilinogen, helps localise the cause. Albumin is the most abundant plasma protein, synthesised by hepatocytes, and maintains oncotic pressure and binds many drugs and hormones. Globulins include immunoglobulins and transport proteins such as transferrin and caeruloplasmin. Because albumin has a long half-life, it falls slowly in acute liver injury, whereas clotting factors with short half-lives fall quickly. In hepatocellular disease both fractions may rise, so the pattern is supportive rather than absolute. Urine bilirubin is absent in unconjugated hyperbilirubinaemia because the pigment is albumin-bound.",
+        "source": "Tietz Fundamentals of Clinical Chemistry and Molecular Diagnostics"
+      },
+      {
+        "heading": "Liver enzymes, albumin and bilirubin assays",
+        "tier": "A",
+        "bloom_level": "apply",
+        "body": "Hepatocellular injury releases aminotransferases into plasma. Alanine aminotransferase is more liver-specific than aspartate aminotransferase, which is also present in skeletal muscle, cardiac muscle and red cells. Alkaline phosphatase is a membrane enzyme of bile canaliculi and is also abundant in bone, placenta and intestine; a raised ALP therefore needs a source. Gamma-glutamyl transferase is a biliary enzyme that is induced by alcohol and many drugs and helps confirm a hepatobiliary origin of a raised ALP. Enzyme activities are measured by IFCC-recommended kinetic methods under standardised temperature and substrate conditions, and results are reported in units per litre. Albumin is measured by dye-binding with bromocresol green or bromocresol purple, methods that differ in their bias and in interference from globulins. Bilirubin is measured by diazo methods or enzymatic methods; fractionation is needed before a jaundice can be classified. Prothrombin time, expressed as INR, assesses the vitamin K-dependent clotting factors and is a sensitive marker of synthetic failure. Because these enzymes are present in several tissues, the pattern and the clinical context matter more than any single value. Bilirubin methods must be protected from light because bilirubin is photolabile.",
+        "source": "Henry's Clinical Diagnosis and Management by Laboratory Methods"
+      },
+      {
+        "heading": "Pattern recognition and laboratory pitfalls",
+        "tier": "A",
+        "bloom_level": "analyze",
+        "body": "The pattern of liver tests guides the differential diagnosis but does not make it alone. A predominant rise in ALT or AST suggests hepatocellular injury, with viral hepatitis, drugs, alcohol and ischaemia among the causes; a predominant rise in ALP and GGT suggests cholestasis, whether intrahepatic or extrahepatic. A marked rise in aminotransferases can occur in acute obstruction or passage of a stone and should not be assumed to indicate a primary hepatocyte problem. Albumin and INR reflect synthetic function, but albumin also falls in inflammation, nephrotic syndrome and malnutrition, and INR rises with vitamin K deficiency or anticoagulants. Haemolysis falsely raises AST and LDH and interferes with bilirubin assays, so a haemolysed sample should be commented on rather than interpreted silently. Lipaemia and icterus interfere with several colorimetric methods. Post-analytically, the laboratory should report the pattern with the request details, because age, pregnancy and drugs change reference intervals and the clinical meaning of a result. A cholestatic pattern with a normal GGT should raise the possibility of a bone source of ALP rather than liver disease. Serial measurements are more informative than a single set when the diagnosis is unclear.",
+        "source": "Tietz Textbook of Clinical Chemistry and Molecular Diagnostics"
+      }
+    ]
+  },
+  "mcqs": [
+    {
+      "id": "m2-liver-proteins-q01",
+      "stem": "Which pattern of liver enzymes is most typical of cholestasis?",
+      "options": [
+        "ALT and AST predominant",
+        "ALP and GGT predominant",
+        "Isolated low albumin",
+        "Isolated raised creatine kinase"
+      ],
+      "correct_index": 1,
+      "explanation": "Cholestasis raises alkaline phosphatase and gamma-glutamyl transferase, often with conjugated hyperbilirubinaemia; transaminases may rise only mildly.",
+      "bloom_level": "analyze",
+      "tier": "A",
+      "difficulty": "medium",
+      "source_type": "practice_question",
+      "source_reference": ""
+    }
+  ],
+  "exam_questions": [
+    {
+      "id": "m2-liver-proteins-e01",
+      "question": "Discuss liver function tests and the patterns of hepatocellular and cholestatic injury.",
+      "answer": "Liver tests include ALT and AST for hepatocellular injury, ALP and GGT for cholestasis, bilirubin for excretion, albumin for synthetic capacity and INR for clotting factor synthesis. A hepatocellular pattern shows predominant transaminase elevation, as in viral hepatitis, drug injury or ischaemia. A cholestatic pattern shows predominant ALP and GGT elevation with conjugated hyperbilirubinaemia, as in biliary obstruction or infiltration. Albumin and INR reflect synthetic function and change more slowly. Interpretation requires the clinical context, medication history and imaging; no single test measures all liver functions.",
+      "marks": 10,
+      "type": "long_answer",
+      "bloom_level": "understand",
+      "tier": "A",
+      "source_type": "practice_question",
+      "source_reference": ""
+    }
+  ],
+  "viva": [
+    {
+      "id": "m2-liver-proteins-v1",
+      "question": "Why is albumin a better marker of chronic than acute liver dysfunction?",
+      "answer": "Albumin has a long half-life of about 20 days, so it falls slowly after acute injury.",
+      "bloom_level": "understand",
+      "tier": "A"
+    },
+    {
+      "id": "m2-liver-proteins-v2",
+      "question": "What does an isolated raised ALP in a child suggest?",
+      "answer": "Bone growth; ALP is also present in bone, placenta and intestine, so isoenzyme or GGT testing helps localise the source.",
+      "bloom_level": "understand",
+      "tier": "A"
+    }
+  ],
+  "practicals": [],
+  "checklist": [
+    "I can explain: Plasma proteins.",
+    "I can explain: Bilirubin metabolism.",
+    "I can explain: Hepatocellular enzymes.",
+    "I can explain: Cholestatic enzymes.",
+    "I can explain: Synthetic function.",
+    "I have attempted the practice MCQ and reviewed the explanation."
+  ],
+  "sources": [
+    "Rifai N, Horvath AR, Wittwer CT, eds. Tietz Textbook of Clinical Chemistry and Molecular Diagnostics. 6th ed. Elsevier.",
+    "Burtis CA, Bruns DE. Tietz Fundamentals of Clinical Chemistry and Molecular Diagnostics. 8th ed. Elsevier.",
+    "American Diabetes Association. Standards of Care in Diabetes.",
+    "KDIGO. Clinical Practice Guidelines for Kidney Disease.",
+    "World Health Organization. Use of Glycated Haemoglobin (HbA1c) in the Diagnosis of Diabetes Mellitus."
+  ],
+  "subject_id": "mclinical_biochemistry"
+}

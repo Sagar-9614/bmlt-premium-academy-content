@@ -1,0 +1,207 @@
+{
+  "id": "m5-gram-positive-cocci",
+  "slug": "m5-gram-positive-cocci",
+  "title": "Gram-Positive Cocci",
+  "subtitle": "Staphylococci and streptococci",
+  "tier": "A",
+  "scope_label": "core",
+  "order": 4,
+  "estimated_minutes": 75,
+  "content_status": "expanded",
+  "version": 2,
+  "objectives": [
+    "Explain staphylococcus aureus",
+    "Explain coagulase-negative staphylococci",
+    "Explain streptococcus pyogenes",
+    "Explain streptococcus pneumoniae",
+    "Explain enterococci"
+  ],
+  "bloom": {
+    "understand": [
+      "Coagulase-negative staphylococci",
+      "Enterococci"
+    ],
+    "apply": [
+      "Staphylococcus aureus",
+      "Streptococcus pyogenes",
+      "Streptococcus pneumoniae"
+    ]
+  },
+  "topics": [
+    {
+      "id": "m5-gram-positive-cocci-t1",
+      "slug": "staphylococcus-aureus",
+      "title": "Staphylococcus aureus",
+      "tier": "A",
+      "bloom_level": "apply",
+      "summary": "Colony morphology, catalase, coagulase and pathogenicity.",
+      "video_id": null
+    },
+    {
+      "id": "m5-gram-positive-cocci-t2",
+      "slug": "coagulase-negative-staphylococci",
+      "title": "Coagulase-negative staphylococci",
+      "tier": "A",
+      "bloom_level": "understand",
+      "summary": "Skin flora, catheter infections and novobiocin susceptibility.",
+      "video_id": null
+    },
+    {
+      "id": "m5-gram-positive-cocci-t3",
+      "slug": "streptococcus-pyogenes",
+      "title": "Streptococcus pyogenes",
+      "tier": "A",
+      "bloom_level": "apply",
+      "summary": "Beta-haemolysis, bacitracin sensitivity and post-streptococcal disease.",
+      "video_id": null
+    },
+    {
+      "id": "m5-gram-positive-cocci-t4",
+      "slug": "streptococcus-pneumoniae",
+      "title": "Streptococcus pneumoniae",
+      "tier": "A",
+      "bloom_level": "apply",
+      "summary": "Alpha-haemolysis, optochin sensitivity and capsule.",
+      "video_id": null
+    },
+    {
+      "id": "m5-gram-positive-cocci-t5",
+      "slug": "enterococci",
+      "title": "Enterococci",
+      "tier": "A",
+      "bloom_level": "understand",
+      "summary": "Bile-esculin, salt tolerance and vancomycin resistance.",
+      "video_id": null
+    }
+  ],
+  "sections": {
+    "definitions": [
+      {
+        "term": "Coagulase",
+        "definition": "An enzyme produced by Staphylococcus aureus that converts fibrinogen to fibrin, detected by slide or tube tests."
+      },
+      {
+        "term": "Catalase",
+        "definition": "An enzyme that breaks down hydrogen peroxide, positive in staphylococci and negative in streptococci and enterococci."
+      },
+      {
+        "term": "Beta-haemolysis",
+        "definition": "Complete lysis of red cells around a colony, producing a clear zone on blood agar."
+      },
+      {
+        "term": "Lancefield grouping",
+        "definition": "Classification of streptococci by serological differences in cell wall carbohydrate antigens."
+      },
+      {
+        "term": "Optochin",
+        "definition": "A chemical used in a disk test to distinguish optochin-sensitive Streptococcus pneumoniae from other alpha-haemolytic streptococci."
+      },
+      {
+        "term": "MRSA",
+        "definition": "Methicillin-resistant Staphylococcus aureus, resistant to beta-lactams through altered penicillin-binding protein, usually encoded by mecA."
+      }
+    ],
+    "lab_principle": "",
+    "reagents": [],
+    "procedure": [],
+    "formulas": [],
+    "reference_ranges": [],
+    "clinical_significance": [],
+    "common_errors": [],
+    "quality_control": [],
+    "revision_notes": [
+      "This is an outline chapter. The verified scope is the 5 topics listed above.",
+      "Detailed theory, practical procedure and a full question bank are being authored.",
+      "Use the practice MCQ and viva questions to check recall before moving on.",
+      "Catalase separates staphylococci from streptococci, while coagulase separates S. aureus from coagulase-negative staphylococci.",
+      "S. pneumoniae is optochin-sensitive and bile-soluble, unlike viridans streptococci.",
+      "S. pyogenes is bacitracin-sensitive and PYR-positive, while S. agalactiae is CAMP-positive and hippurate-positive.",
+      "Enterococci are bile-esculin-positive and salt-tolerant, and vancomycin resistance must be sought in invasive isolates."
+    ],
+    "theory": [
+      {
+        "heading": "Staphylococci: aureus and coagulase-negative species",
+        "tier": "A",
+        "bloom_level": "apply",
+        "body": "Staphylococci are Gram-positive cocci in clusters that are catalase-positive and divide in more than one plane. Staphylococcus aureus is the most pathogenic species. It grows as golden-yellow colonies on blood agar, is beta-haemolytic, ferments mannitol, is coagulase-positive and produces DNase and protein A. It colonises the anterior nares and skin and causes skin and soft tissue infection, abscesses, wound infection, osteomyelitis, septic arthritis, pneumonia, bacteraemia, endocarditis and toxin-mediated disease such as food poisoning and toxic shock syndrome. Coagulase-negative staphylococci such as Staphylococcus epidermidis are normal skin flora and common contaminants of blood cultures, but they are also important causes of catheter-related bacteraemia, prosthetic valve endocarditis and shunt infections, especially in immunocompromised patients. Staphylococcus saprophyticus is a cause of urinary tract infection in young women and is resistant to novobiocin, which helps distinguish it from other coagulase-negative species. Methicillin resistance is mediated by the mecA gene and altered penicillin-binding protein, and is detected by cefoxitin disk diffusion or molecular methods according to current standards. Susceptibility testing guides therapy, and infection control measures are needed for resistant strains.",
+        "source": "Bailey & Scott's Diagnostic Microbiology; CLSI Performance Standards for Antimicrobial Susceptibility Testing"
+      },
+      {
+        "heading": "Streptococci and enterococci",
+        "tier": "A",
+        "bloom_level": "understand",
+        "body": "Streptococci are Gram-positive cocci in chains or pairs, catalase-negative and facultatively anaerobic. Classification uses haemolysis on blood agar and Lancefield cell wall carbohydrate groups. Beta-haemolytic streptococci produce complete clearing; alpha-haemolytic streptococci produce green discolouration; gamma-haemolytic streptococci produce no haemolysis. Streptococcus pyogenes is group A, beta-haemolytic, bacitracin-sensitive and pyrrolidonyl arylamidase-positive. It causes pharyngitis, scarlet fever, impetigo, erysipelas, necrotising fasciitis and streptococcal toxic shock syndrome, and post-infectious rheumatic fever and glomerulonephritis. Streptococcus agalactiae is group B, beta-haemolytic, CAMP-positive and hippurate-positive, and causes neonatal sepsis and meningitis. Viridans streptococci are alpha-haemolytic or gamma-haemolytic, optochin-resistant and bile-insoluble, and cause dental caries and endocarditis. Streptococcus pneumoniae is an alpha-haemolytic, lancet-shaped diplococcus that is optochin-sensitive and bile-soluble and possesses a polysaccharide capsule; it causes pneumonia, meningitis, otitis media and sinusitis. Enterococci are Gram-positive cocci that grow in chains, are bile-esculin-positive, tolerate salt and are intrinsically resistant to several antibiotics. Enterococcus faecalis and Enterococcus faecium are the common human species, and their resistance patterns differ. Vancomycin resistance is a major concern and is detected by disk diffusion, MIC testing or molecular methods.",
+        "source": "Bailey & Scott's Diagnostic Microbiology; Jawetz, Melnick and Adelberg's Medical Microbiology"
+      },
+      {
+        "heading": "Identification strategy, pitfalls and quality control",
+        "tier": "B",
+        "bloom_level": "evaluate",
+        "body": "The identification strategy starts with the Gram stain and colony morphology, then uses catalase to separate staphylococci from streptococci and enterococci. For staphylococci, coagulase and mannitol fermentation identify S. aureus; novobiocin resistance helps identify S. saprophyticus. For streptococci, haemolysis, bacitracin sensitivity, PYR, CAMP, hippurate, optochin sensitivity, bile solubility and Lancefield grouping are used in a logical sequence. Latex agglutination kits provide rapid group identification. Enterococci are confirmed by bile-esculin hydrolysis and growth in salt, and differentiated from viridans streptococci by these properties. Pitfalls are common. Pneumococci may autolyse in old cultures and appear Gram-variable; optochin sensitivity must be read with a correct inoculum and zone; bacitracin sensitivity is not absolute for group A streptococci; alpha-haemolysis may be subtle; and coagulase-negative staphylococci in blood cultures often represent contamination rather than infection. A single colony from a mixed culture can mislead, so subculture purity is essential. Susceptibility testing follows current CLSI or national standards, with control strains for each batch. Reporting should distinguish probable pathogen from probable contaminant and should be discussed with the clinician when the distinction matters.",
+        "source": "CLSI Performance Standards for Antimicrobial Susceptibility Testing; Bailey & Scott's Diagnostic Microbiology"
+      }
+    ]
+  },
+  "mcqs": [
+    {
+      "id": "m5-gram-positive-cocci-q01",
+      "stem": "A Gram-positive coccus that is catalase-positive and coagulase-positive is most likely:",
+      "options": [
+        "Staphylococcus epidermidis",
+        "Staphylococcus aureus",
+        "Streptococcus pyogenes",
+        "Enterococcus faecalis"
+      ],
+      "correct_index": 1,
+      "explanation": "S. aureus is the only commonly encountered Staphylococcus that is coagulase-positive; coagulase-negative species include S. epidermidis and S. saprophyticus.",
+      "bloom_level": "apply",
+      "tier": "A",
+      "difficulty": "easy",
+      "source_type": "practice_question",
+      "source_reference": ""
+    }
+  ],
+  "exam_questions": [
+    {
+      "id": "m5-gram-positive-cocci-e01",
+      "question": "Describe the laboratory identification of Staphylococcus aureus and Streptococcus pyogenes.",
+      "marks": 10,
+      "type": "long_answer",
+      "answer": "S. aureus grows as golden colonies on blood agar, is catalase-positive and coagulase-positive, and ferments mannitol on mannitol salt agar. S. pyogenes shows beta-haemolysis, is bacitracin-sensitive, pyrrolidonyl arylamidase-positive and agglutinates with group A antiserum. Both are confirmed with biochemical or immunologic tests.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "source_type": "practice_question",
+      "source_reference": ""
+    }
+  ],
+  "viva": [
+    {
+      "id": "m5-gram-positive-cocci-v01",
+      "question": "What is the coagulase test?",
+      "answer": "It detects the enzyme coagulase, which converts fibrinogen to fibrin; a positive tube or slide test supports S. aureus.",
+      "bloom_level": "understand",
+      "tier": "A"
+    },
+    {
+      "id": "m5-gram-positive-cocci-v02",
+      "question": "Why is optochin used in pneumococcal identification?",
+      "answer": "S. pneumoniae is optochin-sensitive, whereas other alpha-haemolytic streptococci such as viridans streptococci are resistant.",
+      "bloom_level": "understand",
+      "tier": "A"
+    }
+  ],
+  "practicals": [],
+  "checklist": [
+    "Read each listed topic and write a one-line summary.",
+    "Define the key terms in your own words.",
+    "Attempt the practice MCQ and review the explanation.",
+    "Answer the viva questions aloud without looking at the model answers."
+  ],
+  "sources": [
+    "Collee JG, Fraser AG, Marmion BP, Simmons A. Mackie and McCartney Practical Medical Microbiology. Elsevier.",
+    "Koneman EW, Allen SD, Janda WM, et al. Koneman's Color Atlas and Textbook of Diagnostic Microbiology. Wolters Kluwer.",
+    "World Health Organization. Laboratory Biosafety Manual. 4th ed.",
+    "Clinical and Laboratory Standards Institute. Performance Standards for Antimicrobial Susceptibility Testing."
+  ],
+  "subject_id": "mmicrobiology"
+}

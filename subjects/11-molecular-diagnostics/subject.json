@@ -1,0 +1,11 @@
+{
+  "id": "mmolecular_diagnostics",
+  "slug": "molecular-diagnostics",
+  "title": "Molecular Diagnostics",
+  "subtitle": "PCR, sequencing and nucleic acid testing",
+  "color_hex": "#6B46C1",
+  "icon": "molecular",
+  "module_number": 11,
+  "order": 11,
+  "content_status": "expanded"
+}

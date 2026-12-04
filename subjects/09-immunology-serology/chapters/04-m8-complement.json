@@ -1,0 +1,209 @@
+{
+  "id": "m8-complement",
+  "slug": "m8-complement",
+  "title": "Complement System and Immune Responses",
+  "subtitle": "The cascade that amplifies",
+  "tier": "A",
+  "scope_label": "core",
+  "order": 4,
+  "estimated_minutes": 75,
+  "content_status": "expanded",
+  "version": 2,
+  "objectives": [
+    "Explain complement pathways",
+    "Explain membrane attack complex",
+    "Explain opsonisation and inflammation",
+    "Explain complement deficiency",
+    "Explain laboratory assessment"
+  ],
+  "bloom": {
+    "understand": [
+      "Complement pathways",
+      "Laboratory assessment"
+    ],
+    "apply": [
+      "Membrane attack complex",
+      "Opsonisation and inflammation"
+    ],
+    "analyze": [
+      "Complement deficiency"
+    ]
+  },
+  "topics": [
+    {
+      "id": "m8-complement-t1",
+      "slug": "complement-pathways",
+      "title": "Complement pathways",
+      "tier": "A",
+      "bloom_level": "understand",
+      "summary": "Classical, alternative and lectin pathways.",
+      "video_id": null
+    },
+    {
+      "id": "m8-complement-t2",
+      "slug": "membrane-attack-complex",
+      "title": "Membrane attack complex",
+      "tier": "A",
+      "bloom_level": "apply",
+      "summary": "C5b-9 pore formation and cell lysis.",
+      "video_id": null
+    },
+    {
+      "id": "m8-complement-t3",
+      "slug": "opsonisation-and-inflammation",
+      "title": "Opsonisation and inflammation",
+      "tier": "A",
+      "bloom_level": "apply",
+      "summary": "C3b, C3a and C5a effects.",
+      "video_id": null
+    },
+    {
+      "id": "m8-complement-t4",
+      "slug": "complement-deficiency",
+      "title": "Complement deficiency",
+      "tier": "A",
+      "bloom_level": "analyze",
+      "summary": "Infections, autoimmune disease and hereditary angioedema.",
+      "video_id": null
+    },
+    {
+      "id": "m8-complement-t5",
+      "slug": "laboratory-assessment",
+      "title": "Laboratory assessment",
+      "tier": "A",
+      "bloom_level": "understand",
+      "summary": "CH50, C3, C4 and specific component assays.",
+      "video_id": null
+    }
+  ],
+  "sections": {
+    "definitions": [
+      {
+        "term": "Complement",
+        "definition": "Group of plasma and membrane proteins that interact in a cascade to opsonise microbes, recruit inflammatory cells and lyse target cells."
+      },
+      {
+        "term": "C3 convertase",
+        "definition": "Enzyme complex that cleaves C3 into C3a and C3b; C4b2a is formed by the classical and lectin pathways and C3bBb by the alternative pathway."
+      },
+      {
+        "term": "Membrane attack complex",
+        "definition": "C5b-9 complex that inserts into a cell membrane and forms a pore, causing osmotic lysis of the target cell."
+      },
+      {
+        "term": "Anaphylatoxin",
+        "definition": "Complement fragment, principally C3a and C5a, that triggers mast cell degranulation, smooth muscle contraction and inflammation."
+      },
+      {
+        "term": "CH50",
+        "definition": "Functional assay that measures the dilution of serum producing fifty percent lysis of antibody-sensitised sheep red cells, assessing the classical pathway."
+      },
+      {
+        "term": "Hereditary angioedema",
+        "definition": "Autosomal dominant disorder caused by deficiency or dysfunction of C1 inhibitor, producing recurrent episodes of non-urticarial swelling."
+      }
+    ],
+    "lab_principle": "",
+    "reagents": [],
+    "procedure": [],
+    "formulas": [],
+    "reference_ranges": [],
+    "clinical_significance": [],
+    "common_errors": [],
+    "quality_control": [],
+    "revision_notes": [
+      "This is an outline chapter. The verified scope is the 5 topics listed above.",
+      "Detailed theory, practical procedure and a full question bank are being authored.",
+      "Use the practice MCQ and viva questions to check recall before moving on.",
+      "The classical pathway is triggered by IgM or IgG immune complexes, the lectin pathway by mannose-binding lectin, and the alternative pathway by microbial surfaces.",
+      "C3b is the main opsonin, C3a and C5a are anaphylatoxins, and C5b-9 forms the membrane attack complex that lyses target cells.",
+      "A low CH50 indicates classical pathway deficiency or consumption, but a normal CH50 does not exclude alternative pathway or regulator defects.",
+      "C4 may be normal between attacks in hereditary angioedema, so C1 inhibitor level and function are needed when the diagnosis is suspected."
+    ],
+    "theory": [
+      {
+        "heading": "Pathways, amplification and the membrane attack complex",
+        "tier": "A",
+        "bloom_level": "understand",
+        "body": "The complement system is a group of plasma proteins that act as a cascade. The classical pathway is triggered when C1q binds IgM or IgG in immune complexes, activating C1r and C1s, which cleave C4 and C2 to form the C3 convertase C4b2a. The lectin pathway uses mannose-binding lectin and ficolins with associated proteases to generate the same convertase after binding microbial sugars. The alternative pathway begins with spontaneous hydrolysis of C3, then factor B and factor D generate C3bBb, which is stabilised by properdin and amplifies on microbial surfaces. All pathways converge on C3. Cleavage of C3 yields C3b, which opsonises targets, and C3a, an inflammatory mediator. C5 convertase generates C5b, which assembles C6, C7, C8 and multiple C9 molecules into the membrane attack complex, creating a pore that lyses the cell. Regulation is essential: C1 inhibitor, factor H, factor I, C4-binding protein, CD55 and CD59 prevent damage to host cells. Laboratory tests exploit these steps, and the pathway involved helps localise a deficiency. Each step amplifies the next, so a small initial stimulus can generate a large response.",
+        "source": "Abbas AK, Lichtman AH, Pillai S. Cellular and Molecular Immunology. Elsevier."
+      },
+      {
+        "heading": "CH50, AH50 and component measurement",
+        "tier": "A",
+        "bloom_level": "apply",
+        "body": "Laboratory assessment of complement combines functional and quantitative tests. CH50 measures the ability of patient serum to lyse antibody-sensitised sheep red blood cells through the classical pathway. Serial dilutions are incubated, and the dilution producing fifty percent haemolysis is reported; a low result indicates deficiency or consumption of a classical pathway component. AH50 uses rabbit red blood cells under conditions that block the classical pathway and assesses the alternative pathway. C3 and C4 are usually measured by immunoturbidimetry or nephelometry and are low when complement is consumed or a component is deficient. Specific component and regulator assays are added when a particular defect is suspected. Pre-analytical care is critical. Serum is preferred for functional assays, EDTA plasma is unsuitable because it chelates the calcium and magnesium needed for activation, and heat or repeated freeze-thaw destroys activity. Samples should be separated promptly and stored frozen for functional testing. Post-analytically, C3 and C4 are acute-phase proteins, so inflammation can raise them into the reference range despite consumption. A normal C3 or C4 therefore does not exclude a functional defect, and CH50 is normal in some regulator deficiencies.",
+        "source": "McPherson RA, Pincus MR. Henry's Clinical Diagnosis and Management by Laboratory Methods. Elsevier."
+      },
+      {
+        "heading": "Deficiency patterns and diagnostic traps",
+        "tier": "B",
+        "bloom_level": "analyze",
+        "body": "Complement deficiency produces distinct clinical patterns that point to the affected pathway. C2 deficiency is one of the commonest inherited defects in European populations and often presents with lupus-like disease or recurrent infection. C3 deficiency causes recurrent infection with encapsulated bacteria because opsonisation is impaired. Terminal component deficiency, affecting C5 to C9, predisposes strongly to recurrent Neisseria infection, while the membrane attack complex is otherwise less critical for host defence. C1 inhibitor deficiency causes hereditary angioedema with episodic swelling of the face, limbs, gut and airway. C4 is typically low, but it may be normal between attacks, so a normal C4 does not exclude the diagnosis; C1 inhibitor level and function are required. Acquired angioedema occurs with lymphoproliferative disease. Complement is also consumed in active systemic lupus erythematosus, glomerulonephritis, sepsis and haemolytic transfusion reactions. Laboratory interpretation must separate inherited deficiency from acquired consumption. A low CH50 with low C3 and C4 suggests classical pathway consumption or deficiency; a low AH50 points to the alternative pathway. Genetic testing confirms inherited defects, and family screening is important because early diagnosis of terminal deficiency allows vaccination and prompt treatment.",
+        "source": "Kindt TJ, Goldsby RA, Osborne BA, Kuby J. Kuby Immunology. Macmillan."
+      }
+    ]
+  },
+  "mcqs": [
+    {
+      "id": "m8-complement-q01",
+      "stem": "C3 deficiency most strongly predisposes to infection with:",
+      "options": [
+        "Encapsulated bacteria",
+        "Mycobacteria",
+        "Fungi",
+        "Viruses"
+      ],
+      "correct_index": 0,
+      "explanation": "C3 is central to opsonisation, so deficiency impairs clearance of encapsulated organisms such as pneumococci and meningococci; terminal component deficiency particularly predisposes to Neisseria.",
+      "bloom_level": "analyze",
+      "tier": "A",
+      "difficulty": "medium",
+      "source_type": "practice_question",
+      "source_reference": ""
+    }
+  ],
+  "exam_questions": [
+    {
+      "id": "m8-complement-e01",
+      "question": "Describe the complement pathways and the laboratory tests used to assess complement function.",
+      "marks": 10,
+      "type": "long_answer",
+      "answer": "The classical pathway is activated by antigen-antibody complexes, the alternative pathway by microbial surfaces and the lectin pathway by mannose-binding lectin. All converge on C3 and the membrane attack complex. CH50 assesses classical pathway function, AH50 the alternative pathway, and C3 and C4 quantify components; low levels occur in consumption or deficiency.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "source_type": "practice_question",
+      "source_reference": ""
+    }
+  ],
+  "viva": [
+    {
+      "id": "m8-complement-v01",
+      "question": "What does a low CH50 indicate?",
+      "answer": "Reduced classical pathway function, which may result from deficiency or consumption of one or more components.",
+      "bloom_level": "understand",
+      "tier": "A"
+    },
+    {
+      "id": "m8-complement-v02",
+      "question": "Why are C3 and C4 low in active systemic lupus erythematosus?",
+      "answer": "Immune complexes activate complement and consume C3 and C4, so levels fall during active disease.",
+      "bloom_level": "understand",
+      "tier": "A"
+    }
+  ],
+  "practicals": [],
+  "checklist": [
+    "Read each listed topic and write a one-line summary.",
+    "Define the key terms in your own words.",
+    "Attempt the practice MCQ and review the explanation.",
+    "Answer the viva questions aloud without looking at the model answers."
+  ],
+  "sources": [
+    "Abbas AK, Lichtman AH, Pillai S. Cellular and Molecular Immunology. Elsevier.",
+    "Kindt TJ, Goldsby RA, Osborne BA, Kuby J. Kuby Immunology. Macmillan.",
+    "Clinical and Laboratory Standards Institute. Detection and Quantitation of Immunoglobulins.",
+    "World Health Organization. Manual for the Laboratory Diagnosis of Immunological Disorders."
+  ],
+  "subject_id": "mimmunology_serology"
+}

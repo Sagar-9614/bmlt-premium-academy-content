@@ -1,0 +1,211 @@
+{
+  "id": "m8-innate-adaptive",
+  "slug": "m8-innate-adaptive",
+  "title": "Innate and Adaptive Immunity",
+  "subtitle": "Two layers of defence",
+  "tier": "A",
+  "scope_label": "core",
+  "order": 2,
+  "estimated_minutes": 75,
+  "content_status": "expanded",
+  "version": 2,
+  "objectives": [
+    "Explain physical and chemical barriers",
+    "Explain phagocytosis and inflammation",
+    "Explain complement and natural killer cells",
+    "Explain humoral immunity",
+    "Explain cell-mediated immunity and memory"
+  ],
+  "bloom": {
+    "remember": [
+      "Physical and chemical barriers"
+    ],
+    "understand": [
+      "Complement and natural killer cells"
+    ],
+    "apply": [
+      "Phagocytosis and inflammation",
+      "Humoral immunity"
+    ],
+    "analyze": [
+      "Cell-mediated immunity and memory"
+    ]
+  },
+  "topics": [
+    {
+      "id": "m8-innate-adaptive-t1",
+      "slug": "physical-and-chemical-barriers",
+      "title": "Physical and chemical barriers",
+      "tier": "A",
+      "bloom_level": "remember",
+      "summary": "Skin, mucosa, acid, lysozyme and normal flora.",
+      "video_id": null
+    },
+    {
+      "id": "m8-innate-adaptive-t2",
+      "slug": "phagocytosis-and-inflammation",
+      "title": "Phagocytosis and inflammation",
+      "tier": "A",
+      "bloom_level": "apply",
+      "summary": "Neutrophil recruitment, respiratory burst and cytokines.",
+      "video_id": null
+    },
+    {
+      "id": "m8-innate-adaptive-t3",
+      "slug": "complement-and-natural-killer-cells",
+      "title": "Complement and natural killer cells",
+      "tier": "A",
+      "bloom_level": "understand",
+      "summary": "Opsonisation, lysis and early antiviral defence.",
+      "video_id": null
+    },
+    {
+      "id": "m8-innate-adaptive-t4",
+      "slug": "humoral-immunity",
+      "title": "Humoral immunity",
+      "tier": "A",
+      "bloom_level": "apply",
+      "summary": "B cell activation, plasma cells and antibody production.",
+      "video_id": null
+    },
+    {
+      "id": "m8-innate-adaptive-t5",
+      "slug": "cell-mediated-immunity-and-memory",
+      "title": "Cell-mediated immunity and memory",
+      "tier": "A",
+      "bloom_level": "analyze",
+      "summary": "Helper and cytotoxic T cells, memory subsets and vaccination.",
+      "video_id": null
+    }
+  ],
+  "sections": {
+    "definitions": [
+      {
+        "term": "Pathogen-associated molecular pattern",
+        "definition": "Conserved microbial structure recognised by innate pattern recognition receptors, such as bacterial lipopolysaccharide or viral double-stranded RNA."
+      },
+      {
+        "term": "Opsonisation",
+        "definition": "Coating of a particle with antibody or complement fragments so that phagocytes can bind and ingest it more efficiently."
+      },
+      {
+        "term": "Inflammation",
+        "definition": "Local vascular and cellular response to injury or infection, characterised by redness, heat, swelling, pain and loss of function."
+      },
+      {
+        "term": "Humoral immunity",
+        "definition": "Adaptive immunity mediated by antibodies secreted by plasma cells, acting against extracellular pathogens and toxins."
+      },
+      {
+        "term": "Cell-mediated immunity",
+        "definition": "Adaptive immunity mediated by T lymphocytes, either through cytokine release that activates macrophages or through direct killing of infected cells."
+      },
+      {
+        "term": "Immunological memory",
+        "definition": "Ability of the adaptive immune system to respond faster and more strongly on re-exposure to an antigen previously encountered."
+      }
+    ],
+    "lab_principle": "",
+    "reagents": [],
+    "procedure": [],
+    "formulas": [],
+    "reference_ranges": [],
+    "clinical_significance": [],
+    "common_errors": [],
+    "quality_control": [],
+    "revision_notes": [
+      "This is an outline chapter. The verified scope is the 5 topics listed above.",
+      "Detailed theory, practical procedure and a full question bank are being authored.",
+      "Use the practice MCQ and viva questions to check recall before moving on.",
+      "Innate barriers include physical, chemical and biological components; normal flora is part of the barrier and broad-spectrum antibiotics can disrupt it.",
+      "Phagocytosis requires recognition, engulfment and intracellular killing; chronic granulomatous disease shows normal uptake but defective oxidative killing.",
+      "Humoral immunity is mediated by antibodies from plasma cells, whereas cell-mediated immunity is mediated by T lymphocytes and is important against intracellular organisms.",
+      "The secondary response is faster, larger and higher affinity because memory B cells are already expanded and have undergone affinity maturation."
+    ],
+    "theory": [
+      {
+        "heading": "Barriers, phagocytosis and inflammation",
+        "tier": "A",
+        "bloom_level": "apply",
+        "body": "Physical and chemical barriers stop most organisms before immunity is needed. Intact skin, mucus, cilia, acidic gastric juice, tears, saliva, lysozyme, lactoferrin and antimicrobial peptides limit colonisation, while normal flora compete for nutrients and attachment sites. When a barrier is breached, phagocytes respond. Neutrophils and macrophages recognise pathogen-associated molecular patterns or opsonins, engulf the organism into a phagosome, fuse it with lysosomes, and kill through reactive oxygen species, nitric oxide and hydrolytic enzymes. Inflammation brings more cells to the site. Histamine and prostaglandins dilate vessels and increase permeability, selectins and integrins allow leukocyte adhesion and transmigration, and chemokines guide cells along a gradient. Systemic effects include fever, leukocytosis and acute-phase proteins such as C-reactive protein. In the laboratory, purulent specimens with many neutrophils suggest bacterial infection, while a neutrophil-predominant cerebrospinal fluid picture supports bacterial meningitis. Chronic granulomatous disease illustrates the importance of the respiratory burst, because phagocytosis is normal but killing fails, and oxidative burst testing is diagnostic. A breach of the barrier, such as a burn or an intravenous line, increases infection risk.",
+        "source": "Abbas AK, Lichtman AH, Pillai S. Cellular and Molecular Immunology. Elsevier."
+      },
+      {
+        "heading": "Humoral and cell-mediated immunity",
+        "tier": "A",
+        "bloom_level": "analyze",
+        "body": "Humoral immunity is mediated by B lymphocytes and the antibodies they secrete. Protein antigens activate B cells with T-cell help in germinal centres, where class switching and affinity maturation produce high-affinity IgG, IgA or IgE. Polysaccharide antigens can activate B cells without T-cell help and generate mainly IgM. Plasma cells secrete antibody, while memory B cells persist. Antibodies neutralise toxins and viruses, opsonise organisms for phagocytosis, activate complement and mediate antibody-dependent cellular cytotoxicity; secretory IgA protects mucosa. Cell-mediated immunity depends on T lymphocytes. CD4 helper cells release cytokines that activate macrophages and help B cells, while CD8 cytotoxic cells kill infected or malignant cells through perforin, granzymes and Fas ligand. Laboratory assessment includes serum immunoglobulin levels, specific antibody titres before and after vaccination, isohemagglutinins, lymphocyte subsets and interferon gamma release assays. A primary response appears after several days and is mainly IgM; a secondary response is faster, larger and dominated by high-affinity IgG. This difference is the basis of booster vaccination and of interpreting paired sera collected two to four weeks apart.",
+        "source": "Kindt TJ, Goldsby RA, Osborne BA, Kuby J. Kuby Immunology. Macmillan."
+      },
+      {
+        "heading": "Complement, natural killer cells and memory",
+        "tier": "B",
+        "bloom_level": "evaluate",
+        "body": "Complement and natural killer cells provide innate effector mechanisms that also shape adaptive responses. Complement activation through the classical, alternative or lectin pathway generates C3b for opsonisation, C3a and C5a as inflammatory mediators, and the membrane attack complex that lyses targets. Natural killer cells kill cells that lack normal MHC class I expression and can also kill antibody-coated cells through CD16. Immunological memory follows adaptive activation. Long-lived plasma cells maintain antibody levels, central memory T cells circulate through lymphoid tissue, and effector memory cells patrol peripheral tissues. On re-exposure, memory cells expand rapidly, so disease is often milder or prevented. Vaccination exploits this by presenting antigen with an adjuvant while avoiding the danger of natural infection. Laboratory pitfalls matter here. Passive antibody from mother, recent transfusion or immunoglobulin therapy can produce positive serology without infection, and immunosuppression can prevent a vaccine response. Live vaccines are contraindicated in significant T-cell deficiency. When interpreting immunity, the timing of sampling, the vaccine history and the immunoglobulin preparation must be documented. Vaccine schedules and booster requirements differ between live and inactivated products.",
+        "source": "McPherson RA, Pincus MR. Henry's Clinical Diagnosis and Management by Laboratory Methods. Elsevier."
+      }
+    ]
+  },
+  "mcqs": [
+    {
+      "id": "m8-innate-adaptive-q01",
+      "stem": "Humoral immunity is mediated mainly by:",
+      "options": [
+        "Cytotoxic T cells",
+        "B cells and plasma cells",
+        "Natural killer cells",
+        "Neutrophils"
+      ],
+      "correct_index": 1,
+      "explanation": "B cells differentiate into antibody-secreting plasma cells; antibodies neutralise pathogens, activate complement and promote opsonisation.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "difficulty": "easy",
+      "source_type": "practice_question",
+      "source_reference": ""
+    }
+  ],
+  "exam_questions": [
+    {
+      "id": "m8-innate-adaptive-e01",
+      "question": "Compare innate and adaptive immunity and explain the basis of immunological memory.",
+      "marks": 10,
+      "type": "long_answer",
+      "answer": "Innate immunity is immediate, non-specific and lacks memory; it uses barriers, phagocytes, complement and natural killer cells. Adaptive immunity is slower, antigen-specific and has memory, mediated by T and B lymphocytes. Memory arises from long-lived memory T and B cells that respond rapidly on re-exposure, the basis of vaccination.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "source_type": "practice_question",
+      "source_reference": ""
+    }
+  ],
+  "viva": [
+    {
+      "id": "m8-innate-adaptive-v01",
+      "question": "What is the difference between active and passive immunity?",
+      "answer": "Active immunity develops after antigen exposure and generates memory; passive immunity is transferred antibodies or cells and is temporary.",
+      "bloom_level": "understand",
+      "tier": "A"
+    },
+    {
+      "id": "m8-innate-adaptive-v02",
+      "question": "Why is the secondary antibody response faster and larger?",
+      "answer": "Memory B cells are already expanded and affinity-matured, so they respond rapidly with higher-affinity IgG on re-exposure.",
+      "bloom_level": "understand",
+      "tier": "A"
+    }
+  ],
+  "practicals": [],
+  "checklist": [
+    "Read each listed topic and write a one-line summary.",
+    "Define the key terms in your own words.",
+    "Attempt the practice MCQ and review the explanation.",
+    "Answer the viva questions aloud without looking at the model answers."
+  ],
+  "sources": [
+    "Abbas AK, Lichtman AH, Pillai S. Cellular and Molecular Immunology. Elsevier.",
+    "Kindt TJ, Goldsby RA, Osborne BA, Kuby J. Kuby Immunology. Macmillan.",
+    "Clinical and Laboratory Standards Institute. Detection and Quantitation of Immunoglobulins.",
+    "World Health Organization. Manual for the Laboratory Diagnosis of Immunological Disorders."
+  ],
+  "subject_id": "mimmunology_serology"
+}

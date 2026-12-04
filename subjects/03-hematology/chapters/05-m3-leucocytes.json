@@ -1,0 +1,211 @@
+{
+  "id": "m3-leucocytes",
+  "slug": "m3-leucocytes",
+  "title": "White Blood Cells and Leucocyte Disorders",
+  "subtitle": "Counts, morphology and the differential",
+  "tier": "A",
+  "scope_label": "core",
+  "order": 5,
+  "estimated_minutes": 75,
+  "content_status": "expanded",
+  "version": 2,
+  "objectives": [
+    "Explain leucopoiesis",
+    "Explain normal counts and differential",
+    "Explain neutrophilia and neutropenia",
+    "Explain lymphocytosis and lymphopenia",
+    "Explain leukaemia overview"
+  ],
+  "bloom": {
+    "remember": [
+      "Leucopoiesis"
+    ],
+    "understand": [
+      "Normal counts and differential",
+      "Leukaemia overview"
+    ],
+    "apply": [
+      "Neutrophilia and neutropenia"
+    ],
+    "analyze": [
+      "Lymphocytosis and lymphopenia"
+    ]
+  },
+  "topics": [
+    {
+      "id": "m3-leucocytes-t1",
+      "slug": "leucopoiesis",
+      "title": "Leucopoiesis",
+      "tier": "A",
+      "bloom_level": "remember",
+      "summary": "Granulocyte, monocyte and lymphocyte development in marrow and lymphoid tissue.",
+      "video_id": null
+    },
+    {
+      "id": "m3-leucocytes-t2",
+      "slug": "normal-counts-and-differential",
+      "title": "Normal counts and differential",
+      "tier": "A",
+      "bloom_level": "understand",
+      "summary": "Age-related reference intervals and absolute cell counts.",
+      "video_id": null
+    },
+    {
+      "id": "m3-leucocytes-t3",
+      "slug": "neutrophilia-and-neutropenia",
+      "title": "Neutrophilia and neutropenia",
+      "tier": "A",
+      "bloom_level": "apply",
+      "summary": "Infection, inflammation, drugs and marrow failure.",
+      "video_id": null
+    },
+    {
+      "id": "m3-leucocytes-t4",
+      "slug": "lymphocytosis-and-lymphopenia",
+      "title": "Lymphocytosis and lymphopenia",
+      "tier": "A",
+      "bloom_level": "analyze",
+      "summary": "Viral infection, chronic lymphocytic leukaemia and immunodeficiency.",
+      "video_id": null
+    },
+    {
+      "id": "m3-leucocytes-t5",
+      "slug": "leukaemia-overview",
+      "title": "Leukaemia overview",
+      "tier": "A",
+      "bloom_level": "understand",
+      "summary": "Acute versus chronic leukaemia and the role of the blood film.",
+      "video_id": null
+    }
+  ],
+  "sections": {
+    "definitions": [
+      {
+        "term": "Absolute neutrophil count",
+        "definition": "The total white cell count multiplied by the neutrophil percentage, expressed as cells per microlitre or per litre."
+      },
+      {
+        "term": "Left shift",
+        "definition": "The presence of increased numbers of immature neutrophil precursors, such as bands and metamyelocytes, in peripheral blood."
+      },
+      {
+        "term": "Neutropenia",
+        "definition": "A reduction in the absolute neutrophil count below the age-specific reference interval, increasing susceptibility to bacterial infection."
+      },
+      {
+        "term": "Smudge cell",
+        "definition": "A fragile lymphocyte that ruptures during film preparation, commonly seen in chronic lymphocytic leukaemia."
+      },
+      {
+        "term": "Blast",
+        "definition": "An immature haematopoietic cell with a large nucleus, fine chromatin and scanty cytoplasm, characteristic of acute leukaemia when present in excess."
+      },
+      {
+        "term": "Leucocytosis",
+        "definition": "An increase in the total white blood cell count above the reference interval for age."
+      }
+    ],
+    "lab_principle": "",
+    "reagents": [],
+    "procedure": [],
+    "formulas": [],
+    "reference_ranges": [],
+    "clinical_significance": [],
+    "common_errors": [],
+    "quality_control": [],
+    "revision_notes": [
+      "This is an outline chapter. The verified scope is the 5 topics listed above.",
+      "Detailed theory, practical procedure and a full question bank are being authored.",
+      "Use the practice MCQ and viva questions to check recall before moving on.",
+      "The absolute count, not the percentage, defines neutropenia and lymphopenia; calculate it from the total white cell count and the differential.",
+      "Toxic granulation, Döhle bodies and vacuolation are reactive neutrophil changes that support infection or inflammation but are not specific.",
+      "Smudge cells support a diagnosis of chronic lymphocytic leukaemia but are an artefact of film preparation, so flow cytometry is required for confirmation.",
+      "A leucoerythroblastic film, with immature red and white cells, suggests marrow infiltration or severe marrow stress and needs urgent investigation."
+    ],
+    "theory": [
+      {
+        "heading": "Leucopoiesis and the normal differential",
+        "tier": "A",
+        "bloom_level": "remember",
+        "body": "Leucopoiesis produces granulocytes, monocytes and lymphocytes from marrow progenitors. Granulocytes mature through myeloblast, promyelocyte, myelocyte, metamyelocyte, band and segmented stages, and the marrow holds a large reserve that can be mobilised within hours. Neutrophils circulate partly in a marginated pool adherent to endothelium and partly in a circulating pool, so the blood count samples only part of the total body pool. Lymphocytes arise from lymphoid progenitors, mature in the marrow or thymus, and recirculate between blood, lymph and lymphoid tissue. Monocytes are produced in the marrow and mature into tissue macrophages. Reference intervals for total and differential counts vary with age, particularly in infancy and childhood, and should be age-specific. The adult total white cell count is commonly between about 4 and 11 times ten to the ninth power per litre, but each laboratory should define its own interval. Absolute counts are more informative than percentages: a normal total white cell count can hide a significant neutropenia or lymphocytosis. Neutrophils have a short circulating half-life of only a few hours, so the count can change rapidly during infection or recovery.",
+        "source": "Dacie and Lewis Practical Haematology"
+      },
+      {
+        "heading": "Neutrophilia, neutropenia and lymphocyte disorders",
+        "tier": "A",
+        "bloom_level": "analyze",
+        "body": "Neutrophilia is a common response to bacterial infection, inflammation, tissue necrosis, stress and corticosteroids. It may be accompanied by a left shift, toxic granulation, Döhle bodies and vacuolation, which suggest increased marrow turnover. Neutropenia results from reduced production, increased destruction or marginalisation; causes include viral infection, drugs, chemotherapy, autoimmune disease, megaloblastic anaemia and marrow failure. The absolute neutrophil count defines severity, and fever with severe neutropenia is a medical emergency requiring urgent culture and empirical antibiotics. Lymphocytosis is typical of viral infections in children and may be the presenting feature of chronic lymphocytic leukaemia in older adults, where smudge cells are seen. Lymphopenia occurs in immunodeficiency, steroid therapy, malnutrition, viral infection and autoimmune disease. An atypical lymphocyte on the film may be reactive or malignant, and flow cytometry is needed when the morphology or count suggests a clonal disorder. Drug history and the timing of the count are essential because several common drugs cause reversible neutropenia. Age and ethnicity influence the lymphocyte count, so reference intervals should be interpreted with the patient's background in mind.",
+        "source": "Bain BJ. Blood Cells: A Practical Guide"
+      },
+      {
+        "heading": "Leukaemia overview and reporting responsibilities",
+        "tier": "B",
+        "bloom_level": "evaluate",
+        "body": "Leukaemia is a clonal malignant proliferation of haematopoietic cells. Acute leukaemias are characterised by immature blasts, marrow failure and an aggressive course; they are divided into acute myeloid and acute lymphoblastic leukaemia on morphology, immunophenotype, cytogenetics and molecular findings. Chronic leukaemias show accumulation of more mature cells and often have an indolent course, although they can transform. The blood film may show blasts, Auer rods, smudge cells, a marked lymphocytosis or a leucoerythroblastic picture, but morphology alone cannot classify leukaemia. Flow cytometry establishes lineage, cytogenetics and molecular testing provide prognostic and therapeutic information, and marrow examination confirms the diagnosis. The laboratory must report critical values such as a very high white cell count or a new blast population promptly, because leucostasis and tumour lysis can be emergencies. A single count should never be used to diagnose or exclude leukaemia without film review and clinical correlation, and a normal count does not exclude marrow disease. Cytopenias may be the first sign of marrow infiltration, so a falling haemoglobin or platelet count alongside abnormal white cells should prompt film review.",
+        "source": "Hoffbrand AV, Higgs DR, Keeling DM, Mehta AB. Postgraduate Haematology"
+      }
+    ]
+  },
+  "mcqs": [
+    {
+      "id": "m3-leucocytes-q01",
+      "stem": "An absolute neutrophil count of 1.2 x 10^9/L is classified as:",
+      "options": [
+        "Normal",
+        "Neutrophilia",
+        "Neutropenia",
+        "Lymphocytosis"
+      ],
+      "correct_index": 2,
+      "explanation": "The lower limit of normal for adults is about 1.5 x 10^9/L; 1.2 x 10^9/L is mild neutropenia and warrants review of drugs, infection and marrow disease.",
+      "bloom_level": "apply",
+      "tier": "A",
+      "difficulty": "easy",
+      "source_type": "practice_question",
+      "source_reference": ""
+    }
+  ],
+  "exam_questions": [
+    {
+      "id": "m3-leucocytes-e01",
+      "question": "Describe the causes and laboratory approach to neutropenia.",
+      "marks": 10,
+      "type": "long_answer",
+      "answer": "Neutropenia may result from reduced production (marrow failure, chemotherapy, megaloblastic anaemia), increased destruction (immune neutropenia, sepsis) or redistribution. The approach includes a repeat count, review of drugs and infection, blood film, and marrow examination when indicated. Absolute neutrophil count and fever guide urgency because severe neutropenia with fever is a medical emergency.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "source_type": "practice_question",
+      "source_reference": ""
+    }
+  ],
+  "viva": [
+    {
+      "id": "m3-leucocytes-v01",
+      "question": "What is a left shift?",
+      "answer": "An increase in band forms and other immature neutrophils in the blood, usually reflecting acute inflammation or marrow stress.",
+      "bloom_level": "understand",
+      "tier": "A"
+    },
+    {
+      "id": "m3-leucocytes-v02",
+      "question": "What are Auer rods?",
+      "answer": "Needle-shaped cytoplasmic inclusions of fused azurophilic granules seen in some acute myeloid leukaemias.",
+      "bloom_level": "understand",
+      "tier": "A"
+    }
+  ],
+  "practicals": [],
+  "checklist": [
+    "Read each listed topic and write a one-line summary.",
+    "Define the key terms in your own words.",
+    "Attempt the practice MCQ and review the explanation.",
+    "Answer the viva questions aloud without looking at the model answers."
+  ],
+  "sources": [
+    "Bain BJ, Bates I, Laffan MA. Dacie and Lewis Practical Haematology. 13th ed. Elsevier.",
+    "Hoffbrand AV, Higgs DR, Keeling DM, Mehta AB. Postgraduate Haematology. 7th ed. Wiley-Blackwell.",
+    "World Health Organization. Haemoglobin Concentrations for the Diagnosis of Anaemia and Assessment of Severity.",
+    "Clinical and Laboratory Standards Institute. Collection, Transport and Processing of Blood Specimens."
+  ],
+  "subject_id": "mhematology"
+}

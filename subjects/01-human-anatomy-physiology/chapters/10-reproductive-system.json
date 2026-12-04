@@ -1,0 +1,546 @@
+{
+  "id": "m1-reproductive",
+  "slug": "reproductive-system",
+  "title": "Reproductive System",
+  "subtitle": "Gametes, cycles and the hormones of reproduction",
+  "tier": "B",
+  "scope_label": "university_dependent",
+  "order": 10,
+  "estimated_minutes": 85,
+  "content_status": "complete",
+  "version": 1,
+  "objectives": [
+    "Describe male and female reproductive anatomy and gametogenesis.",
+    "Explain the hormonal control of the menstrual cycle and ovulation.",
+    "Outline fertilisation, implantation and early placental function.",
+    "Interpret basic reproductive hormone and semen analysis results.",
+    "Explain the principles and limitations of semen analysis."
+  ],
+  "bloom": {
+    "remember": [
+      "Name the cells that produce testosterone and oestrogen.",
+      "State the WHO lower reference limits for semen volume and concentration."
+    ],
+    "understand": [
+      "Explain the LH surge and ovulation.",
+      "Explain how hCG maintains the corpus luteum."
+    ],
+    "apply": [
+      "Relate FSH and LH to follicular development.",
+      "Interpret a progesterone result in the luteal phase."
+    ],
+    "analyze": [
+      "Distinguish primary from secondary hypogonadism using gonadotropins.",
+      "Assess a semen analysis against WHO reference limits."
+    ],
+    "evaluate": [
+      "Assess whether a single semen analysis is sufficient to diagnose male infertility."
+    ],
+    "create": [
+      "Draw the menstrual cycle with hormone, ovarian and endometrial changes."
+    ]
+  },
+  "topics": [
+    {
+      "id": "m1-reproductive--male",
+      "slug": "male-reproductive",
+      "title": "Male reproductive system",
+      "tier": "A",
+      "bloom_level": "understand",
+      "summary": "Testes, seminiferous tubules, Sertoli and Leydig cells, spermatogenesis and testosterone.",
+      "video_id": null
+    },
+    {
+      "id": "m1-reproductive--female",
+      "slug": "female-reproductive",
+      "title": "Female reproductive system",
+      "tier": "A",
+      "bloom_level": "understand",
+      "summary": "Ovaries, fallopian tubes, uterus, oogenesis and the ovarian cycle.",
+      "video_id": null
+    },
+    {
+      "id": "m1-reproductive--menstrual-cycle",
+      "slug": "menstrual-cycle",
+      "title": "Menstrual cycle",
+      "tier": "A",
+      "bloom_level": "analyze",
+      "summary": "Follicular phase, LH surge, ovulation, luteal phase and menstruation.",
+      "video_id": null
+    },
+    {
+      "id": "m1-reproductive--fertilisation",
+      "slug": "fertilisation-pregnancy",
+      "title": "Fertilisation and early pregnancy",
+      "tier": "A",
+      "bloom_level": "apply",
+      "summary": "Fertilisation in the ampulla, implantation, hCG and placental hormones.",
+      "video_id": null
+    },
+    {
+      "id": "m1-reproductive--semen-analysis",
+      "slug": "semen-analysis",
+      "title": "Semen analysis",
+      "tier": "A",
+      "bloom_level": "analyze",
+      "summary": "WHO 6th edition parameters, collection, liquefaction, counting and morphology.",
+      "video_id": null
+    },
+    {
+      "id": "m1-reproductive--hormone-tests",
+      "slug": "reproductive-hormone-tests",
+      "title": "Reproductive hormone tests",
+      "tier": "A",
+      "bloom_level": "apply",
+      "summary": "FSH, LH, oestradiol, progesterone, testosterone, prolactin and hCG.",
+      "video_id": null
+    },
+    {
+      "id": "m1-reproductive--contraception",
+      "slug": "contraception",
+      "title": "Contraception overview",
+      "tier": "C",
+      "bloom_level": "remember",
+      "summary": "Hormonal and barrier methods and their laboratory implications.",
+      "video_id": null
+    }
+  ],
+  "sections": {
+    "theory": [
+      {
+        "heading": "Male reproductive physiology",
+        "tier": "A",
+        "bloom_level": "understand",
+        "body": "The testes contain seminiferous tubules lined by Sertoli cells and interstitial Leydig cells. Spermatogonia undergo mitosis and meiosis to form spermatids, which mature into spermatozoa; the process takes about 74 days and requires FSH, testosterone and a temperature about 2–3 °C below core body temperature. Sertoli cells support and nourish developing sperm and secrete inhibin. Leydig cells produce testosterone under LH stimulation. Testosterone drives male secondary sexual characteristics, spermatogenesis and libido. FSH acts on Sertoli cells to support spermatogenesis. The epididymis stores and matures sperm; the vas deferens, seminal vesicles, prostate and bulbourethral glands contribute to semen.",
+        "source": "Guyton & Hall, 14th ed.; WHO Laboratory Manual for the Examination and Processing of Human Semen, 6th ed."
+      },
+      {
+        "heading": "Female reproductive physiology and the menstrual cycle",
+        "tier": "A",
+        "bloom_level": "analyze",
+        "body": "The ovarian cycle begins with follicular recruitment under FSH. Granulosa cells produce oestradiol, which thickens the endometrium and eventually triggers the mid-cycle LH surge. Ovulation occurs about 36 hours after the LH surge, usually around day 14 of a 28-day cycle. The ruptured follicle becomes the corpus luteum, which secretes progesterone and prepares the endometrium for implantation. If fertilisation does not occur, the corpus luteum regresses, progesterone falls and menstruation begins. If pregnancy occurs, trophoblast hCG maintains the corpus luteum until the placenta takes over. The cycle length varies, so day-based calculations are approximate; hormone tests must be timed to the cycle phase.",
+        "source": "Guyton & Hall, 14th ed.; Williams Textbook of Endocrinology, 14th ed."
+      },
+      {
+        "heading": "Fertilisation, implantation and semen analysis",
+        "tier": "A",
+        "bloom_level": "apply",
+        "body": "Fertilisation normally occurs in the ampulla of the fallopian tube. The sperm penetrates the corona radiata and zona pellucida, the acrosome reaction releases enzymes, and the sperm and egg membranes fuse. The zygote divides and reaches the uterus as a blastocyst, implanting about 6–7 days after ovulation. Trophoblast cells secrete hCG, which is detectable in serum and urine soon after implantation. Semen analysis is the core laboratory test of male fertility. The WHO 6th edition lower reference limits are: volume ≥1.4 mL, total sperm number ≥39 million per ejaculate, concentration ≥15 million/mL, total motility ≥40%, progressive motility ≥30%, normal morphology ≥4%, vitality ≥54% and pH ≥7.2. A single abnormal result should be confirmed on a repeat sample because biological variation is substantial.",
+        "source": "WHO Laboratory Manual for the Examination and Processing of Human Semen, 6th ed., 2021."
+      }
+    ],
+    "definitions": [
+      {
+        "term": "Spermatogenesis",
+        "definition": "The process by which spermatogonia divide and differentiate into mature spermatozoa in the seminiferous tubules."
+      },
+      {
+        "term": "Ovulation",
+        "definition": "Release of a mature oocyte from the ovarian follicle, triggered by the mid-cycle LH surge."
+      },
+      {
+        "term": "Corpus luteum",
+        "definition": "The progesterone-secreting structure formed from the ruptured follicle after ovulation."
+      },
+      {
+        "term": "hCG",
+        "definition": "Human chorionic gonadotropin, a hormone produced by trophoblast cells that maintains the corpus luteum in early pregnancy."
+      },
+      {
+        "term": "Oligospermia",
+        "definition": "Sperm concentration below the WHO lower reference limit (15 million/mL in the 6th edition)."
+      },
+      {
+        "term": "Azoospermia",
+        "definition": "Absence of spermatozoa in the ejaculate."
+      }
+    ],
+    "diagrams": [
+      {
+        "title": "Menstrual cycle hormones",
+        "caption": "Approximate 28-day cycle; individual cycles vary.",
+        "steps": [
+          "Days 1–5: menstruation; FSH rises",
+          "Follicular phase: FSH → follicle growth → oestradiol",
+          "Mid-cycle: oestradiol peak → LH surge → ovulation",
+          "Luteal phase: corpus luteum → progesterone",
+          "No pregnancy: corpus luteum regresses → menstruation",
+          "Pregnancy: hCG maintains corpus luteum"
+        ],
+        "source": "Constructed from Guyton & Hall, 14th ed."
+      }
+    ],
+    "lab_principle": "Semen analysis is performed on a complete ejaculate collected after 2–7 days of sexual abstinence. The sample is kept warm and examined after liquefaction for volume, pH, concentration, motility, vitality and morphology. Concentration is measured in a counting chamber or by computer-assisted analysis; morphology is assessed on a stained smear using strict criteria. Reproductive hormones are measured by immunoassay, and timing relative to the cycle is essential. Urine hCG tests are qualitative; serum beta-hCG is quantitative and used to monitor early pregnancy.",
+    "reagents": [
+      {
+        "name": "Semen diluent",
+        "composition": "Validated diluent for counting, often containing formalin or a preservative",
+        "note": "Use according to the WHO manual and local SOP."
+      },
+      {
+        "name": "Staining solution for morphology",
+        "composition": "Papanicolaou or Shorr stain",
+        "note": "Strict morphology assessment requires trained observers."
+      }
+    ],
+    "procedure": [
+      "Explain the test, obtain consent and provide a private collection room.",
+      "Instruct the patient to collect the complete ejaculate into a sterile container after 2–7 days of abstinence.",
+      "Record the time of collection and the time of receipt in the laboratory.",
+      "Allow liquefaction at 37 °C for up to 30 minutes and record it.",
+      "Measure volume, pH and appearance; perform a preliminary wet mount.",
+      "Prepare a dilution and count sperm in a counting chamber; assess motility and vitality.",
+      "Prepare and stain a smear for morphology; report according to WHO criteria.",
+      "Discard the sample and consumables as biological waste."
+    ],
+    "formulas": [
+      {
+        "name": "Sperm concentration",
+        "expression": "Concentration = (number of sperm counted × dilution factor) / volume counted",
+        "note": "Use the counting chamber's validated formula."
+      },
+      {
+        "name": "Total sperm number",
+        "expression": "Total = concentration × ejaculate volume",
+        "note": "Report per ejaculate; WHO lower limit 39 million."
+      },
+      {
+        "name": "Body mass index",
+        "expression": "BMI = weight (kg) / height (m)^2",
+        "note": "Relevant to fertility assessment but not a diagnostic test."
+      }
+    ],
+    "reference_ranges": [
+      {
+        "parameter": "Semen volume",
+        "range": "≥1.4",
+        "unit": "mL",
+        "note": "WHO 6th ed. lower reference limit."
+      },
+      {
+        "parameter": "Sperm concentration",
+        "range": "≥15",
+        "unit": "million/mL",
+        "note": "WHO 6th ed.; confirm abnormal results on a repeat sample."
+      },
+      {
+        "parameter": "Total sperm number",
+        "range": "≥39",
+        "unit": "million/ejaculate",
+        "note": "WHO 6th ed."
+      },
+      {
+        "parameter": "Total motility",
+        "range": "≥40",
+        "unit": "%",
+        "note": "WHO 6th ed.; includes progressive and non-progressive."
+      },
+      {
+        "parameter": "Progressive motility",
+        "range": "≥30",
+        "unit": "%",
+        "note": "WHO 6th ed."
+      },
+      {
+        "parameter": "Normal morphology",
+        "range": "≥4",
+        "unit": "%",
+        "note": "Strict criteria; WHO 6th ed."
+      },
+      {
+        "parameter": "Semen pH",
+        "range": "≥7.2",
+        "unit": "pH units",
+        "note": "Low pH may suggest ejaculatory duct obstruction or contamination."
+      },
+      {
+        "parameter": "Serum beta-hCG, non-pregnant",
+        "range": "<5",
+        "unit": "mIU/mL",
+        "note": "Assay-dependent; pregnancy is confirmed with serial values and imaging."
+      },
+      {
+        "parameter": "Progesterone, mid-luteal",
+        "range": "5–20",
+        "unit": "ng/mL",
+        "note": "Timing is critical; ranges vary by assay and cycle phase."
+      }
+    ],
+    "clinical_significance": [
+      "A mid-luteal progesterone above the laboratory's ovulatory threshold supports ovulation; a low value suggests anovulation.",
+      "Azoospermia requires investigation for obstructive and non-obstructive causes, including hormonal assessment and genetic testing.",
+      "A low semen volume with low pH may indicate ejaculatory duct obstruction or incomplete collection.",
+      "Ectopic pregnancy must be considered when hCG rises abnormally or the uterus is empty on ultrasound; it is a medical emergency."
+    ],
+    "common_errors": [
+      "Analysing semen without recording abstinence time and collection time.",
+      "Allowing the sample to cool, which reduces motility.",
+      "Diagnosing male infertility from a single abnormal semen analysis.",
+      "Interpreting reproductive hormones without knowing the cycle day or medication history."
+    ],
+    "quality_control": [
+      "Use calibrated counting chambers and trained observers.",
+      "Participate in external quality assessment for semen analysis where available.",
+      "Maintain a warm stage and validated reagents.",
+      "Document abstinence, collection and receipt times."
+    ],
+    "revision_notes": [
+      "Sertoli cells: support spermatogenesis, secrete inhibin; Leydig cells: testosterone under LH.",
+      "FSH → follicular growth; LH surge → ovulation; corpus luteum → progesterone.",
+      "Fertilisation in the ampulla; implantation about 6–7 days after ovulation.",
+      "hCG maintains the corpus luteum in early pregnancy.",
+      "WHO 6th ed.: volume ≥1.4 mL, concentration ≥15 million/mL, total ≥39 million, total motility ≥40%, normal morphology ≥4%.",
+      "Confirm an abnormal semen analysis on a repeat sample."
+    ],
+    "case_questions": [
+      {
+        "scenario": "A couple presents after 18 months of unprotected intercourse. The man's semen analysis shows volume 2.0 mL, concentration 8 million/mL, total motility 35% and normal morphology 3%. The woman has regular cycles and a mid-luteal progesterone of 12 ng/mL.",
+        "questions": [
+          "How do you interpret the semen analysis?",
+          "What is the next step?",
+          "Does the woman's progesterone suggest ovulation?"
+        ],
+        "model_answer": "The semen analysis shows oligospermia (concentration below 15 million/mL), reduced total motility (below 40%) and reduced normal morphology (below 4%), so male factor infertility should be evaluated. A repeat analysis after 2–7 days of abstinence is needed because biological variation is substantial. Assessment includes history, examination, FSH/LH/testosterone, and genetic testing where indicated (for example, karyotype and Y-chromosome microdeletions in severe oligospermia or azoospermia). The mid-luteal progesterone of 12 ng/mL is consistent with ovulation, but the couple still needs a full fertility assessment."
+      }
+    ]
+  },
+  "exam_questions": [
+    {
+      "id": "m1-reproductive-e01",
+      "question": "State the WHO 6th edition lower reference limits for semen volume and sperm concentration.",
+      "marks": 1,
+      "type": "short_answer",
+      "answer": "Volume ≥1.4 mL and sperm concentration ≥15 million/mL (WHO 6th ed., 2021).",
+      "bloom_level": "remember",
+      "tier": "A",
+      "source_type": "practice_question",
+      "source_reference": "WHO Laboratory Manual for the Examination and Processing of Human Semen, 6th ed."
+    },
+    {
+      "id": "m1-reproductive-e02",
+      "question": "Describe the hormonal events of the menstrual cycle.",
+      "marks": 5,
+      "type": "short_note",
+      "answer": "FSH stimulates follicular growth and oestradiol production. Rising oestradiol thickens the endometrium and, at mid-cycle, triggers the LH surge, which induces ovulation. The corpus luteum then secretes progesterone, preparing the endometrium for implantation. If no pregnancy occurs, the corpus luteum regresses, progesterone falls and menstruation begins. If pregnancy occurs, hCG maintains the corpus luteum. The cycle is regulated by negative and positive feedback on the hypothalamus and pituitary.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "source_type": "practice_question",
+      "source_reference": "Guyton & Hall, 14th ed."
+    },
+    {
+      "id": "m1-reproductive-e03",
+      "question": "Describe the procedure and quality requirements for semen analysis.",
+      "marks": 10,
+      "type": "long_answer",
+      "answer": "The patient should abstain from ejaculation for 2–7 days, collect the complete ejaculate into a sterile container by masturbation, and deliver it to the laboratory promptly while keeping it near body temperature. The laboratory records collection and receipt times, allows liquefaction at 37 °C for up to 30 minutes, and assesses volume, pH, appearance, concentration, motility, vitality and morphology. Concentration is measured in a validated counting chamber with an appropriate dilution; motility is assessed on a wet preparation; morphology is assessed on a stained smear using strict criteria; vitality distinguishes live from dead sperm when motility is low. Quality requirements include trained observers, calibrated equipment, warm stages, validated reagents, participation in external quality assessment and confirmation of abnormal results on a repeat sample. The WHO 6th edition provides lower reference limits, not thresholds that define infertility in an individual.",
+      "bloom_level": "analyze",
+      "tier": "A",
+      "source_type": "practice_question",
+      "source_reference": "WHO Laboratory Manual, 6th ed."
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "m1-reproductive-q01",
+      "stem": "Ovulation is triggered by:",
+      "options": [
+        "FSH surge",
+        "LH surge",
+        "Progesterone surge",
+        "Prolactin surge"
+      ],
+      "correct_index": 1,
+      "explanation": "The mid-cycle LH surge induces ovulation about 36 hours later.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "easy",
+      "source_type": "practice_question",
+      "source_reference": "Guyton & Hall, 14th ed."
+    },
+    {
+      "id": "m1-reproductive-q02",
+      "stem": "Progesterone in the luteal phase is secreted mainly by the:",
+      "options": [
+        "Corpus luteum",
+        "Granulosa cells",
+        "Theca cells",
+        "Placenta before implantation"
+      ],
+      "correct_index": 0,
+      "explanation": "The corpus luteum secretes progesterone to prepare and maintain the endometrium.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "difficulty": "easy",
+      "source_type": "practice_question",
+      "source_reference": "Guyton & Hall, 14th ed."
+    },
+    {
+      "id": "m1-reproductive-q03",
+      "stem": "Spermatozoa are produced in the:",
+      "options": [
+        "Epididymis",
+        "Seminiferous tubules",
+        "Vas deferens",
+        "Prostate"
+      ],
+      "correct_index": 1,
+      "explanation": "Spermatogenesis occurs in the seminiferous tubules; the epididymis matures and stores sperm.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "easy",
+      "source_type": "practice_question",
+      "source_reference": "Tortora & Derrickson, 15th ed."
+    },
+    {
+      "id": "m1-reproductive-q04",
+      "stem": "Testosterone is produced mainly by:",
+      "options": [
+        "Sertoli cells",
+        "Leydig cells",
+        "Granulosa cells",
+        "Theca cells"
+      ],
+      "correct_index": 1,
+      "explanation": "Leydig cells respond to LH by producing testosterone.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "easy",
+      "source_type": "practice_question",
+      "source_reference": "Guyton & Hall, 14th ed."
+    },
+    {
+      "id": "m1-reproductive-q05",
+      "stem": "Fertilisation normally occurs in the:",
+      "options": [
+        "Uterus",
+        "Cervix",
+        "Ampulla of the fallopian tube",
+        "Ovary"
+      ],
+      "correct_index": 2,
+      "explanation": "The ampulla is the usual site of fertilisation; the zygote then travels to the uterus.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "easy",
+      "source_type": "practice_question",
+      "source_reference": "Tortora & Derrickson, 15th ed."
+    },
+    {
+      "id": "m1-reproductive-q06",
+      "stem": "The main function of hCG in early pregnancy is to:",
+      "options": [
+        "Stimulate ovulation",
+        "Maintain the corpus luteum",
+        "Trigger menstruation",
+        "Lower progesterone"
+      ],
+      "correct_index": 1,
+      "explanation": "hCG maintains the corpus luteum so it continues to secrete progesterone until the placenta takes over.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "difficulty": "medium",
+      "source_type": "practice_question",
+      "source_reference": "Guyton & Hall, 14th ed."
+    }
+  ],
+  "viva": [
+    {
+      "id": "m1-reproductive-v01",
+      "question": "What is the difference between Sertoli and Leydig cells?",
+      "answer": "Sertoli cells support and nourish developing sperm and secrete inhibin; Leydig cells produce testosterone under LH stimulation.",
+      "bloom_level": "understand",
+      "tier": "A"
+    },
+    {
+      "id": "m1-reproductive-v02",
+      "question": "Why must semen be kept warm before analysis?",
+      "answer": "Cooling reduces sperm motility and can cause artefacts; the sample should be transported near body temperature and analysed promptly.",
+      "bloom_level": "apply",
+      "tier": "A"
+    },
+    {
+      "id": "m1-reproductive-v03",
+      "question": "What does a low semen volume with low pH suggest?",
+      "answer": "Possible ejaculatory duct obstruction, incomplete collection or contamination; it requires further evaluation.",
+      "bloom_level": "analyze",
+      "tier": "A"
+    }
+  ],
+  "practicals": [
+    {
+      "id": "m1-reproductive-p01",
+      "title": "Semen analysis: macroscopic and microscopic examination (educational demonstration)",
+      "aim": "To perform a basic semen analysis according to WHO principles and interpret the results against reference limits.",
+      "principle": "A complete ejaculate is collected after a defined abstinence period. After liquefaction, volume, pH, concentration, motility, vitality and morphology are assessed. The WHO 6th edition provides lower reference limits, but results must be interpreted by a trained clinician in context.",
+      "requirements": [
+        "Sterile semen collection container",
+        "Private collection room",
+        "Calibrated counting chamber",
+        "Microscope with warm stage",
+        "Stains and slides for morphology",
+        "Timer",
+        "Gloves and biohazard waste container"
+      ],
+      "reagents": [
+        "Validated semen diluent",
+        "Papanicolaou or Shorr stain"
+      ],
+      "specimen": "Complete ejaculate collected by masturbation after 2–7 days of abstinence.",
+      "procedure": [
+        "Obtain informed consent and explain the procedure and confidentiality.",
+        "Provide a private room and a sterile container; record collection time.",
+        "Record receipt time and allow liquefaction at 37 °C for up to 30 minutes.",
+        "Measure volume and pH; note appearance.",
+        "Examine a wet mount for motility and vitality.",
+        "Dilute and count sperm in a counting chamber.",
+        "Prepare and stain a smear for morphology.",
+        "Report according to WHO criteria and discard the sample as biological waste."
+      ],
+      "observation": "Liquefied, opalescent sample; motile and non-motile sperm; volume and pH recorded.",
+      "calculation": "Concentration = (count × dilution factor) / volume counted. Total sperm number = concentration × volume.",
+      "reference_range": "WHO 6th ed.: volume ≥1.4 mL, concentration ≥15 million/mL, total sperm ≥39 million, total motility ≥40%, progressive motility ≥30%, normal morphology ≥4%, vitality ≥54%, pH ≥7.2.",
+      "interpretation": "Low concentration (oligospermia), absent sperm (azoospermia), low motility (asthenospermia) or abnormal morphology (teratospermia) require repeat testing and clinical evaluation. A single result does not define infertility.",
+      "precautions": [
+        "Obtain consent and protect privacy and confidentiality.",
+        "Treat semen as potentially infectious.",
+        "Keep the sample warm and analyse promptly.",
+        "Use a new container and sterile technique.",
+        "Do not release results without trained review."
+      ],
+      "errors": [
+        "Incomplete collection or spillage.",
+        "Prolonged delay or cooling.",
+        "Incorrect dilution or counting.",
+        "Assessing motility on a cold slide.",
+        "Using the wrong reference limits."
+      ],
+      "viva": [
+        {
+          "question": "What is the recommended abstinence period?",
+          "answer": "2–7 days; both shorter and longer periods can affect volume and concentration."
+        },
+        {
+          "question": "What is azoospermia?",
+          "answer": "Absence of spermatozoa in the ejaculate; it requires investigation for obstructive and non-obstructive causes."
+        }
+      ],
+      "safety_note": "Sensitive examination. Obtain informed consent, protect privacy and confidentiality, use standard precautions and follow the institution's SOP. Educational demonstration only; clinical reporting requires trained and authorised staff.",
+      "content_status": "complete"
+    }
+  ],
+  "checklist": [
+    "I can describe spermatogenesis and the roles of Sertoli and Leydig cells.",
+    "I can outline the menstrual cycle and the LH surge.",
+    "I can explain hCG and early pregnancy.",
+    "I can state the WHO 6th edition semen reference limits.",
+    "I can interpret a mid-luteal progesterone.",
+    "I have reviewed the MCQs and the semen analysis demonstration."
+  ],
+  "sources": [
+    "Guyton AC, Hall JE. Textbook of Medical Physiology. 14th ed. Elsevier.",
+    "Melmed S, et al. Williams Textbook of Endocrinology. 14th ed. Elsevier.",
+    "World Health Organization. WHO Laboratory Manual for the Examination and Processing of Human Semen. 6th ed. Geneva: WHO; 2021.",
+    "Tortora GJ, Derrickson B. Principles of Anatomy and Physiology. 15th ed. Wiley."
+  ],
+  "subject_id": "m1-anatomy-physiology"
+}

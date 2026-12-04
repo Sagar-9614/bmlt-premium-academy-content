@@ -1,0 +1,209 @@
+{
+  "id": "m7-collection-processing",
+  "slug": "m7-collection-processing",
+  "title": "Blood Collection, Processing and Storage",
+  "subtitle": "From vein to component",
+  "tier": "A",
+  "scope_label": "core",
+  "order": 2,
+  "estimated_minutes": 75,
+  "content_status": "expanded",
+  "version": 2,
+  "objectives": [
+    "Explain phlebotomy technique",
+    "Explain anticoagulant-preservative solutions",
+    "Explain component separation",
+    "Explain storage conditions",
+    "Explain transport and cold chain"
+  ],
+  "bloom": {
+    "understand": [
+      "Anticoagulant-preservative solutions"
+    ],
+    "apply": [
+      "Phlebotomy technique",
+      "Component separation",
+      "Storage conditions"
+    ],
+    "evaluate": [
+      "Transport and cold chain"
+    ]
+  },
+  "topics": [
+    {
+      "id": "m7-collection-processing-t1",
+      "slug": "phlebotomy-technique",
+      "title": "Phlebotomy technique",
+      "tier": "A",
+      "bloom_level": "apply",
+      "summary": "Vein selection, aseptic preparation and collection volume.",
+      "video_id": null
+    },
+    {
+      "id": "m7-collection-processing-t2",
+      "slug": "anticoagulant-preservative-solutions",
+      "title": "Anticoagulant-preservative solutions",
+      "tier": "A",
+      "bloom_level": "understand",
+      "summary": "CPD, CPDA-1, SAGM and their storage effects.",
+      "video_id": null
+    },
+    {
+      "id": "m7-collection-processing-t3",
+      "slug": "component-separation",
+      "title": "Component separation",
+      "tier": "A",
+      "bloom_level": "apply",
+      "summary": "Centrifugation, buffy coat and platelet-rich plasma methods.",
+      "video_id": null
+    },
+    {
+      "id": "m7-collection-processing-t4",
+      "slug": "storage-conditions",
+      "title": "Storage conditions",
+      "tier": "A",
+      "bloom_level": "apply",
+      "summary": "Temperature, agitation and shelf life of components.",
+      "video_id": null
+    },
+    {
+      "id": "m7-collection-processing-t5",
+      "slug": "transport-and-cold-chain",
+      "title": "Transport and cold chain",
+      "tier": "A",
+      "bloom_level": "evaluate",
+      "summary": "Validated containers and temperature monitoring.",
+      "video_id": null
+    }
+  ],
+  "sections": {
+    "definitions": [
+      {
+        "term": "Phlebotomy",
+        "definition": "The puncture of a vein to obtain blood, performed here for whole blood donation."
+      },
+      {
+        "term": "Anticoagulant",
+        "definition": "A substance that prevents blood clotting, usually by chelating calcium or inhibiting a coagulation factor."
+      },
+      {
+        "term": "CPD",
+        "definition": "Citrate-phosphate-dextrose solution, an anticoagulant-preservative in which citrate prevents clotting and dextrose supports red cell metabolism."
+      },
+      {
+        "term": "SAGM",
+        "definition": "Saline-adenine-glucose-mannitol additive solution used to store red cells after plasma removal, supporting ATP production and reducing storage damage."
+      },
+      {
+        "term": "Buffy coat",
+        "definition": "The layer of leucocytes and platelets that forms between red cells and plasma after centrifugation of whole blood."
+      },
+      {
+        "term": "Cold chain",
+        "definition": "The continuous maintenance of blood components within their required temperature range from collection through storage and transport to transfusion."
+      }
+    ],
+    "lab_principle": "",
+    "reagents": [],
+    "procedure": [],
+    "formulas": [],
+    "reference_ranges": [],
+    "clinical_significance": [],
+    "common_errors": [],
+    "quality_control": [],
+    "revision_notes": [
+      "This is an outline chapter. The verified scope is the 5 topics listed above.",
+      "Detailed theory, practical procedure and a full question bank are being authored.",
+      "Use the practice MCQ and viva questions to check recall before moving on.",
+      "The anticoagulant volume must match the collection volume; overfilling or underfilling affects clotting and red cell quality.",
+      "The first centrifugation step separates red cells from platelet-rich plasma, and a second step separates platelets from plasma.",
+      "Platelet shelf life is short, typically about five days, and bacterial contamination is a persistent risk.",
+      "Temperature monitoring, validated transport containers and documented handover are essential to maintain the cold chain."
+    ],
+    "theory": [
+      {
+        "heading": "Phlebotomy and anticoagulant-preservative solutions",
+        "tier": "A",
+        "bloom_level": "understand",
+        "body": "Whole blood collection begins with correct identification of the donor and the collection bag. The donor's arm is cleaned with an antiseptic and allowed to dry, and venepuncture is performed with a single-use needle. The bag is placed below the donor's arm and gently mixed during collection to prevent clotting. A standard donation is about 450 mL, but the volume must be defined by national standards and the bag must contain the correct amount of anticoagulant for that volume. Overfilling reduces the anticoagulant-to-blood ratio and promotes clotting; underfilling leaves excess anticoagulant that can damage red cells and affect component quality. The needle is removed, pressure applied, and the donor observed for a short period. The tubing is sealed and the bag is labelled with a unique donation number. The anticoagulant-preservative solution is critical: citrate chelates calcium and prevents coagulation, phosphate buffers the pH, dextrose supports red cell metabolism, and adenine extends storage by supporting ATP synthesis. Additive solutions such as SAGM allow the plasma to be removed and the red cells to be stored in a nutrient medium. Every step must be recorded to maintain traceability.",
+        "source": "AABB Technical Manual; Modern Blood Banking and Transfusion Practices"
+      },
+      {
+        "heading": "Component separation, storage and transport",
+        "tier": "A",
+        "bloom_level": "apply",
+        "body": "After collection, whole blood is processed into components by differential centrifugation. A first spin separates red cells from platelet-rich plasma; a second spin separates platelets from plasma. Alternatively, the buffy coat method produces a leucocyte- and platelet-rich layer that is then processed. Red cells are resuspended in an additive solution and stored at 2-6 degrees Celsius. Platelets are stored at 20-24 degrees Celsius with continuous gentle agitation, because cold activates and aggregates them; their shelf life is short, typically about five days, and bacterial contamination is a concern. Fresh frozen plasma is separated and frozen rapidly, usually at minus 30 degrees Celsius or colder, to preserve labile clotting factors. Cryoprecipitate is prepared by thawing FFP slowly and collecting the precipitate, which is rich in fibrinogen, factor VIII, von Willebrand factor and fibronectin. Each component has its own storage temperature, shelf life and quality checks. Transport must maintain the cold chain, with validated containers, temperature monitors and documented handover. Labels must include the donation number, component name, storage temperature and expiry date. A second check before issue prevents the wrong unit reaching the patient.",
+        "source": "AABB Technical Manual; National Blood Transfusion Council, India. Standards for Blood Banks and Blood Transfusion Services"
+      },
+      {
+        "heading": "Component quality, cold chain and common failures",
+        "tier": "A",
+        "bloom_level": "evaluate",
+        "body": "Component quality depends on careful control of the whole process. The collection volume, anticoagulant ratio, mixing, centrifugation speed and temperature all affect yield and function. Haemolysis may result from a difficult venepuncture, excessive suction, improper needle size, overheating or bacterial contamination; a haemolysed unit should not be issued. Platelet concentrates require continuous agitation and a stable temperature, because cold exposure causes shape change and reduced viability. FFP must be frozen within a defined time after collection to preserve labile factors, and thawed plasma should be used promptly or stored according to validated conditions. Refrigerators and freezers must have continuous temperature monitoring, alarms, backup power and a documented response to excursions. Transport containers must be validated for the expected ambient conditions and journey time. Labelling errors, incorrect storage, expired units and broken seals are serious quality failures. The laboratory should audit collection volumes, component yields, discard rates and temperature deviations, and investigate trends rather than only individual events. Traceability from donor to component to recipient must be maintained at every step.",
+        "source": "AABB Technical Manual; WHO blood safety guidance on cold chain and component quality"
+      }
+    ]
+  },
+  "mcqs": [
+    {
+      "id": "m7-collection-processing-q01",
+      "stem": "Packed red cells are stored at:",
+      "options": [
+        "-30 degrees C",
+        "2-6 degrees C",
+        "20-24 degrees C with agitation",
+        "37 degrees C"
+      ],
+      "correct_index": 1,
+      "explanation": "Red cells are stored at 2-6 degrees C; platelets require 20-24 degrees C with continuous agitation, and fresh frozen plasma is stored at -30 degrees C or colder.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "easy",
+      "source_type": "practice_question",
+      "source_reference": ""
+    }
+  ],
+  "exam_questions": [
+    {
+      "id": "m7-collection-processing-e01",
+      "question": "Describe the processing of whole blood into components and the storage requirements of each component.",
+      "marks": 10,
+      "type": "long_answer",
+      "answer": "Whole blood is collected into an anticoagulant-preservative bag and centrifuged. Plasma is separated for fresh frozen plasma, platelets are obtained by the platelet-rich plasma or buffy coat method, and red cells are resuspended in additive solution. Red cells are stored at 2-6 degrees C, platelets at 20-24 degrees C with agitation, and plasma at -30 degrees C or colder.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "source_type": "practice_question",
+      "source_reference": ""
+    }
+  ],
+  "viva": [
+    {
+      "id": "m7-collection-processing-v01",
+      "question": "Why is SAGM used for red cell storage?",
+      "answer": "The additive solution provides nutrients and preserves red cell viability while allowing more plasma to be used for other components.",
+      "bloom_level": "understand",
+      "tier": "A"
+    },
+    {
+      "id": "m7-collection-processing-v02",
+      "question": "What is the shelf life of a platelet concentrate?",
+      "answer": "Typically five days when stored at 20-24 degrees C with continuous agitation, subject to local regulations and bacterial screening.",
+      "bloom_level": "understand",
+      "tier": "A"
+    }
+  ],
+  "practicals": [],
+  "checklist": [
+    "Read each listed topic and write a one-line summary.",
+    "Define the key terms in your own words.",
+    "Attempt the practice MCQ and review the explanation.",
+    "Answer the viva questions aloud without looking at the model answers."
+  ],
+  "sources": [
+    "Harmening DM. Modern Blood Banking and Transfusion Practices. 7th ed. F.A. Davis.",
+    "Fung MK, Grossman BJ, Hillyer CD, Westhoff CM. Technical Manual. AABB.",
+    "National Blood Transfusion Council, India. Standards for Blood Banks and Blood Transfusion Services.",
+    "World Health Organization. Blood Donor Selection: Guidelines on Assessing Donor Suitability for Blood Donation."
+  ],
+  "subject_id": "mblood_banking_transfusion"
+}

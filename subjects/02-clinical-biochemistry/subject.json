@@ -1,0 +1,11 @@
+{
+  "id": "mclinical_biochemistry",
+  "slug": "clinical-biochemistry",
+  "title": "Clinical Biochemistry",
+  "subtitle": "The chemistry of body fluids: carbohydrates, lipids, proteins, electrolytes, acid-base balance, enzymes, hormones and drugs. Emphasis on specimen quality, interpretation and laboratory quality control.",
+  "color_hex": "#B45309",
+  "icon": "biochemistry",
+  "module_number": 2,
+  "order": 2,
+  "content_status": "expanded"
+}

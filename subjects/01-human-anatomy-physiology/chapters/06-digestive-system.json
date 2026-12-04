@@ -1,0 +1,533 @@
+{
+  "id": "m1-digestive",
+  "slug": "digestive-system",
+  "title": "Digestive System",
+  "subtitle": "From a meal to a blood sample: digestion, absorption and liver function",
+  "tier": "A",
+  "scope_label": "core",
+  "order": 6,
+  "estimated_minutes": 100,
+  "content_status": "complete",
+  "version": 1,
+  "objectives": [
+    "Describe the layers of the gastrointestinal tract and the regional specialisations.",
+    "Explain the roles of gastric acid, intrinsic factor, bile and pancreatic enzymes.",
+    "Identify the sites of absorption of iron, folate, vitamin B12 and bile salts.",
+    "Outline the synthetic, metabolic and excretory functions of the liver.",
+    "Interpret a basic liver function panel and pancreatic enzyme results."
+  ],
+  "bloom": {
+    "remember": [
+      "Name the cells of the gastric glands and their secretions.",
+      "State the sites of iron, folate and vitamin B12 absorption."
+    ],
+    "understand": [
+      "Explain why bile is needed for fat digestion.",
+      "Explain how the enterohepatic circulation conserves bile salts."
+    ],
+    "apply": [
+      "Predict the laboratory consequences of biliary obstruction.",
+      "Relate pancreatic exocrine failure to fat malabsorption."
+    ],
+    "analyze": [
+      "Distinguish a hepatocellular from a cholestatic pattern of liver enzyme abnormalities.",
+      "Interpret a low albumin with a raised bilirubin."
+    ],
+    "evaluate": [
+      "Assess whether an isolated enzyme elevation is clinically important or pre-analytical."
+    ],
+    "create": [
+      "Draw a flow diagram linking each macronutrient to its enzymes and absorption site."
+    ]
+  },
+  "topics": [
+    {
+      "id": "m1-digestive--git-anatomy",
+      "slug": "git-anatomy",
+      "title": "Gastrointestinal tract structure",
+      "tier": "A",
+      "bloom_level": "remember",
+      "summary": "Mucosa, submucosa, muscularis and serosa; regional specialisations.",
+      "video_id": null
+    },
+    {
+      "id": "m1-digestive--stomach",
+      "slug": "stomach-secretion",
+      "title": "Gastric secretion and regulation",
+      "tier": "A",
+      "bloom_level": "understand",
+      "summary": "Parietal and chief cells, intrinsic factor, gastrin, histamine and acid suppression.",
+      "video_id": null
+    },
+    {
+      "id": "m1-digestive--digestion-absorption",
+      "slug": "digestion-absorption",
+      "title": "Digestion and absorption",
+      "tier": "A",
+      "bloom_level": "apply",
+      "summary": "Carbohydrate, protein and fat digestion; villi; iron, folate and B12 absorption.",
+      "video_id": null
+    },
+    {
+      "id": "m1-digestive--liver",
+      "slug": "liver-function",
+      "title": "Liver structure and function",
+      "tier": "A",
+      "bloom_level": "analyze",
+      "summary": "Albumin, clotting factors, bilirubin conjugation, bile and detoxification.",
+      "video_id": null
+    },
+    {
+      "id": "m1-digestive--pancreas",
+      "slug": "pancreas",
+      "title": "Exocrine pancreas",
+      "tier": "A",
+      "bloom_level": "understand",
+      "summary": "Enzymes, bicarbonate, activation cascade and pancreatitis.",
+      "video_id": null
+    },
+    {
+      "id": "m1-digestive--liver-tests",
+      "slug": "liver-function-tests",
+      "title": "Liver function tests",
+      "tier": "A",
+      "bloom_level": "analyze",
+      "summary": "ALT, AST, ALP, GGT, bilirubin, albumin, INR and patterns of injury.",
+      "video_id": null
+    },
+    {
+      "id": "m1-digestive--gi-hormones",
+      "slug": "gi-hormones",
+      "title": "Gastrointestinal hormones",
+      "tier": "B",
+      "bloom_level": "remember",
+      "summary": "Gastrin, secretin, cholecystokinin, GIP and motilin.",
+      "video_id": null
+    }
+  ],
+  "sections": {
+    "theory": [
+      {
+        "heading": "Gastrointestinal structure and motility",
+        "tier": "A",
+        "bloom_level": "remember",
+        "body": "The gut wall has four layers: mucosa (epithelium, lamina propria and muscularis mucosae), submucosa (vessels, nerves and glands), muscularis externa (inner circular and outer longitudinal smooth muscle) and serosa or adventitia. The stomach has rugae and gastric pits; the small intestine has villi and microvilli that increase absorptive surface area; the colon has crypts and absorbs water and electrolytes. Peristalsis propels contents, while segmentation mixes them. The enteric nervous system and autonomic nerves coordinate motility; parasympathetic activity generally increases motility and secretion, while sympathetic activity inhibits them.",
+        "source": "Tortora & Derrickson, 15th ed.; Guyton & Hall, 14th ed."
+      },
+      {
+        "heading": "Digestion and absorption",
+        "tier": "A",
+        "bloom_level": "apply",
+        "body": "Salivary and pancreatic amylases break starch into maltose and oligosaccharides; brush-border enzymes complete digestion to glucose, which is absorbed by SGLT1 and GLUT2. Proteins are denatured by acid, digested by pepsin and pancreatic proteases (trypsin, chymotrypsin, carboxypeptidase) and absorbed as amino acids and small peptides. Bile salts emulsify fat; pancreatic lipase and colipase produce fatty acids and monoglycerides, which form micelles and are absorbed in the ileum. Iron is absorbed in the duodenum, folate mainly in the jejunum, and vitamin B12 in the terminal ileum after binding to intrinsic factor. Bile salts are reabsorbed in the terminal ileum and returned to the liver by the enterohepatic circulation.",
+        "source": "Guyton & Hall, 14th ed.; Tietz Textbook of Clinical Chemistry, 6th ed."
+      },
+      {
+        "heading": "The liver: factory and filter",
+        "tier": "A",
+        "bloom_level": "analyze",
+        "body": "The liver receives blood from the portal vein (nutrient-rich, oxygen-poor) and hepatic artery (oxygen-rich). It synthesises albumin, clotting factors, transport proteins and bile; stores glycogen, iron and vitamins; detoxifies drugs and ammonia; and conjugates bilirubin for excretion. Hepatocytes take up unconjugated bilirubin, conjugate it with glucuronic acid and secrete it into bile. In hepatocellular injury, ALT and AST rise predominantly; in cholestasis, ALP and GGT rise with conjugated bilirubin. Albumin and INR reflect synthetic function and have longer half-lives than transaminases, so they change more slowly. A low albumin also occurs in malnutrition, inflammation and protein loss.",
+        "source": "Tietz Textbook of Clinical Chemistry, 6th ed.; Robbins Basic Pathology, 10th ed."
+      }
+    ],
+    "definitions": [
+      {
+        "term": "Intrinsic factor",
+        "definition": "A glycoprotein secreted by gastric parietal cells that is required for vitamin B12 absorption in the terminal ileum."
+      },
+      {
+        "term": "Enterohepatic circulation",
+        "definition": "The recycling of bile salts and some other substances from the terminal ileum to the liver through the portal vein."
+      },
+      {
+        "term": "Cholestasis",
+        "definition": "Impaired bile formation or flow, biochemically characterised by raised alkaline phosphatase, GGT and conjugated bilirubin."
+      },
+      {
+        "term": "Micelle",
+        "definition": "A bile-salt aggregate that solubilises fat digestion products and fat-soluble vitamins for absorption."
+      },
+      {
+        "term": "Portal hypertension",
+        "definition": "Increased pressure in the portal venous system, often due to cirrhosis, which can cause varices and ascites."
+      }
+    ],
+    "diagrams": [
+      {
+        "title": "Macronutrient digestion map",
+        "caption": "Link each nutrient to its main enzymes and absorption site.",
+        "steps": [
+          "Starch → salivary/pancreatic amylase → maltose → brush-border enzymes → glucose",
+          "Protein → pepsin/pancreatic proteases → amino acids and peptides",
+          "Fat → bile emulsification → pancreatic lipase/colipase → fatty acids + monoglycerides → micelles",
+          "Iron → duodenum",
+          "Folate → jejunum",
+          "Vitamin B12 + intrinsic factor → terminal ileum"
+        ],
+        "source": "Constructed from Guyton & Hall, 14th ed."
+      }
+    ],
+    "lab_principle": "Salivary amylase activity can be demonstrated by its ability to hydrolyse starch. Iodine forms a blue-black complex with starch; as amylase digests starch to maltose, the blue colour disappears. The test is qualitative and demonstrates enzyme activity, not a diagnostic assay. In clinical laboratories, amylase and lipase are measured by enzymatic or immunochemical methods, and liver tests by spectrophotometric enzyme assays.",
+    "reagents": [
+      {
+        "name": "Starch 1%",
+        "composition": "Soluble starch 1 g in 100 mL distilled water, freshly prepared",
+        "note": "Heat gently to dissolve; cool before use."
+      },
+      {
+        "name": "Iodine solution",
+        "composition": "Iodine 0.1 g and potassium iodide 0.2 g in 100 mL distilled water",
+        "note": "Stains starch blue-black; handle as a irritant."
+      }
+    ],
+    "procedure": [
+      "Collect a small saliva sample into a clean tube; label it.",
+      "Prepare four tubes with 1 mL starch solution and equilibrate at 37 °C.",
+      "Add one drop of saliva to the first tube and mix; take a sample immediately into iodine.",
+      "Take samples at 1, 3 and 5 minutes into separate iodine drops on a spotting tile.",
+      "Observe the colour change from blue-black to red-brown and finally colourless.",
+      "Record the time to starch disappearance and the sample conditions.",
+      "Discard biological material according to the SOP."
+    ],
+    "formulas": [
+      {
+        "name": "Body mass index (nutritional assessment)",
+        "expression": "BMI = weight (kg) / height (m)^2",
+        "note": "Not a direct measure of nutritional status; interpret with clinical assessment."
+      },
+      {
+        "name": "Anion gap",
+        "expression": "AG = Na+ − (Cl− + HCO3−)",
+        "note": "Used in acid-base interpretation; normal about 8–12 mmol/L without potassium."
+      }
+    ],
+    "reference_ranges": [
+      {
+        "parameter": "Serum albumin",
+        "range": "3.5–5.0",
+        "unit": "g/dL",
+        "note": "Method-dependent; low in liver disease, malnutrition, inflammation and protein loss."
+      },
+      {
+        "parameter": "Total bilirubin",
+        "range": "0.1–1.2",
+        "unit": "mg/dL",
+        "note": "Adults; values vary by laboratory. Conjugated fraction helps classify jaundice."
+      },
+      {
+        "parameter": "ALT",
+        "range": "7–56",
+        "unit": "U/L",
+        "note": "Typical adult range; upper limits vary by laboratory and sex."
+      },
+      {
+        "parameter": "AST",
+        "range": "10–40",
+        "unit": "U/L",
+        "note": "Also found in skeletal and cardiac muscle."
+      },
+      {
+        "parameter": "ALP",
+        "range": "40–120",
+        "unit": "U/L",
+        "note": "Higher in children and pregnancy; cholestasis raises it."
+      },
+      {
+        "parameter": "GGT",
+        "range": "9–48",
+        "unit": "U/L",
+        "note": "Sensitive to alcohol and biliary disease; not specific."
+      },
+      {
+        "parameter": "Serum amylase",
+        "range": "30–110",
+        "unit": "U/L",
+        "note": "Method-dependent; not specific for pancreatitis."
+      },
+      {
+        "parameter": "Serum lipase",
+        "range": "10–140",
+        "unit": "U/L",
+        "note": "More specific than amylase for pancreatic injury; assay-dependent."
+      },
+      {
+        "parameter": "INR",
+        "range": "0.8–1.2",
+        "unit": "ratio",
+        "note": "Reflects extrinsic pathway and synthetic liver function."
+      }
+    ],
+    "clinical_significance": [
+      "A hepatocellular pattern (ALT/AST predominant) suggests viral hepatitis, drug injury, alcohol or ischaemia; a cholestatic pattern (ALP/GGT predominant) suggests biliary obstruction or infiltration.",
+      "A raised bilirubin with a normal ALP may be due to haemolysis (unconjugated) or Gilbert syndrome; conjugated hyperbilirubinaemia suggests hepatobiliary disease.",
+      "Low albumin and prolonged INR indicate impaired synthetic function and are important prognostic markers in chronic liver disease.",
+      "Vitamin B12 deficiency after ileal resection or in pernicious anaemia causes macrocytic anaemia and neurological features."
+    ],
+    "common_errors": [
+      "Interpreting ALT/AST without considering muscle injury or haemolysis.",
+      "Assuming a raised amylase is diagnostic of pancreatitis; renal failure, salivary sources and bowel disease also raise it.",
+      "Using total bilirubin alone without fractionation when classifying jaundice.",
+      "Ignoring the effect of inflammation on albumin."
+    ],
+    "quality_control": [
+      "Run two levels of chemistry QC and apply Westgard rules.",
+      "Check for haemolysis, lipaemia and icterus, which interfere with several assays.",
+      "Verify reference intervals for the local population and method.",
+      "Participate in external quality assessment for liver and pancreatic analytes."
+    ],
+    "revision_notes": [
+      "Parietal cells → HCl + intrinsic factor; chief cells → pepsinogen; G cells → gastrin.",
+      "Bile emulsifies fat; lipase digests it; micelles enable absorption.",
+      "Iron duodenum; folate jejunum; B12 terminal ileum.",
+      "Liver: albumin, clotting factors, bilirubin conjugation, bile, detoxification.",
+      "Hepatocellular pattern: ALT/AST; cholestatic: ALP/GGT + conjugated bilirubin.",
+      "Low albumin and high INR indicate synthetic failure."
+    ],
+    "case_questions": [
+      {
+        "scenario": "A 55-year-old man has jaundice, dark urine and pale stools. Bilirubin 6.8 mg/dL with conjugated fraction 5.9 mg/dL, ALP 420 U/L, GGT 310 U/L, ALT 65 U/L, AST 58 U/L, albumin 3.9 g/dL, INR 1.1.",
+        "questions": [
+          "What biochemical pattern is present?",
+          "What are the likely causes?",
+          "Which imaging or laboratory test would you expect next?"
+        ],
+        "model_answer": "The pattern is cholestatic: conjugated hyperbilirubinaemia with markedly raised ALP and GGT and only mild transaminase elevation. Dark urine reflects bilirubin excretion, and pale stools reflect reduced bile reaching the gut. Causes include gallstones, stricture, pancreatic head tumour, cholangiocarcinoma and drug-induced cholestasis. Ultrasound is usually the first imaging test to look for duct dilatation; further tests may include MRCP, CT, CA 19-9 and a full drug history. Albumin and INR are preserved, suggesting synthetic function is still adequate."
+      }
+    ]
+  },
+  "exam_questions": [
+    {
+      "id": "m1-digestive-e01",
+      "question": "Name the gastric cells that secrete hydrochloric acid and intrinsic factor.",
+      "marks": 1,
+      "type": "short_answer",
+      "answer": "Parietal (oxyntic) cells secrete hydrochloric acid and intrinsic factor.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "source_type": "practice_question",
+      "source_reference": "Guyton & Hall, 14th ed."
+    },
+    {
+      "id": "m1-digestive-e02",
+      "question": "Describe the digestion and absorption of fat.",
+      "marks": 5,
+      "type": "short_note",
+      "answer": "Bile salts emulsify dietary fat into small droplets. Pancreatic lipase, with colipase, hydrolyses triglycerides to fatty acids and monoglycerides. These form micelles with bile salts, allowing absorption across the enterocyte membrane, mainly in the jejunum and ileum. Inside the enterocyte, triglycerides are resynthesised and packaged into chylomicrons, which enter lymphatics. Bile salts are reabsorbed in the terminal ileum and recycled. Fat-soluble vitamins A, D, E and K depend on this process.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "source_type": "practice_question",
+      "source_reference": "Guyton & Hall, 14th ed."
+    },
+    {
+      "id": "m1-digestive-e03",
+      "question": "Discuss the functions of the liver and the laboratory tests used to assess them.",
+      "marks": 10,
+      "type": "long_answer",
+      "answer": "The liver synthesises albumin, clotting factors, transport proteins and bile; stores glycogen, vitamins and iron; metabolises carbohydrates, lipids and amino acids; detoxifies drugs and ammonia; and conjugates bilirubin. It also participates in immune defence. Laboratory assessment includes ALT and AST for hepatocellular injury, ALP and GGT for cholestasis, bilirubin (total and conjugated) for excretion, albumin for synthetic capacity and oncotic pressure, INR for clotting factor synthesis, and ammonia in selected cases. Patterns guide diagnosis: hepatocellular injury raises transaminases; cholestasis raises ALP/GGT and conjugated bilirubin; synthetic failure lowers albumin and raises INR. None of these tests measures all liver functions, and pre-analytical factors, muscle injury and haemolysis can confound interpretation.",
+      "bloom_level": "analyze",
+      "tier": "A",
+      "source_type": "practice_question",
+      "source_reference": "Tietz Textbook of Clinical Chemistry, 6th ed.; Robbins Basic Pathology, 10th ed."
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "m1-digestive-q01",
+      "stem": "Intrinsic factor is secreted by:",
+      "options": [
+        "Chief cells",
+        "Parietal cells",
+        "G cells",
+        "Goblet cells"
+      ],
+      "correct_index": 1,
+      "explanation": "Parietal cells secrete hydrochloric acid and intrinsic factor; intrinsic factor is needed for vitamin B12 absorption.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "easy",
+      "source_type": "practice_question",
+      "source_reference": "Guyton & Hall, 14th ed."
+    },
+    {
+      "id": "m1-digestive-q02",
+      "stem": "The main function of bile salts in digestion is to:",
+      "options": [
+        "Hydrolyse triglycerides",
+        "Emulsify fat",
+        "Digest protein",
+        "Absorb glucose"
+      ],
+      "correct_index": 1,
+      "explanation": "Bile salts emulsify fat, increasing the surface area for pancreatic lipase.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "difficulty": "easy",
+      "source_type": "practice_question",
+      "source_reference": "Guyton & Hall, 14th ed."
+    },
+    {
+      "id": "m1-digestive-q03",
+      "stem": "Vitamin B12 is absorbed mainly in the:",
+      "options": [
+        "Duodenum",
+        "Jejunum",
+        "Terminal ileum",
+        "Colon"
+      ],
+      "correct_index": 2,
+      "explanation": "The B12-intrinsic factor complex is absorbed by receptors in the terminal ileum.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "easy",
+      "source_type": "practice_question",
+      "source_reference": "Guyton & Hall, 14th ed."
+    },
+    {
+      "id": "m1-digestive-q04",
+      "stem": "Most nutrient absorption occurs in the:",
+      "options": [
+        "Stomach",
+        "Small intestine",
+        "Large intestine",
+        "Oesophagus"
+      ],
+      "correct_index": 1,
+      "explanation": "Villi and microvilli of the small intestine provide a large surface area for absorption.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "difficulty": "easy",
+      "source_type": "practice_question",
+      "source_reference": "Tortora & Derrickson, 15th ed."
+    },
+    {
+      "id": "m1-digestive-q05",
+      "stem": "A patient with biliary obstruction is most likely to have:",
+      "options": [
+        "Raised unconjugated bilirubin with normal ALP",
+        "Raised conjugated bilirubin with raised ALP and GGT",
+        "Isolated low albumin",
+        "Low GGT"
+      ],
+      "correct_index": 1,
+      "explanation": "Obstruction impairs bile flow, causing conjugated hyperbilirubinaemia and reactive rises in ALP and GGT.",
+      "bloom_level": "analyze",
+      "tier": "A",
+      "difficulty": "medium",
+      "source_type": "practice_question",
+      "source_reference": "Tietz Textbook of Clinical Chemistry, 6th ed."
+    },
+    {
+      "id": "m1-digestive-q06",
+      "stem": "Which hormone stimulates gallbladder contraction and pancreatic enzyme secretion?",
+      "options": [
+        "Gastrin",
+        "Secretin",
+        "Cholecystokinin",
+        "Motilin"
+      ],
+      "correct_index": 2,
+      "explanation": "CCK is released from duodenal I cells in response to fat and protein and stimulates gallbladder contraction and pancreatic enzyme secretion.",
+      "bloom_level": "understand",
+      "tier": "B",
+      "difficulty": "medium",
+      "source_type": "practice_question",
+      "source_reference": "Guyton & Hall, 14th ed."
+    }
+  ],
+  "viva": [
+    {
+      "id": "m1-digestive-v01",
+      "question": "Why does pernicious anaemia cause macrocytic anaemia?",
+      "answer": "Autoimmune loss of parietal cells reduces intrinsic factor, impairing ileal B12 absorption; B12 deficiency impairs DNA synthesis, causing megaloblastic macrocytic anaemia.",
+      "bloom_level": "understand",
+      "tier": "A"
+    },
+    {
+      "id": "m1-digestive-v02",
+      "question": "What is the enterohepatic circulation?",
+      "answer": "Bile salts are reabsorbed in the terminal ileum, transported via the portal vein to the liver and secreted again, conserving the bile salt pool.",
+      "bloom_level": "remember",
+      "tier": "A"
+    },
+    {
+      "id": "m1-digestive-v03",
+      "question": "Why is INR a marker of liver synthetic function?",
+      "answer": "The liver synthesises clotting factors II, VII, IX and X; impaired synthesis prolongs the PT/INR.",
+      "bloom_level": "apply",
+      "tier": "A"
+    }
+  ],
+  "practicals": [
+    {
+      "id": "m1-digestive-p01",
+      "title": "Salivary amylase activity (starch-iodine demonstration)",
+      "aim": "To demonstrate the hydrolysis of starch by salivary amylase using the iodine test.",
+      "principle": "Iodine forms a blue-black complex with starch. Amylase hydrolyses starch to maltose and smaller dextrins, so the blue colour disappears as digestion proceeds. The test is qualitative.",
+      "requirements": [
+        "Fresh saliva sample",
+        "Test tubes and rack",
+        "Spotting tile",
+        "Droppers",
+        "Water bath at 37 °C",
+        "Timer",
+        "Gloves"
+      ],
+      "reagents": [
+        "Starch 1% solution",
+        "Iodine solution (iodine + potassium iodide)"
+      ],
+      "specimen": "Saliva collected into a clean container.",
+      "procedure": [
+        "Label four tubes and add 1 mL starch to each.",
+        "Equilibrate at 37 °C for 5 minutes.",
+        "Add one drop of saliva to tube 1, mix and immediately spot a sample onto iodine.",
+        "At 1, 3 and 5 minutes, spot samples from the mixture onto iodine.",
+        "Record the colour at each time point.",
+        "Interpret the time to loss of blue-black colour.",
+        "Discard saliva and tubes as biological waste."
+      ],
+      "observation": "Blue-black colour initially; red-brown and then colourless as starch is hydrolysed.",
+      "calculation": "No calculation; record the time to starch disappearance.",
+      "reference_range": "Qualitative demonstration; no diagnostic reference range.",
+      "interpretation": "Rapid starch clearance demonstrates amylase activity. The test does not measure amylase concentration and must not be used to diagnose pancreatitis.",
+      "precautions": [
+        "Treat saliva as potentially infectious.",
+        "Do not pipette by mouth.",
+        "Avoid contact of iodine with skin and eyes.",
+        "Use a water bath at the correct temperature."
+      ],
+      "errors": [
+        "Too much saliva, causing immediate digestion.",
+        "Starch not fully dissolved.",
+        "Iodine added directly to the tube instead of spotting.",
+        "Incorrect timing."
+      ],
+      "viva": [
+        {
+          "question": "What is the optimum pH for salivary amylase?",
+          "answer": "About pH 6.8–7.0; salivary amylase is inactivated by gastric acid."
+        },
+        {
+          "question": "Why does the blue colour disappear?",
+          "answer": "Amylase breaks starch into smaller sugars that do not form the blue-black iodine complex."
+        }
+      ],
+      "safety_note": "Educational demonstration only. Use standard precautions, supervise learners and follow the institution's SOP. Do not use for clinical diagnosis.",
+      "content_status": "complete"
+    }
+  ],
+  "checklist": [
+    "I can label the four layers of the gut wall.",
+    "I can name the gastric cell types and their secretions.",
+    "I can map carbohydrate, protein and fat digestion.",
+    "I can state where iron, folate and B12 are absorbed.",
+    "I can interpret a hepatocellular versus cholestatic liver pattern.",
+    "I have reviewed the MCQs and the amylase demonstration."
+  ],
+  "sources": [
+    "Guyton AC, Hall JE. Textbook of Medical Physiology. 14th ed. Elsevier.",
+    "Tortora GJ, Derrickson B. Principles of Anatomy and Physiology. 15th ed. Wiley.",
+    "Rifai N, Horvath AR, Wittwer CT, eds. Tietz Textbook of Clinical Chemistry and Molecular Diagnostics. 6th ed. Elsevier.",
+    "Kumar V, Abbas AK, Aster JC. Robbins Basic Pathology. 10th ed. Elsevier."
+  ],
+  "subject_id": "m1-anatomy-physiology"
+}

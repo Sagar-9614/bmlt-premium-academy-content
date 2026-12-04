@@ -1,0 +1,209 @@
+{
+  "id": "m9-quality-management",
+  "slug": "m9-quality-management",
+  "title": "Quality Management Systems and Accreditation",
+  "subtitle": "Standards that build trust",
+  "tier": "A",
+  "scope_label": "core",
+  "order": 4,
+  "estimated_minutes": 75,
+  "content_status": "expanded",
+  "version": 2,
+  "objectives": [
+    "Explain quality management system",
+    "Explain iSO 15189",
+    "Explain accreditation bodies",
+    "Explain internal audits",
+    "Explain corrective and preventive action"
+  ],
+  "bloom": {
+    "understand": [
+      "Quality management system",
+      "Accreditation bodies"
+    ],
+    "apply": [
+      "ISO 15189",
+      "Internal audits"
+    ],
+    "analyze": [
+      "Corrective and preventive action"
+    ]
+  },
+  "topics": [
+    {
+      "id": "m9-quality-management-t1",
+      "slug": "quality-management-system",
+      "title": "Quality management system",
+      "tier": "A",
+      "bloom_level": "understand",
+      "summary": "Quality manual, processes, documents and records.",
+      "video_id": null
+    },
+    {
+      "id": "m9-quality-management-t2",
+      "slug": "iso-15189",
+      "title": "ISO 15189",
+      "tier": "A",
+      "bloom_level": "apply",
+      "summary": "Requirements for medical laboratories and patient-centred care.",
+      "video_id": null
+    },
+    {
+      "id": "m9-quality-management-t3",
+      "slug": "accreditation-bodies",
+      "title": "Accreditation bodies",
+      "tier": "A",
+      "bloom_level": "understand",
+      "summary": "NABL, CAP and national inspection systems.",
+      "video_id": null
+    },
+    {
+      "id": "m9-quality-management-t4",
+      "slug": "internal-audits",
+      "title": "Internal audits",
+      "tier": "A",
+      "bloom_level": "apply",
+      "summary": "Planning, checklists, findings and follow-up.",
+      "video_id": null
+    },
+    {
+      "id": "m9-quality-management-t5",
+      "slug": "corrective-and-preventive-action",
+      "title": "Corrective and preventive action",
+      "tier": "A",
+      "bloom_level": "analyze",
+      "summary": "Root cause analysis and effectiveness checks.",
+      "video_id": null
+    }
+  ],
+  "sections": {
+    "definitions": [
+      {
+        "term": "Quality management system",
+        "definition": "Coordinated system of policies, processes, procedures and records used to ensure that laboratory services consistently meet quality requirements."
+      },
+      {
+        "term": "Accreditation",
+        "definition": "Formal recognition by an authoritative body that a laboratory meets defined standards of competence and quality."
+      },
+      {
+        "term": "Internal audit",
+        "definition": "Planned, independent and documented examination of laboratory activities to determine whether they comply with planned arrangements and requirements."
+      },
+      {
+        "term": "Nonconformity",
+        "definition": "Failure to meet a specified requirement, including an error in a result, process, document or safety practice."
+      },
+      {
+        "term": "Corrective action",
+        "definition": "Action taken to eliminate the cause of a detected nonconformity so that it does not recur."
+      },
+      {
+        "term": "External quality assessment",
+        "definition": "Programme in which an external provider sends unknown samples or cases to laboratories and compares their performance with peers or a target."
+      }
+    ],
+    "lab_principle": "",
+    "reagents": [],
+    "procedure": [],
+    "formulas": [],
+    "reference_ranges": [],
+    "clinical_significance": [],
+    "common_errors": [],
+    "quality_control": [],
+    "revision_notes": [
+      "This is an outline chapter. The verified scope is the 5 topics listed above.",
+      "Detailed theory, practical procedure and a full question bank are being authored.",
+      "Use the practice MCQ and viva questions to check recall before moving on.",
+      "A quality management system covers the whole testing pathway from patient preparation to reporting and clinical use.",
+      "ISO 15189 is the international standard for medical laboratories and requires competent staff, validated methods, controlled documents, quality control, audits and continual improvement.",
+      "Accreditation is formal recognition by an authoritative body and is maintained through surveillance, reassessment and ongoing internal activity.",
+      "Corrective action addresses the cause of a nonconformity, and its effectiveness must be verified rather than assumed."
+    ],
+    "theory": [
+      {
+        "heading": "The quality management system and ISO 15189",
+        "tier": "A",
+        "bloom_level": "understand",
+        "body": "A quality management system is the coordinated set of policies, processes, procedures and records that ensures consistent, reliable laboratory results. It covers the entire pathway from patient preparation and specimen collection to reporting and clinical use. ISO 15189 is the international standard for medical laboratories and is built around patient focus, risk-based thinking, competent personnel, adequate facilities and equipment, validated methods, controlled documents, quality control, external quality assessment, nonconformity management and continual improvement. The standard requires documented information covering policies, processes and records, defined responsibilities, a document control system, internal audits, management review and identification of risks and opportunities. Accreditation is formal recognition by an authoritative body that the laboratory meets the standard; it is usually voluntary but may be required by regulators or payers. National accreditation bodies assess laboratories against the standard; in India this is the National Accreditation Board for Testing and Calibration Laboratories. Accreditation is not a one-time inspection. Surveillance visits, reassessment and ongoing internal activity maintain it. The laboratory should define quality objectives and monitor indicators such as turnaround time, sample rejection, amended reports, critical value notification and customer complaints. A quality system that exists only in folders fails the test; staff must use it, understand it and improve it.",
+        "source": "International Organization for Standardization. ISO 15189:2022 Medical Laboratories."
+      },
+      {
+        "heading": "Internal audits and external quality assessment",
+        "tier": "A",
+        "bloom_level": "apply",
+        "body": "Internal audits are planned, independent checks that the quality system and technical work comply with documented requirements. An audit programme should cover all activities over a defined cycle, prioritising high-risk areas. Auditors need training and should not audit their own work. Checklists based on the standard, SOPs and regulations guide the collection of objective evidence through observation, interviews and record review. Findings are classified, for example as major nonconformity, minor nonconformity or observation, and are reported to management. The auditee proposes correction and corrective action, and the auditor verifies effectiveness before closure. External quality assessment, also called proficiency testing, sends unknown samples from an external provider to participating laboratories. Results are compared with a target or peer group, and unacceptable performance must be investigated for clerical error, method bias, calibration, reagent or operator problems. Some schemes also assess interpretation, which is important for morphology, immunofluorescence patterns and flow cytometry. When no suitable scheme exists, interlaboratory comparison or alternative performance appraisal is used. Trend analysis matters as much as a single pass, because repeated borderline performance signals a developing problem.",
+        "source": "World Health Organization. Laboratory Quality Management System: Handbook."
+      },
+      {
+        "heading": "Nonconformity, corrective action and accreditation",
+        "tier": "B",
+        "bloom_level": "analyze",
+        "body": "Nonconformity is any failure to meet a requirement, whether in a test result, a process, a document or a safety rule. Correction fixes the immediate problem, such as repeating a test or repairing an instrument. Corrective action addresses the cause so the problem does not recur. Preventive action addresses a potential problem before it occurs. Effective handling starts with containment and risk assessment, especially when patient results may be affected. Root cause analysis uses tools such as the five whys, cause-and-effect diagrams and process mapping, and should distinguish human, method, material, equipment and environment factors. Actions need an owner, a deadline and a defined evidence of completion. Effectiveness is checked after implementation, not assumed from the action alone. Management review uses audit findings, quality indicators, complaints, external quality assessment and risk information to set priorities and allocate resources. Accreditation bodies expect a documented cycle from identification to closure, with records that show the original problem, the investigation, the decision and the check. Common weaknesses are treating correction as corrective action, stopping at human error, failing to check effectiveness and closing actions without evidence.",
+        "source": "Clinical and Laboratory Standards Institute. Quality Management System documents."
+      }
+    ]
+  },
+  "mcqs": [
+    {
+      "id": "m9-quality-management-q01",
+      "stem": "ISO 15189 is the international standard for:",
+      "options": [
+        "Food testing laboratories",
+        "Medical laboratories",
+        "Blood banks only",
+        "Research laboratories"
+      ],
+      "correct_index": 1,
+      "explanation": "ISO 15189 specifies quality and competence requirements for medical laboratories, covering pre-analytical, analytical and post-analytical processes.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "easy",
+      "source_type": "practice_question",
+      "source_reference": ""
+    }
+  ],
+  "exam_questions": [
+    {
+      "id": "m9-quality-management-e01",
+      "question": "Describe the components of a laboratory quality management system and the purpose of internal audit.",
+      "marks": 10,
+      "type": "long_answer",
+      "answer": "A QMS includes a quality manual, document control, personnel, equipment, purchasing, process control, quality indicators, incident management and continual improvement. Internal audits systematically check compliance with the standard and laboratory procedures, identify nonconformities and drive corrective action.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "source_type": "practice_question",
+      "source_reference": ""
+    }
+  ],
+  "viva": [
+    {
+      "id": "m9-quality-management-v01",
+      "question": "What is a nonconformity?",
+      "answer": "A failure to meet a specified requirement, such as an expired reagent in use or a missing record.",
+      "bloom_level": "understand",
+      "tier": "A"
+    },
+    {
+      "id": "m9-quality-management-v02",
+      "question": "What is the difference between corrective and preventive action?",
+      "answer": "Corrective action addresses the cause of an existing nonconformity; preventive action addresses a potential problem before it occurs.",
+      "bloom_level": "understand",
+      "tier": "A"
+    }
+  ],
+  "practicals": [],
+  "checklist": [
+    "Read each listed topic and write a one-line summary.",
+    "Define the key terms in your own words.",
+    "Attempt the practice MCQ and review the explanation.",
+    "Answer the viva questions aloud without looking at the model answers."
+  ],
+  "sources": [
+    "World Health Organization. Laboratory Quality Management System: Handbook.",
+    "International Organization for Standardization. ISO 15189: Medical Laboratories.",
+    "National Accreditation Board for Hospitals and Healthcare Providers. Laboratory Standards.",
+    "Burtis CA, Bruns DE. Tietz Fundamentals of Clinical Chemistry and Molecular Diagnostics."
+  ],
+  "subject_id": "mlaboratory_management"
+}

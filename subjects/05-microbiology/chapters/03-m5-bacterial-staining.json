@@ -1,0 +1,211 @@
+{
+  "id": "m5-bacterial-staining",
+  "slug": "m5-bacterial-staining",
+  "title": "Bacterial Morphology, Staining and Identification",
+  "subtitle": "Gram, ZN and beyond",
+  "tier": "A",
+  "scope_label": "core",
+  "order": 3,
+  "estimated_minutes": 75,
+  "content_status": "expanded",
+  "version": 2,
+  "objectives": [
+    "Explain bacterial morphology",
+    "Explain gram stain",
+    "Explain ziehl-Neelsen stain",
+    "Explain special stains",
+    "Explain biochemical identification"
+  ],
+  "bloom": {
+    "remember": [
+      "Bacterial morphology"
+    ],
+    "understand": [
+      "Special stains"
+    ],
+    "apply": [
+      "Gram stain",
+      "Ziehl-Neelsen stain"
+    ],
+    "analyze": [
+      "Biochemical identification"
+    ]
+  },
+  "topics": [
+    {
+      "id": "m5-bacterial-staining-t1",
+      "slug": "bacterial-morphology",
+      "title": "Bacterial morphology",
+      "tier": "A",
+      "bloom_level": "remember",
+      "summary": "Cocci, bacilli, vibrios, spirilla and arrangements.",
+      "video_id": null
+    },
+    {
+      "id": "m5-bacterial-staining-t2",
+      "slug": "gram-stain",
+      "title": "Gram stain",
+      "tier": "A",
+      "bloom_level": "apply",
+      "summary": "Crystal violet, iodine, decolouriser and safranin; cell wall basis.",
+      "video_id": null
+    },
+    {
+      "id": "m5-bacterial-staining-t3",
+      "slug": "ziehl-neelsen-stain",
+      "title": "Ziehl-Neelsen stain",
+      "tier": "A",
+      "bloom_level": "apply",
+      "summary": "Mycolic acid, acid-fast bacilli and hot versus cold staining.",
+      "video_id": null
+    },
+    {
+      "id": "m5-bacterial-staining-t4",
+      "slug": "special-stains",
+      "title": "Special stains",
+      "tier": "A",
+      "bloom_level": "understand",
+      "summary": "Capsule, spore, flagella and Giemsa stains.",
+      "video_id": null
+    },
+    {
+      "id": "m5-bacterial-staining-t5",
+      "slug": "biochemical-identification",
+      "title": "Biochemical identification",
+      "tier": "A",
+      "bloom_level": "analyze",
+      "summary": "Catalase, coagulase, oxidase, urease and sugar fermentation.",
+      "video_id": null
+    }
+  ],
+  "sections": {
+    "definitions": [
+      {
+        "term": "Gram stain",
+        "definition": "A differential stain that separates bacteria into Gram-positive and Gram-negative groups on the basis of cell wall retention of a crystal violet-iodine complex."
+      },
+      {
+        "term": "Acid-fast",
+        "definition": "A property of organisms such as mycobacteria whose waxy cell walls retain carbol fuchsin after treatment with acid-alcohol."
+      },
+      {
+        "term": "Mycolic acid",
+        "definition": "A long-chain fatty acid in the cell wall of mycobacteria that contributes to acid-fastness and impermeability."
+      },
+      {
+        "term": "Catalase",
+        "definition": "An enzyme that decomposes hydrogen peroxide into water and oxygen, detected by bubble formation."
+      },
+      {
+        "term": "Coagulase",
+        "definition": "An enzyme that converts fibrinogen to fibrin, used to distinguish Staphylococcus aureus from most other staphylococci."
+      },
+      {
+        "term": "Oxidase test",
+        "definition": "A test for cytochrome c oxidase activity, detected by oxidation of a colourless reagent to a blue-purple product."
+      }
+    ],
+    "lab_principle": "",
+    "reagents": [],
+    "procedure": [],
+    "formulas": [],
+    "reference_ranges": [],
+    "clinical_significance": [],
+    "common_errors": [],
+    "quality_control": [],
+    "revision_notes": [
+      "This is an outline chapter. The verified scope is the 5 topics listed above.",
+      "Detailed theory, practical procedure and a full question bank are being authored.",
+      "Use the practice MCQ and viva questions to check recall before moving on.",
+      "The decolourisation step is the most critical part of the Gram stain and the commonest cause of Gram-variable results.",
+      "Mycolic acid in the mycobacterial cell wall is responsible for acid-fastness.",
+      "A capsule appears as a clear halo in India ink preparations because the capsule excludes the particles.",
+      "Identify bacteria from a panel of biochemical reactions, not from a single test."
+    ],
+    "theory": [
+      {
+        "heading": "Bacterial morphology and the Gram stain",
+        "tier": "A",
+        "bloom_level": "apply",
+        "body": "Bacterial morphology is the first clue to identity. Cocci are spherical, bacilli are rod-shaped, vibrios are curved rods, spirilla are rigid spirals and spirochaetes are thin flexible helices. Arrangement reflects the plane of division: staphylococci form clusters, streptococci form chains, diplococci occur in pairs and tetrads or sarcinae form characteristic packets. The Gram stain exploits differences in cell wall structure. Crystal violet stains all cells, iodine forms a large complex with the dye, alcohol or acetone decolourises Gram-negative cells whose thin peptidoglycan and outer membrane cannot retain the complex, and safranin counterstains them pink. Gram-positive cells retain the crystal violet-iodine complex because their thick peptidoglycan is dehydrated by alcohol and traps the complex. The decolourisation step is the most critical and the most common source of error. Old or dead cultures, thick smears, excessive decolourisation, insufficient decolourisation and poor reagent quality produce Gram-variable or misleading results. A Gram stain should be reported with the specimen type, the predominant morphology and arrangement, the presence of pus cells and the quality of the smear. It guides early therapy but never replaces culture and susceptibility testing.",
+        "source": "Bailey & Scott's Diagnostic Microbiology; Mackie and McCartney Practical Medical Microbiology"
+      },
+      {
+        "heading": "Ziehl-Neelsen and special stains",
+        "tier": "A",
+        "bloom_level": "understand",
+        "body": "The Ziehl-Neelsen stain detects acid-fast bacilli, whose cell walls contain long-chain mycolic acids and waxes. Carbol fuchsin is driven into the waxy wall by heat or phenol, and the stained cells resist decolourisation with acid-alcohol; a methylene blue counterstain provides contrast. Acid-fast bacilli appear red, sometimes beaded, against a blue background. Fluorescence microscopy with auramine-rhodamine is more sensitive for screening large numbers of fields and is widely used in tuberculosis programmes, but it requires a fluorescence microscope and careful quality control. Modified Ziehl-Neelsen methods use weaker acid decolourisation for Nocardia, Cryptosporidium and other partially acid-fast organisms. Special stains answer specific questions. India ink or a capsule stain such as Anthony's demonstrates capsules as clear halos around cells. Schaeffer-Fulton malachite green staining demonstrates spores, which resist stain and appear green within red vegetative cells. Leifson staining demonstrates flagella. Giemsa stain highlights Chlamydia inclusions, Borrelia, malaria parasites and some fungal elements. Silver stains and periodic acid-Schiff stains are used in mycology and histopathology. Staining must be controlled with known positive and negative slides, and the report should describe number, morphology and distribution rather than only presence.",
+        "source": "Mackie and McCartney Practical Medical Microbiology; Bailey & Scott's Diagnostic Microbiology"
+      },
+      {
+        "heading": "Biochemical identification and staining quality control",
+        "tier": "B",
+        "bloom_level": "analyze",
+        "body": "Biochemical tests convert a pure culture into a species identification. Catalase detects the enzyme that breaks hydrogen peroxide into water and oxygen, seen as bubbling. Coagulase detects the conversion of fibrinogen to fibrin and helps separate Staphylococcus aureus from coagulase-negative staphylococci. Oxidase detects cytochrome c oxidase using a colourless reagent that turns purple-blue when oxidised, and is positive in Pseudomonas and Neisseria. Urease breaks urea into ammonia and carbon dioxide, raising the pH and changing the indicator. Indole production from tryptophan is detected with Kovac or Ehrlich reagent. Citrate utilisation, methyl red and Voges-Proskauer reactions, triple sugar iron or Kligler iron agar, and sugar fermentation tests form the traditional identification scheme. Commercial kits and automated systems use the same principles in miniaturised form. Results must be read at the correct time and with the correct inoculum, because delayed reading and mixed cultures cause false reactions. Quality control uses known strains for each test and each new lot of reagents. Identification should be based on a panel of tests, not a single reaction, and should be consistent with the Gram stain, colony morphology and clinical source. Molecular methods are increasingly used for confirmation.",
+        "source": "Bailey & Scott's Diagnostic Microbiology; Mackie and McCartney Practical Medical Microbiology"
+      }
+    ]
+  },
+  "mcqs": [
+    {
+      "id": "m5-bacterial-staining-q01",
+      "stem": "Gram-negative bacteria appear pink under the microscope because:",
+      "options": [
+        "They retain crystal violet",
+        "Their thin peptidoglycan layer loses the crystal violet-iodine complex",
+        "They lack a cell wall",
+        "They are always acid-fast"
+      ],
+      "correct_index": 1,
+      "explanation": "The outer membrane is dissolved by alcohol, and the thin peptidoglycan cannot retain the crystal violet-iodine complex, so the cells take up the safranin counterstain.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "difficulty": "easy",
+      "source_type": "practice_question",
+      "source_reference": ""
+    }
+  ],
+  "exam_questions": [
+    {
+      "id": "m5-bacterial-staining-e01",
+      "question": "Describe the principle of the Gram stain and explain two reasons for a Gram-variable result.",
+      "marks": 5,
+      "type": "short_note",
+      "answer": "Crystal violet stains all cells, iodine forms a complex within the peptidoglycan, alcohol decolourises Gram-negative cells while Gram-positive cells retain the complex, and safranin counterstains the decolourised cells pink. Gram-variable results occur with old or dead cultures, excessive decolourisation, thick smears and organisms with variable cell wall composition.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "source_type": "practice_question",
+      "source_reference": ""
+    }
+  ],
+  "viva": [
+    {
+      "id": "m5-bacterial-staining-v01",
+      "question": "What is the principle of the Ziehl-Neelsen stain?",
+      "answer": "Heat or phenol drives carbol fuchsin through the waxy mycolic acid layer of mycobacteria, which resists acid-alcohol decolourisation and appears red.",
+      "bloom_level": "understand",
+      "tier": "A"
+    },
+    {
+      "id": "m5-bacterial-staining-v02",
+      "question": "Which stain is used to demonstrate bacterial capsules?",
+      "answer": "India ink or negative staining, or a specific capsule stain such as Anthony's or Hiss stain.",
+      "bloom_level": "understand",
+      "tier": "A"
+    }
+  ],
+  "practicals": [],
+  "checklist": [
+    "Read each listed topic and write a one-line summary.",
+    "Define the key terms in your own words.",
+    "Attempt the practice MCQ and review the explanation.",
+    "Answer the viva questions aloud without looking at the model answers."
+  ],
+  "sources": [
+    "Collee JG, Fraser AG, Marmion BP, Simmons A. Mackie and McCartney Practical Medical Microbiology. Elsevier.",
+    "Koneman EW, Allen SD, Janda WM, et al. Koneman's Color Atlas and Textbook of Diagnostic Microbiology. Wolters Kluwer.",
+    "World Health Organization. Laboratory Biosafety Manual. 4th ed.",
+    "Clinical and Laboratory Standards Institute. Performance Standards for Antimicrobial Susceptibility Testing."
+  ],
+  "subject_id": "mmicrobiology"
+}

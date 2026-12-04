@@ -1,0 +1,211 @@
+{
+  "id": "m4-introduction-clinical-pathology",
+  "slug": "m4-introduction-clinical-pathology",
+  "title": "Introduction to Clinical Pathology and Specimen Collection",
+  "subtitle": "Urine, stool and body fluids",
+  "tier": "A",
+  "scope_label": "core",
+  "order": 1,
+  "estimated_minutes": 75,
+  "content_status": "expanded",
+  "version": 2,
+  "objectives": [
+    "Explain scope of clinical pathology",
+    "Explain specimen collection",
+    "Explain containers and preservatives",
+    "Explain labelling and requisition",
+    "Explain specimen rejection criteria"
+  ],
+  "bloom": {
+    "remember": [
+      "Scope of clinical pathology"
+    ],
+    "understand": [
+      "Containers and preservatives"
+    ],
+    "apply": [
+      "Specimen collection",
+      "Labelling and requisition"
+    ],
+    "evaluate": [
+      "Specimen rejection criteria"
+    ]
+  },
+  "topics": [
+    {
+      "id": "m4-introduction-clinical-pathology-t1",
+      "slug": "scope-of-clinical-pathology",
+      "title": "Scope of clinical pathology",
+      "tier": "A",
+      "bloom_level": "remember",
+      "summary": "Routine urinalysis, stool examination, body fluids and pregnancy testing.",
+      "video_id": null
+    },
+    {
+      "id": "m4-introduction-clinical-pathology-t2",
+      "slug": "specimen-collection",
+      "title": "Specimen collection",
+      "tier": "A",
+      "bloom_level": "apply",
+      "summary": "Random, first morning, midstream, catheter and timed urine specimens.",
+      "video_id": null
+    },
+    {
+      "id": "m4-introduction-clinical-pathology-t3",
+      "slug": "containers-and-preservatives",
+      "title": "Containers and preservatives",
+      "tier": "A",
+      "bloom_level": "understand",
+      "summary": "Clean containers, boric acid, toluene, refrigeration and light protection.",
+      "video_id": null
+    },
+    {
+      "id": "m4-introduction-clinical-pathology-t4",
+      "slug": "labelling-and-requisition",
+      "title": "Labelling and requisition",
+      "tier": "A",
+      "bloom_level": "apply",
+      "summary": "Patient identity, time of collection and clinical details.",
+      "video_id": null
+    },
+    {
+      "id": "m4-introduction-clinical-pathology-t5",
+      "slug": "specimen-rejection-criteria",
+      "title": "Specimen rejection criteria",
+      "tier": "A",
+      "bloom_level": "evaluate",
+      "summary": "Insufficient volume, contamination, delayed transport and unlabelled samples.",
+      "video_id": null
+    }
+  ],
+  "sections": {
+    "definitions": [
+      {
+        "term": "Clinical pathology",
+        "definition": "The branch of laboratory medicine that examines urine, stool, body fluids and other specimens to support diagnosis, screening and monitoring."
+      },
+      {
+        "term": "Random urine specimen",
+        "definition": "A single urine sample collected without regard to time or previous voiding, suitable for qualitative tests but variable in concentration."
+      },
+      {
+        "term": "Midstream clean-catch specimen",
+        "definition": "A urine sample collected after cleansing the genital area and discarding the first part of the stream, reducing contamination from the distal urethra and skin."
+      },
+      {
+        "term": "Timed urine collection",
+        "definition": "A collection in which all urine produced during a defined period is pooled, usually after discarding the first void, to measure quantitative excretion."
+      },
+      {
+        "term": "Preservative",
+        "definition": "A chemical or physical measure added to a specimen to inhibit microbial growth or stabilise analytes before analysis."
+      },
+      {
+        "term": "Specimen rejection",
+        "definition": "The documented refusal to analyse a specimen that fails identity, integrity, volume or stability criteria, followed by a request for a repeat."
+      }
+    ],
+    "lab_principle": "",
+    "reagents": [],
+    "procedure": [],
+    "formulas": [],
+    "reference_ranges": [],
+    "clinical_significance": [],
+    "common_errors": [],
+    "quality_control": [],
+    "revision_notes": [
+      "This is an outline chapter. The verified scope is the 5 topics listed above.",
+      "Detailed theory, practical procedure and a full question bank are being authored.",
+      "Use the practice MCQ and viva questions to check recall before moving on.",
+      "A first morning urine is preferred for protein, nitrite and microscopy because it is concentrated and acidic.",
+      "In a twenty-four-hour urine collection, discard the first void and include the final void at the end of the collection period.",
+      "Boric acid limits bacterial growth in urine but does not replace refrigeration or prompt delivery.",
+      "Label the container at the bedside, not later, because mislabelling is a leading cause of wrong-patient results."
+    ],
+    "theory": [
+      {
+        "heading": "Clinical pathology as a diagnostic discipline",
+        "tier": "A",
+        "bloom_level": "understand",
+        "body": "Clinical pathology is the laboratory discipline that examines urine, stool, body fluids and other easily obtained specimens to detect disease, judge severity and monitor treatment. It sits beside haematology, clinical biochemistry, histopathology and medical microbiology, and depends on them for confirmation. A request begins with a clinical question, moves through collection and transport, analysis, interpretation and reporting, then ends with a decision about the patient. Each stage can fail independently. Pre-analytical problems such as wrong timing, contaminated containers, inadequate volume or delayed transport are common and can make a technically perfect analysis clinically misleading. Analytical quality depends on calibrated instruments, valid reagents and documented procedures, while post-analytical quality depends on correct transcription, reference intervals, critical value notification and retention of records. For diploma and degree medical laboratory technology students, clinical pathology is the first place where specimen quality, test principle and patient context must be integrated. A urine protein result, for example, means little without knowledge of collection, hydration and renal function. The discipline therefore teaches a habit rather than a list: define the question, control the specimen, choose a method whose limitations are known, and report a conclusion that the clinician can act on.",
+        "source": "Henry's Clinical Diagnosis and Management by Laboratory Methods; WHO Manual of Basic Techniques for a Health Laboratory"
+      },
+      {
+        "heading": "Specimen types and collection discipline",
+        "tier": "A",
+        "bloom_level": "apply",
+        "body": "Urine is the most frequent clinical pathology specimen. A random specimen is convenient but variable; a first morning specimen is concentrated and best for protein, nitrite and microscopic formed elements; a midstream clean-catch specimen reduces urethral contamination and is standard for routine chemistry and microscopy. Catheter specimens are reserved for defined clinical situations because they carry infection risk. Timed collections, usually over twenty-four hours, are needed for quantitative analytes; the first voided urine is discarded, all later urine including the final void at the end of the period is collected, and the container is kept cool and protected from light. Stool is collected in a clean, dry, wide-mouthed container, never mixed with urine or water, and several specimens may be needed because parasite excretion fluctuates. Cerebrospinal fluid, pleural fluid, ascitic fluid and synovial fluid are collected aseptically by a clinician and dispatched immediately in sterile, leak-proof tubes. Semen requires a sterile wide-mouthed container and delivery to the laboratory within a defined time while protected from temperature shock. Clean containers, correct volume, appropriate preservative and light protection preserve the analyte, but no preservative replaces prompt transport and analysis. Boric acid is used mainly to limit bacterial overgrowth in urine when culture or delayed examination is planned, at the concentration specified by the manufacturer.",
+        "source": "WHO Manual of Basic Techniques for a Health Laboratory; CLSI Urinalysis and Body Fluids"
+      },
+      {
+        "heading": "Rejection, transport and post-analytical safety",
+        "tier": "B",
+        "bloom_level": "evaluate",
+        "body": "Specimen rejection is a quality decision, not a punishment. A sample should be rejected when identity cannot be established, when the container is unlabelled or the label disagrees with the request form, when volume is insufficient for the tests requested, when the container is leaking or visibly contaminated, when the wrong container or preservative has been used, or when delay has exceeded the stability of the analyte. Urgent samples with unacceptable defects may require a new specimen and a telephone call rather than silent cancellation. Every rejection should be recorded with the reason, the action taken and the person informed, because trends identify training needs. Transport must match the specimen: bacterial cultures need sterile containers and appropriate transport media, parasites need preservative or rapid delivery, semen needs body temperature, and volatile or light-sensitive analytes need cold and dark conditions. On receipt, the laboratory checks request details against the label, assesses volume and appearance, and logs the time. Results are then verified against the request, previous results and reference intervals before release. Critical results are telephoned and documented. Finally, universal precautions apply to every specimen because history alone cannot exclude blood-borne infection; gloves, hand hygiene, leak-proof transport and safe sharps disposal protect the worker and the next patient.",
+        "source": "CLSI Urinalysis and Body Fluids; WHO Laboratory Biosafety Manual"
+      }
+    ]
+  },
+  "mcqs": [
+    {
+      "id": "m4-introduction-clinical-pathology-q01",
+      "stem": "Which urine specimen is preferred for routine chemical and microscopic examination?",
+      "options": [
+        "First voided specimen",
+        "Midstream clean-catch specimen",
+        "24-hour specimen",
+        "Catheter specimen"
+      ],
+      "correct_index": 1,
+      "explanation": "A midstream clean-catch sample reduces urethral contamination and is adequate for routine chemical and microscopic examination; timed specimens are used for quantitative measurements.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "easy",
+      "source_type": "practice_question",
+      "source_reference": ""
+    }
+  ],
+  "exam_questions": [
+    {
+      "id": "m4-introduction-clinical-pathology-e01",
+      "question": "Describe the collection and handling of a routine urine specimen and list three reasons for rejection.",
+      "marks": 5,
+      "type": "short_note",
+      "answer": "Collect a midstream clean-catch sample in a clean, labelled container, preferably the first morning specimen, and examine within one to two hours or refrigerate. Reject unlabelled or mislabelled samples, insufficient volume, visibly contaminated containers and samples delayed beyond stability limits without preservation.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "source_type": "practice_question",
+      "source_reference": ""
+    }
+  ],
+  "viva": [
+    {
+      "id": "m4-introduction-clinical-pathology-v01",
+      "question": "Why is the first morning urine preferred?",
+      "answer": "It is more concentrated and acidic, improving detection of formed elements, protein and nitrite.",
+      "bloom_level": "understand",
+      "tier": "A"
+    },
+    {
+      "id": "m4-introduction-clinical-pathology-v02",
+      "question": "What is the purpose of boric acid in a urine container?",
+      "answer": "It inhibits bacterial growth for culture or delayed examination without markedly altering chemical tests.",
+      "bloom_level": "understand",
+      "tier": "A"
+    }
+  ],
+  "practicals": [],
+  "checklist": [
+    "Read each listed topic and write a one-line summary.",
+    "Define the key terms in your own words.",
+    "Attempt the practice MCQ and review the explanation.",
+    "Answer the viva questions aloud without looking at the model answers."
+  ],
+  "sources": [
+    "Henry JB. Clinical Diagnosis and Management by Laboratory Methods. Elsevier.",
+    "World Health Organization. Manual of Basic Techniques for a Health Laboratory. 2nd ed.",
+    "Clinical and Laboratory Standards Institute. Urinalysis and Body Fluids.",
+    "World Health Organization. WHO Laboratory Manual for the Examination and Processing of Human Semen. 6th ed."
+  ],
+  "subject_id": "mclinical_pathology"
+}

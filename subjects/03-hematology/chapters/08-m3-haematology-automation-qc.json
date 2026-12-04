@@ -1,0 +1,211 @@
+{
+  "id": "m3-haematology-automation-qc",
+  "slug": "m3-haematology-automation-qc",
+  "title": "Automation and Quality Control in Haematology",
+  "subtitle": "Analysers, flags and confidence in the count",
+  "tier": "A",
+  "scope_label": "core",
+  "order": 8,
+  "estimated_minutes": 75,
+  "content_status": "expanded",
+  "version": 2,
+  "objectives": [
+    "Explain automated analyser principles",
+    "Explain full blood count parameters",
+    "Explain flags and smear review",
+    "Explain internal quality control",
+    "Explain external quality assessment"
+  ],
+  "bloom": {
+    "understand": [
+      "Automated analyser principles"
+    ],
+    "apply": [
+      "Full blood count parameters",
+      "Internal quality control"
+    ],
+    "analyze": [
+      "Flags and smear review"
+    ],
+    "evaluate": [
+      "External quality assessment"
+    ]
+  },
+  "topics": [
+    {
+      "id": "m3-haematology-automation-qc-t1",
+      "slug": "automated-analyser-principles",
+      "title": "Automated analyser principles",
+      "tier": "A",
+      "bloom_level": "understand",
+      "summary": "Impedance, light scatter and fluorescence flow cytometry.",
+      "video_id": null
+    },
+    {
+      "id": "m3-haematology-automation-qc-t2",
+      "slug": "full-blood-count-parameters",
+      "title": "Full blood count parameters",
+      "tier": "A",
+      "bloom_level": "apply",
+      "summary": "RBC, Hb, MCV, MCH, MCHC, RDW, WBC differential and platelets.",
+      "video_id": null
+    },
+    {
+      "id": "m3-haematology-automation-qc-t3",
+      "slug": "flags-and-smear-review",
+      "title": "Flags and smear review",
+      "tier": "A",
+      "bloom_level": "analyze",
+      "summary": "When automated results require microscopy and manual differential.",
+      "video_id": null
+    },
+    {
+      "id": "m3-haematology-automation-qc-t4",
+      "slug": "internal-quality-control",
+      "title": "Internal quality control",
+      "tier": "A",
+      "bloom_level": "apply",
+      "summary": "Control material, Levey-Jennings charts and Westgard rules.",
+      "video_id": null
+    },
+    {
+      "id": "m3-haematology-automation-qc-t5",
+      "slug": "external-quality-assessment",
+      "title": "External quality assessment",
+      "tier": "A",
+      "bloom_level": "evaluate",
+      "summary": "Proficiency testing, peer comparison and corrective action.",
+      "video_id": null
+    }
+  ],
+  "sections": {
+    "definitions": [
+      {
+        "term": "Electrical impedance",
+        "definition": "A counting principle in which cells passing through an aperture change resistance, producing pulses whose height reflects cell volume."
+      },
+      {
+        "term": "Hydrodynamic focusing",
+        "definition": "A technique that surrounds the sample stream with sheath fluid so cells pass through the sensing zone singly and in line."
+      },
+      {
+        "term": "Flag",
+        "definition": "An analyser message indicating that a result or cell population may be abnormal and requires film review or manual confirmation."
+      },
+      {
+        "term": "Moving average",
+        "definition": "A quality-control method that tracks the mean of patient results over time to detect drift in calibrated parameters."
+      },
+      {
+        "term": "Carry-over",
+        "definition": "Transfer of material from one sample or reagent to the next, causing falsely high or low results."
+      },
+      {
+        "term": "Delta check",
+        "definition": "A comparison of a current result with the patient's previous result to detect an unexpected change that may indicate error or a new clinical event."
+      }
+    ],
+    "lab_principle": "",
+    "reagents": [],
+    "procedure": [],
+    "formulas": [],
+    "reference_ranges": [],
+    "clinical_significance": [],
+    "common_errors": [],
+    "quality_control": [],
+    "revision_notes": [
+      "This is an outline chapter. The verified scope is the 5 topics listed above.",
+      "Detailed theory, practical procedure and a full question bank are being authored.",
+      "Use the practice MCQ and viva questions to check recall before moving on.",
+      "Impedance counting sizes cells by pulse height; a partial blockage or a dirty aperture distorts both counts and MCV, so background and aperture checks matter.",
+      "Automated platelet counts are unreliable in the presence of clumps, large platelets, microcytes or cell fragments; confirm with the film and, when needed, a manual count.",
+      "The Bull moving average detects gradual drift in MCV, MCH and MCHC between QC events, which a single daily control may miss.",
+      "A delta check compares the current result with the patient's previous value; investigate a large unexplained change before releasing the result."
+    ],
+    "theory": [
+      {
+        "heading": "Automated analyser principles",
+        "tier": "A",
+        "bloom_level": "understand",
+        "body": "Automated haematology analysers count and size cells as they pass through a sensing zone. In electrical impedance systems, cells suspended in a conductive diluent pass through an aperture and displace electrolyte, increasing resistance; the height of each pulse is proportional to cell volume. Hydrodynamic focusing narrows the sample stream so that cells pass one at a time, improving precision. Light-scatter systems illuminate cells and measure forward and side scatter, which reflect size, granularity and nuclear complexity. Fluorescence adds a dye that binds nucleic acid, allowing reticulocytes and nucleated red cells to be distinguished. Modern analysers combine several technologies and use dedicated channels for red cells, platelets, leucocytes and reticulocytes. The analyser derives the full blood count from measured signals and calculates indices such as MCH and MCHC. Calibration, daily checks and a trained operator remain necessary because the instrument reports what it detects, not what the patient has, and abnormal cells may be misclassified or missed entirely. The aperture is easily blocked by clots or debris, and a partial blockage distorts both the count and the volume histogram.",
+        "source": "Dacie and Lewis Practical Haematology"
+      },
+      {
+        "heading": "Full blood count parameters and film review",
+        "tier": "A",
+        "bloom_level": "apply",
+        "body": "The full blood count includes haemoglobin, red cell count, haematocrit, MCV, MCH, MCHC, RDW, total and differential white cell count and platelet count. Haemoglobin is measured spectrophotometrically after lysis, red cells and platelets are counted and sized in dedicated channels, and the white cell differential is derived from impedance, scatter or fluorescence. The analyser generates flags such as immature granulocytes, blasts, atypical lymphocytes, nucleated red cells and platelet clumps. Flags are not diagnoses; they indicate that the automated result needs review. A blood film should be examined when the count is unexpected, when flags are present, when a critical value is found, or when the clinical request suggests a haematological disorder. The laboratory should have written review criteria and a documented manual differential procedure. Delta checks against previous results and comparison with the film help detect sample mix-ups, dilution and analyser errors, and a film review can also reveal a discrepancy that the flags did not capture. A manual differential should be performed on a stained film at the correct magnification and reported with percentages and absolute counts.",
+        "source": "Bain BJ. Blood Cells: A Practical Guide"
+      },
+      {
+        "heading": "Internal QC, moving averages and external assessment",
+        "tier": "A",
+        "bloom_level": "evaluate",
+        "body": "Internal quality control in haematology uses stabilised whole blood controls at low, normal and high values. Results are plotted on Levey-Jennings charts and assessed with Westgard rules, as in chemistry, but haematology has additional tools. The moving average of patient results, often called the Bull algorithm, monitors the mean MCV, MCH and MCHC between QC runs and detects gradual drift. Carry-over, background counts and sample probe cleanliness are checked regularly. External quality assessment distributes unknown samples and compares results with peer groups or reference values; performance should be reviewed for each parameter, not only for the overall score. When QC fails, patient results should be held, the cause investigated and corrective action documented before release. Calibration and lot-to-lot verification are separate from QC, and a new reagent lot should be checked against the previous lot with patient samples or commutable material. A control result within limits does not prove that every patient result in the run is valid. EQA results should be reviewed by the laboratory director or quality manager, and any unacceptable result should be linked to a documented corrective action.",
+        "source": "CLSI. Statistical Quality Control for Quantitative Measurement Procedures"
+      }
+    ]
+  },
+  "mcqs": [
+    {
+      "id": "m3-haematology-automation-qc-q01",
+      "stem": "Platelet clumping in an EDTA sample most commonly causes:",
+      "options": [
+        "True thrombocytosis",
+        "Pseudothrombocytopenia",
+        "Platelet satellitism",
+        "A raised MPV"
+      ],
+      "correct_index": 1,
+      "explanation": "EDTA-dependent platelet agglutination is a pre-analytical artefact; the analyser undercounts platelets, and a citrate sample or smear review is needed to confirm the true count.",
+      "bloom_level": "analyze",
+      "tier": "A",
+      "difficulty": "medium",
+      "source_type": "practice_question",
+      "source_reference": ""
+    }
+  ],
+  "exam_questions": [
+    {
+      "id": "m3-haematology-automation-qc-e01",
+      "question": "Describe the main sources of error in an automated full blood count and how they are detected.",
+      "marks": 5,
+      "type": "short_note",
+      "answer": "Pre-analytical errors include wrong anticoagulant, underfilling, clots, haemolysis and prolonged storage. Analytical errors include carry-over, calibration drift and interferences such as lipaemia or platelet clumping. The laboratory detects them through delta checks, analyser flags, review of the blood film and QC rules, and confirms unexpected results before release.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "source_type": "practice_question",
+      "source_reference": ""
+    }
+  ],
+  "viva": [
+    {
+      "id": "m3-haematology-automation-qc-v01",
+      "question": "What is the rule of three?",
+      "answer": "In a normocytic sample, haemoglobin (g/dL) is approximately one-third of the haematocrit (%), and RBC count (x10^12/L) is approximately one-third of haemoglobin.",
+      "bloom_level": "understand",
+      "tier": "A"
+    },
+    {
+      "id": "m3-haematology-automation-qc-v02",
+      "question": "What is a delta check?",
+      "answer": "Comparison of a current result with the patient's previous result to flag a change larger than expected, prompting review before release.",
+      "bloom_level": "understand",
+      "tier": "A"
+    }
+  ],
+  "practicals": [],
+  "checklist": [
+    "Read each listed topic and write a one-line summary.",
+    "Define the key terms in your own words.",
+    "Attempt the practice MCQ and review the explanation.",
+    "Answer the viva questions aloud without looking at the model answers."
+  ],
+  "sources": [
+    "Bain BJ, Bates I, Laffan MA. Dacie and Lewis Practical Haematology. 13th ed. Elsevier.",
+    "Hoffbrand AV, Higgs DR, Keeling DM, Mehta AB. Postgraduate Haematology. 7th ed. Wiley-Blackwell.",
+    "World Health Organization. Haemoglobin Concentrations for the Diagnosis of Anaemia and Assessment of Severity.",
+    "Clinical and Laboratory Standards Institute. Collection, Transport and Processing of Blood Specimens."
+  ],
+  "subject_id": "mhematology"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "mmicrobiology",
+  "slug": "microbiology",
+  "title": "Microbiology",
+  "subtitle": "Bacteria, fungi, parasites, viruses and the diagnostic laboratory",
+  "color_hex": "#2E86C1",
+  "icon": "microbiology",
+  "module_number": 5,
+  "order": 5,
+  "content_status": "expanded"
+}

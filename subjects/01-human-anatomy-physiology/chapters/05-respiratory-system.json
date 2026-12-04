@@ -1,0 +1,527 @@
+{
+  "id": "m1-respiratory",
+  "slug": "respiratory-system",
+  "title": "Respiratory System",
+  "subtitle": "Ventilation, gas exchange and the acid-base link",
+  "tier": "A",
+  "scope_label": "core",
+  "order": 5,
+  "estimated_minutes": 95,
+  "content_status": "complete",
+  "version": 1,
+  "objectives": [
+    "Describe the airway and alveolar structure, including pneumocyte types and surfactant.",
+    "Explain the mechanics of inspiration and expiration and the meaning of compliance.",
+    "Outline oxygen and carbon dioxide transport and the oxygen-haemoglobin dissociation curve.",
+    "Interpret spirometry and arterial blood gas results at a basic level.",
+    "Explain how the respiratory system regulates acid-base balance."
+  ],
+  "bloom": {
+    "remember": [
+      "Name the conducting and respiratory zones.",
+      "State the normal PaO2, PaCO2 and pH ranges."
+    ],
+    "understand": [
+      "Explain the role of surfactant in alveolar stability.",
+      "Explain why most carbon dioxide is transported as bicarbonate."
+    ],
+    "apply": [
+      "Calculate the FEV1/FVC ratio and classify the pattern.",
+      "Predict the effect of hyperventilation on PaCO2 and pH."
+    ],
+    "analyze": [
+      "Distinguish obstructive from restrictive spirometry.",
+      "Interpret an arterial blood gas in a patient with COPD."
+    ],
+    "evaluate": [
+      "Assess whether a low SpO2 is reliable in poor perfusion or motion artefact."
+    ],
+    "create": [
+      "Draw a diagram linking ventilation, diffusion and perfusion to arterial blood gases."
+    ]
+  },
+  "topics": [
+    {
+      "id": "m1-respiratory--anatomy",
+      "slug": "respiratory-anatomy",
+      "title": "Airways, alveoli and surfactant",
+      "tier": "A",
+      "bloom_level": "remember",
+      "summary": "Conducting zone, respiratory zone, type I and II pneumocytes, alveolar macrophages and surfactant.",
+      "video_id": null
+    },
+    {
+      "id": "m1-respiratory--mechanics",
+      "slug": "ventilation-mechanics",
+      "title": "Mechanics of ventilation",
+      "tier": "A",
+      "bloom_level": "understand",
+      "summary": "Diaphragm, intrapleural pressure, compliance, airway resistance and work of breathing.",
+      "video_id": null
+    },
+    {
+      "id": "m1-respiratory--gas-exchange",
+      "slug": "gas-exchange",
+      "title": "Gas exchange and transport",
+      "tier": "A",
+      "bloom_level": "apply",
+      "summary": "Partial pressures, diffusion, V/Q matching, oxygen and carbon dioxide transport.",
+      "video_id": null
+    },
+    {
+      "id": "m1-respiratory--control",
+      "slug": "respiratory-control",
+      "title": "Control of breathing",
+      "tier": "A",
+      "bloom_level": "understand",
+      "summary": "Medullary rhythm centres, central and peripheral chemoreceptors, and acid-base feedback.",
+      "video_id": null
+    },
+    {
+      "id": "m1-respiratory--spirometry",
+      "slug": "spirometry",
+      "title": "Lung volumes and spirometry",
+      "tier": "A",
+      "bloom_level": "analyze",
+      "summary": "Tidal volume, vital capacity, FEV1, FVC and the obstructive/restrictive patterns.",
+      "video_id": null
+    },
+    {
+      "id": "m1-respiratory--blood-gas",
+      "slug": "blood-gas-interpretation",
+      "title": "Arterial blood gas interpretation",
+      "tier": "A",
+      "bloom_level": "analyze",
+      "summary": "pH, PaCO2, HCO3, compensation and oxygen delivery.",
+      "video_id": null
+    },
+    {
+      "id": "m1-respiratory--pathology",
+      "slug": "respiratory-pathology",
+      "title": "Common respiratory disorders",
+      "tier": "B",
+      "bloom_level": "apply",
+      "summary": "Asthma, COPD, pneumonia, pulmonary oedema and pulmonary embolism.",
+      "video_id": null
+    }
+  ],
+  "sections": {
+    "theory": [
+      {
+        "heading": "Structure of the respiratory system",
+        "tier": "A",
+        "bloom_level": "remember",
+        "body": "The conducting zone includes the nose, pharynx, larynx, trachea, bronchi and bronchioles; it warms, humidifies and filters air. The respiratory zone includes respiratory bronchioles, alveolar ducts and alveoli, where gas exchange occurs. Alveoli are lined mainly by thin type I pneumocytes; type II pneumocytes secrete surfactant and can proliferate after injury. Alveolar macrophages clear particles and organisms. The alveolar-capillary membrane is thin (about 0.5 µm) to permit diffusion. Surfactant, a mixture of phospholipids and proteins, lowers surface tension, prevents alveolar collapse at low lung volumes and reduces the work of breathing. Premature infants with insufficient surfactant develop respiratory distress syndrome.",
+        "source": "Tortora & Derrickson, 15th ed.; Guyton & Hall, 14th ed."
+      },
+      {
+        "heading": "Ventilation and gas exchange",
+        "tier": "A",
+        "bloom_level": "understand",
+        "body": "Inspiration is active: the diaphragm contracts and descends, external intercostals lift the ribs, thoracic volume rises and intrapleural pressure becomes more negative, drawing air in. Quiet expiration is passive recoil. Compliance describes the change in lung volume per unit pressure change; fibrosis reduces compliance, while emphysema increases it. Gas exchange depends on partial pressure gradients, membrane thickness and area, and matching of ventilation to perfusion. Oxygen is carried mainly by haemoglobin (about 97–98% saturated arterial blood); dissolved oxygen is a small fraction. Carbon dioxide is transported mainly as bicarbonate (about 70%), with carbamino compounds and dissolved CO2 making up the rest. The oxygen-haemoglobin curve shifts right with increased CO2, acidosis, temperature and 2,3-BPG, releasing oxygen to tissues (Bohr effect).",
+        "source": "Guyton & Hall, 14th ed.; West's Respiratory Physiology, 11th ed."
+      },
+      {
+        "heading": "Control of breathing and acid-base balance",
+        "tier": "A",
+        "bloom_level": "understand",
+        "body": "The medullary respiratory centres generate rhythm; pontine centres modulate it. Central chemoreceptors respond mainly to CSF hydrogen ion concentration, which reflects arterial CO2; peripheral chemoreceptors in the carotid and aortic bodies respond to falls in PaO2, rises in PaCO2 and acidosis. Voluntary control via the cortex allows breath-holding and speech. Carbon dioxide is the main respiratory acid: hypoventilation raises PaCO2 and lowers pH (respiratory acidosis), while hyperventilation lowers PaCO2 and raises pH (respiratory alkalosis). The kidneys compensate slowly by adjusting bicarbonate. In chronic COPD, chronically elevated CO2 blunts the central drive and hypoxic drive becomes important; supplemental oxygen must be titrated carefully.",
+        "source": "West's Respiratory Physiology, 11th ed.; Guyton & Hall, 14th ed."
+      }
+    ],
+    "definitions": [
+      {
+        "term": "Tidal volume",
+        "definition": "The volume of air moved into or out of the lungs during one quiet breath, about 500 mL in an adult."
+      },
+      {
+        "term": "Vital capacity",
+        "definition": "The maximum volume that can be exhaled after a maximum inspiration."
+      },
+      {
+        "term": "FEV1",
+        "definition": "The forced expiratory volume in the first second of a forced expiration."
+      },
+      {
+        "term": "Compliance",
+        "definition": "The change in lung volume per unit change in transpulmonary pressure; a measure of distensibility."
+      },
+      {
+        "term": "Surfactant",
+        "definition": "A phospholipid-protein mixture secreted by type II pneumocytes that lowers alveolar surface tension."
+      },
+      {
+        "term": "Ventilation-perfusion ratio",
+        "definition": "The ratio of alveolar ventilation to pulmonary capillary perfusion; mismatching impairs gas exchange."
+      }
+    ],
+    "diagrams": [
+      {
+        "title": "Oxygen-haemoglobin dissociation curve",
+        "caption": "Right shift (increased CO2, H+, temperature, 2,3-BPG) releases oxygen to tissues; left shift increases affinity.",
+        "steps": [
+          "High affinity at high pH and low CO2 (lungs)",
+          "Plateau supports saturation despite moderate PaO2 falls",
+          "Steep portion releases oxygen at tissue PO2",
+          "Right shift: exercise, acidosis, fever",
+          "Left shift: alkalosis, hypothermia, stored blood"
+        ],
+        "source": "Constructed from West's Respiratory Physiology, 11th ed."
+      }
+    ],
+    "lab_principle": "Spirometry measures airflow and volume during forced manoeuvres. The subject inhales fully, seals the lips around a filtered mouthpiece and exhales as forcefully and completely as possible. FEV1 and FVC are measured, and the FEV1/FVC ratio distinguishes obstruction (reduced ratio) from restriction (normal or high ratio with reduced FVC). Arterial blood gas analysis measures pH, PaCO2 and PaO2 directly and calculates bicarbonate; pre-analytical errors include air bubbles, delayed analysis and venous sampling. Pulse oximetry estimates arterial saturation but is affected by poor perfusion, nail polish, motion and abnormal haemoglobins.",
+    "reagents": [
+      {
+        "name": "Heparin (electrolyte-balanced)",
+        "composition": "Lyophilised or liquid heparin in a blood gas syringe",
+        "note": "Excess heparin dilutes the sample and lowers measured values; use the specified syringe."
+      },
+      {
+        "name": "Quality control gases",
+        "composition": "Certified gas mixtures for blood gas analyser QC",
+        "note": "Run at the frequency specified by the manufacturer and laboratory policy."
+      }
+    ],
+    "procedure": [
+      "Explain the procedure and obtain consent; assess for contraindications to spirometry.",
+      "Use a clean mouthpiece with a bacterial filter and a calibrated spirometer.",
+      "Instruct the subject to inhale fully, then seal the lips and blow out as hard and fast as possible.",
+      "Continue until no more air can be expelled, then repeat for at least three acceptable manoeuvres.",
+      "Record the best FEV1 and FVC from acceptable and reproducible efforts.",
+      "For blood gases, collect arterial blood anaerobically, remove air, mix and analyse promptly.",
+      "Interpret results with the clinical picture and the laboratory's reference equations."
+    ],
+    "formulas": [
+      {
+        "name": "FEV1/FVC ratio",
+        "expression": "FEV1 ÷ FVC",
+        "note": "Obstruction typically <0.70; interpret with age-appropriate lower limit of normal."
+      },
+      {
+        "name": "Alveolar gas equation",
+        "expression": "PAO2 = FiO2 × (Patm − 47) − PaCO2/0.8",
+        "note": "At sea level on room air, simplified as 150 − PaCO2/0.8."
+      },
+      {
+        "name": "Oxygen content",
+        "expression": "CaO2 = (1.34 × Hb × SaO2) + (0.003 × PaO2)",
+        "note": "Hb in g/dL; CaO2 in mL O2/dL. The dissolved fraction is small."
+      }
+    ],
+    "reference_ranges": [
+      {
+        "parameter": "Arterial pH",
+        "range": "7.35–7.45",
+        "unit": "pH units",
+        "note": "Arterial sample; venous pH is lower."
+      },
+      {
+        "parameter": "PaCO2",
+        "range": "35–45",
+        "unit": "mmHg",
+        "note": "Arterial; varies with altitude and pregnancy."
+      },
+      {
+        "parameter": "PaO2",
+        "range": "80–100",
+        "unit": "mmHg",
+        "note": "On room air at sea level; declines with age."
+      },
+      {
+        "parameter": "Bicarbonate (calculated)",
+        "range": "22–26",
+        "unit": "mmol/L",
+        "note": "Calculated from pH and PaCO2; confirm with total CO2 if needed."
+      },
+      {
+        "parameter": "Oxygen saturation",
+        "range": "94–98",
+        "unit": "%",
+        "note": "Pulse oximetry; abnormal haemoglobins can mislead."
+      },
+      {
+        "parameter": "FEV1/FVC",
+        "range": "≥0.70 (or above lower limit of normal)",
+        "unit": "ratio",
+        "note": "Fixed ratio versus age-adjusted lower limit is debated; use local policy."
+      },
+      {
+        "parameter": "Tidal volume, adult",
+        "range": "≈500",
+        "unit": "mL",
+        "note": "Approximate; based on body size."
+      }
+    ],
+    "clinical_significance": [
+      "A reduced FEV1/FVC ratio suggests obstruction; a reduced FVC with preserved ratio suggests restriction, which must be confirmed with lung volumes.",
+      "Respiratory acidosis (low pH, high PaCO2) occurs in hypoventilation; respiratory alkalosis (high pH, low PaCO2) occurs in hyperventilation.",
+      "A normal PaO2 does not exclude pulmonary embolism or early gas-exchange abnormality; the clinical probability and imaging drive diagnosis.",
+      "Metabolic acidosis stimulates hyperventilation (Kussmaul breathing), lowering PaCO2 as compensation."
+    ],
+    "common_errors": [
+      "Analysing a blood gas sample with air bubbles, which falsely raises PaO2 and lowers PaCO2.",
+      "Using venous blood for a blood gas and interpreting it as arterial.",
+      "Accepting a spirometry effort that is not maximal or has a poor start.",
+      "Relying on pulse oximetry alone in poor perfusion, carbon monoxide poisoning or methaemoglobinaemia."
+    ],
+    "quality_control": [
+      "Calibrate spirometers and blood gas analysers according to the manufacturer's schedule.",
+      "Run two levels of blood gas QC at the start of the shift and after maintenance.",
+      "Check spirometry reproducibility: the two largest FVC and FEV1 values should be within specified limits.",
+      "Document FiO2, sample site and time of analysis for blood gases."
+    ],
+    "revision_notes": [
+      "Type I pneumocytes → thin gas-exchange surface; type II → surfactant.",
+      "Inspiration active (diaphragm); quiet expiration passive.",
+      "O2 mostly bound to Hb; CO2 mostly as bicarbonate.",
+      "Right shift of O2 curve = more unloading (exercise, acidosis, fever).",
+      "Obstruction: low FEV1/FVC; restriction: low FVC with preserved ratio.",
+      "PaCO2 is the respiratory acid; kidneys regulate bicarbonate."
+    ],
+    "case_questions": [
+      {
+        "scenario": "A 68-year-old smoker has chronic productive cough and breathlessness. Spirometry: FEV1 48% predicted, FVC 78% predicted, FEV1/FVC 0.52. Arterial blood gas on room air: pH 7.36, PaCO2 52 mmHg, PaO2 62 mmHg, HCO3 29 mmol/L.",
+        "questions": [
+          "What spirometric pattern is present?",
+          "How do you interpret the blood gas?",
+          "Why must oxygen be titrated carefully?"
+        ],
+        "model_answer": "The reduced FEV1/FVC ratio with reduced FEV1 indicates obstruction, consistent with COPD. The blood gas shows chronic respiratory acidosis with metabolic compensation: pH is near normal, PaCO2 is raised and bicarbonate is raised. Hypoxaemia is present. In chronic hypercapnia, the central chemoreceptors become less responsive and hypoxic drive contributes to ventilation; uncontrolled high-flow oxygen can worsen hypercapnia and respiratory acidosis. Oxygen should be titrated to a target saturation range specified by the clinical team, with repeat blood gases."
+      }
+    ]
+  },
+  "exam_questions": [
+    {
+      "id": "m1-respiratory-e01",
+      "question": "State the function of surfactant and the cells that produce it.",
+      "marks": 1,
+      "type": "short_answer",
+      "answer": "Surfactant lowers alveolar surface tension, preventing collapse and reducing the work of breathing; it is produced by type II pneumocytes.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "source_type": "practice_question",
+      "source_reference": "West's Respiratory Physiology, 11th ed."
+    },
+    {
+      "id": "m1-respiratory-e02",
+      "question": "Describe the transport of oxygen and carbon dioxide in blood.",
+      "marks": 5,
+      "type": "short_note",
+      "answer": "Oxygen is carried mainly bound to haemoglobin (about 97–98% saturation), with a small dissolved fraction. Carbon dioxide is transported mainly as bicarbonate (about 70%), as carbamino compounds bound to haemoglobin (about 23%) and dissolved (about 7%). Carbonic anhydrase in red cells converts CO2 and water to carbonic acid, which dissociates to bicarbonate and hydrogen ions; the Bohr effect facilitates oxygen release in tissues.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "source_type": "practice_question",
+      "source_reference": "Guyton & Hall, 14th ed."
+    },
+    {
+      "id": "m1-respiratory-e03",
+      "question": "Discuss the interpretation of spirometry and arterial blood gases in obstructive lung disease.",
+      "marks": 10,
+      "type": "long_answer",
+      "answer": "Spirometry in obstruction shows a reduced FEV1, a reduced FEV1/FVC ratio (typically below 0.70 or the lower limit of normal) and a normal or reduced FVC; reversibility testing may show improvement after a bronchodilator. Restriction shows a reduced FVC with a preserved or high ratio and requires lung volume measurement. Blood gases assess oxygenation and ventilation: mild disease may show hypoxaemia with normocapnia; advanced disease shows hypercapnia and chronic respiratory acidosis with metabolic compensation (raised bicarbonate). Acute exacerbations may show acute-on-chronic changes. Interpretation must account for FiO2, altitude, age, sampling errors and the clinical picture. Oxygen therapy is titrated to a target range, and non-invasive ventilation may be needed for acidotic hypercapnia.",
+      "bloom_level": "analyze",
+      "tier": "A",
+      "source_type": "practice_question",
+      "source_reference": "West's Respiratory Physiology, 11th ed.; GOLD COPD Report."
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "m1-respiratory-q01",
+      "stem": "Surfactant is produced by:",
+      "options": [
+        "Type I pneumocytes",
+        "Type II pneumocytes",
+        "Alveolar macrophages",
+        "Ciliated columnar cells"
+      ],
+      "correct_index": 1,
+      "explanation": "Type II pneumocytes synthesise and secrete surfactant, which reduces alveolar surface tension.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "easy",
+      "source_type": "practice_question",
+      "source_reference": "West's Respiratory Physiology, 11th ed."
+    },
+    {
+      "id": "m1-respiratory-q02",
+      "stem": "The main muscle of quiet inspiration is the:",
+      "options": [
+        "Diaphragm",
+        "Rectus abdominis",
+        "Internal intercostal muscle",
+        "Sternocleidomastoid"
+      ],
+      "correct_index": 0,
+      "explanation": "Diaphragmatic contraction increases thoracic volume and is responsible for most quiet inspiration.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "easy",
+      "source_type": "practice_question",
+      "source_reference": "Guyton & Hall, 14th ed."
+    },
+    {
+      "id": "m1-respiratory-q03",
+      "stem": "Most carbon dioxide in blood is transported as:",
+      "options": [
+        "Dissolved CO2",
+        "Carbamino haemoglobin",
+        "Bicarbonate",
+        "Carbonic acid"
+      ],
+      "correct_index": 2,
+      "explanation": "About 70% of carbon dioxide is carried as bicarbonate produced by carbonic anhydrase in red cells.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "difficulty": "medium",
+      "source_type": "practice_question",
+      "source_reference": "Guyton & Hall, 14th ed."
+    },
+    {
+      "id": "m1-respiratory-q04",
+      "stem": "An FEV1/FVC ratio of 0.55 most suggests:",
+      "options": [
+        "Restrictive disease",
+        "Obstructive disease",
+        "Normal lung function",
+        "Pulmonary embolism"
+      ],
+      "correct_index": 1,
+      "explanation": "A reduced ratio indicates airflow obstruction; restriction usually preserves or raises the ratio.",
+      "bloom_level": "apply",
+      "tier": "A",
+      "difficulty": "medium",
+      "source_type": "practice_question",
+      "source_reference": "West's Respiratory Physiology, 11th ed."
+    },
+    {
+      "id": "m1-respiratory-q05",
+      "stem": "Hyperventilation typically causes:",
+      "options": [
+        "Raised PaCO2 and acidosis",
+        "Lowered PaCO2 and alkalosis",
+        "Raised bicarbonate and acidosis",
+        "No change in pH"
+      ],
+      "correct_index": 1,
+      "explanation": "Increased ventilation removes CO2, lowering PaCO2 and raising pH (respiratory alkalosis).",
+      "bloom_level": "apply",
+      "tier": "A",
+      "difficulty": "easy",
+      "source_type": "practice_question",
+      "source_reference": "West's Respiratory Physiology, 11th ed."
+    },
+    {
+      "id": "m1-respiratory-q06",
+      "stem": "Which change shifts the oxygen-haemoglobin dissociation curve to the right?",
+      "options": [
+        "Alkalosis",
+        "Hypothermia",
+        "Increased 2,3-BPG",
+        "Decreased PaCO2"
+      ],
+      "correct_index": 2,
+      "explanation": "Increased 2,3-BPG, acidosis, hypercapnia and fever shift the curve right, reducing affinity and releasing oxygen to tissues.",
+      "bloom_level": "analyze",
+      "tier": "A",
+      "difficulty": "medium",
+      "source_type": "practice_question",
+      "source_reference": "Guyton & Hall, 14th ed."
+    }
+  ],
+  "viva": [
+    {
+      "id": "m1-respiratory-v01",
+      "question": "Why is the alveolar membrane thin?",
+      "answer": "A thin membrane minimises diffusion distance, allowing rapid oxygen and carbon dioxide exchange between alveolar gas and capillary blood.",
+      "bloom_level": "understand",
+      "tier": "A"
+    },
+    {
+      "id": "m1-respiratory-v02",
+      "question": "What is the Haldane effect?",
+      "answer": "Deoxygenated haemoglobin carries more carbon dioxide (and hydrogen ions) than oxygenated haemoglobin, aiding CO2 transport in tissues and release in the lungs.",
+      "bloom_level": "understand",
+      "tier": "B"
+    },
+    {
+      "id": "m1-respiratory-v03",
+      "question": "Why can pulse oximetry be misleading?",
+      "answer": "It estimates saturation from light absorption and is affected by poor perfusion, motion, nail polish, carbon monoxide and methaemoglobin; it does not measure ventilation.",
+      "bloom_level": "evaluate",
+      "tier": "A"
+    }
+  ],
+  "practicals": [
+    {
+      "id": "m1-respiratory-p01",
+      "title": "Spirometry: FEV1, FVC and the FEV1/FVC ratio",
+      "aim": "To perform a forced expiratory manoeuvre and calculate FEV1, FVC and the FEV1/FVC ratio.",
+      "principle": "A calibrated spirometer measures expired volume against time. FEV1 is the volume expired in the first second; FVC is the total forced expired volume. The ratio helps distinguish obstructive from restrictive patterns.",
+      "requirements": [
+        "Calibrated spirometer",
+        "Disposable mouthpiece with bacterial filter",
+        "Nose clip",
+        "Chair",
+        "Height and weight measurement",
+        "Recording form"
+      ],
+      "reagents": [
+        "No reagent"
+      ],
+      "specimen": "None; the test is non-invasive.",
+      "procedure": [
+        "Record age, sex, height and ethnicity for reference equations.",
+        "Explain the manoeuvre and demonstrate it.",
+        "Ask the subject to sit upright, apply a nose clip and seal the lips around the mouthpiece.",
+        "Inhale fully, then exhale as hard and fast as possible until no more air comes out.",
+        "Repeat for at least three acceptable manoeuvres, with rest between efforts.",
+        "Record the best FEV1 and FVC and calculate the ratio.",
+        "Clean or dispose of equipment according to infection-control policy."
+      ],
+      "observation": "A volume-time curve and flow-volume loop are generated; the best effort should be reproducible.",
+      "calculation": "FEV1/FVC = FEV1 (L) ÷ FVC (L). Predicted values are calculated from age, sex, height and ethnicity using validated equations.",
+      "reference_range": "FEV1/FVC ≥0.70 (or above the age-appropriate lower limit of normal); FEV1 and FVC are reported as percentages of predicted. Reference equations vary by population and device.",
+      "interpretation": "A reduced ratio suggests obstruction; a reduced FVC with preserved ratio suggests restriction. A reduced FEV1 with a normal ratio can occur in mild restriction or poor effort. Always assess test quality.",
+      "precautions": [
+        "Avoid in recent myocardial infarction, pneumothorax, haemoptysis or unstable cardiovascular disease unless clinically approved.",
+        "Use a bacterial filter and clean equipment.",
+        "Do not force a manoeuvre that causes chest pain or dizziness."
+      ],
+      "errors": [
+        "Submaximal effort or a hesitant start.",
+        "Leak around the mouthpiece.",
+        "Incomplete exhalation.",
+        "Using incorrect reference equations or not correcting for temperature and pressure."
+      ],
+      "viva": [
+        {
+          "question": "What does a reduced FEV1/FVC ratio indicate?",
+          "answer": "Airflow obstruction, as seen in asthma or COPD; the FVC may be normal or reduced."
+        },
+        {
+          "question": "Why is height important in spirometry?",
+          "answer": "Lung volumes correlate with body size; predicted values are based on age, sex, height and ethnicity."
+        }
+      ],
+      "safety_note": "Educational demonstration only. Perform under supervision, screen for contraindications and follow the institution's SOP and infection-control policy.",
+      "content_status": "complete"
+    }
+  ],
+  "checklist": [
+    "I can label the conducting and respiratory zones.",
+    "I can explain surfactant and the mechanics of inspiration.",
+    "I can describe oxygen and CO2 transport.",
+    "I can interpret FEV1/FVC and a basic blood gas.",
+    "I can explain respiratory and metabolic compensation.",
+    "I have reviewed the chapter MCQs and the spirometry practical."
+  ],
+  "sources": [
+    "West JB, Luks AM. West's Respiratory Physiology: The Essentials. 11th ed. Wolters Kluwer.",
+    "Guyton AC, Hall JE. Textbook of Medical Physiology. 14th ed. Elsevier.",
+    "Tortora GJ, Derrickson B. Principles of Anatomy and Physiology. 15th ed. Wiley.",
+    "Global Initiative for Chronic Obstructive Lung Disease (GOLD). Global Strategy for Prevention, Diagnosis and Management of COPD.",
+    "American Thoracic Society/European Respiratory Society. Standardisation of spirometry."
+  ],
+  "subject_id": "m1-anatomy-physiology"
+}

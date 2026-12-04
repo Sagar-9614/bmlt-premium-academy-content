@@ -1,0 +1,209 @@
+{
+  "id": "m5-sterilisation-media",
+  "slug": "m5-sterilisation-media",
+  "title": "Sterilisation, Disinfection and Culture Media",
+  "subtitle": "Killing microbes and feeding them",
+  "tier": "A",
+  "scope_label": "core",
+  "order": 2,
+  "estimated_minutes": 75,
+  "content_status": "expanded",
+  "version": 2,
+  "objectives": [
+    "Explain autoclaving",
+    "Explain dry heat and incineration",
+    "Explain chemical disinfection",
+    "Explain culture media types",
+    "Explain media quality control"
+  ],
+  "bloom": {
+    "understand": [
+      "Dry heat and incineration",
+      "Culture media types"
+    ],
+    "apply": [
+      "Autoclaving",
+      "Chemical disinfection"
+    ],
+    "evaluate": [
+      "Media quality control"
+    ]
+  },
+  "topics": [
+    {
+      "id": "m5-sterilisation-media-t1",
+      "slug": "autoclaving",
+      "title": "Autoclaving",
+      "tier": "A",
+      "bloom_level": "apply",
+      "summary": "Moist heat, pressure, temperature and cycle validation.",
+      "video_id": null
+    },
+    {
+      "id": "m5-sterilisation-media-t2",
+      "slug": "dry-heat-and-incineration",
+      "title": "Dry heat and incineration",
+      "tier": "A",
+      "bloom_level": "understand",
+      "summary": "Hot air oven, flaming loops and disposal of contaminated waste.",
+      "video_id": null
+    },
+    {
+      "id": "m5-sterilisation-media-t3",
+      "slug": "chemical-disinfection",
+      "title": "Chemical disinfection",
+      "tier": "A",
+      "bloom_level": "apply",
+      "summary": "Alcohols, hypochlorite, glutaraldehyde and their spectrum of activity.",
+      "video_id": null
+    },
+    {
+      "id": "m5-sterilisation-media-t4",
+      "slug": "culture-media-types",
+      "title": "Culture media types",
+      "tier": "A",
+      "bloom_level": "understand",
+      "summary": "Basal, enriched, selective, differential and transport media.",
+      "video_id": null
+    },
+    {
+      "id": "m5-sterilisation-media-t5",
+      "slug": "media-quality-control",
+      "title": "Media quality control",
+      "tier": "A",
+      "bloom_level": "evaluate",
+      "summary": "Sterility, growth promotion and inhibition checks.",
+      "video_id": null
+    }
+  ],
+  "sections": {
+    "definitions": [
+      {
+        "term": "Sterilisation",
+        "definition": "The complete destruction or removal of all microorganisms, including bacterial spores."
+      },
+      {
+        "term": "Disinfection",
+        "definition": "A process that reduces pathogenic microorganisms on inanimate objects or skin, but does not necessarily destroy spores."
+      },
+      {
+        "term": "Autoclave",
+        "definition": "An instrument that sterilises with saturated steam under pressure, typically at 121 degrees C and 15 psi for 15 minutes."
+      },
+      {
+        "term": "Selective medium",
+        "definition": "A culture medium containing substances that inhibit some organisms while allowing the target organism to grow."
+      },
+      {
+        "term": "Differential medium",
+        "definition": "A culture medium that uses indicators to distinguish organisms by their biochemical reactions and colony appearance."
+      },
+      {
+        "term": "Biological indicator",
+        "definition": "A preparation of known resistant spores used to verify that a sterilisation cycle achieved kill."
+      }
+    ],
+    "lab_principle": "",
+    "reagents": [],
+    "procedure": [],
+    "formulas": [],
+    "reference_ranges": [],
+    "clinical_significance": [],
+    "common_errors": [],
+    "quality_control": [],
+    "revision_notes": [
+      "This is an outline chapter. The verified scope is the 5 topics listed above.",
+      "Detailed theory, practical procedure and a full question bank are being authored.",
+      "Use the practice MCQ and viva questions to check recall before moving on.",
+      "Trapped air in an autoclave creates cool spots, so air removal and load packing are as important as the gauge reading.",
+      "A chemical indicator shows exposure, but only a biological indicator proves that spores were killed.",
+      "Blood agar is enriched and differential, while MacConkey agar is selective and differential.",
+      "Quality control of media requires sterility, growth promotion and, where applicable, inhibition or differentiation checks."
+    ],
+    "theory": [
+      {
+        "heading": "Moist heat, dry heat and cycle validation",
+        "tier": "A",
+        "bloom_level": "apply",
+        "body": "Sterilisation destroys all microorganisms, including bacterial spores. Moist heat is the most reliable method for heat-stable materials. An autoclave uses saturated steam under pressure, commonly at 121 degrees C and 15 psi for 15 minutes, which raises the boiling point and denatures proteins. Air must be removed from the chamber and from the load, because trapped air prevents steam contact and creates cool spots. Packing, load size and cycle design affect penetration, so the cycle must be validated rather than assumed from the gauge. Physical indicators record temperature and pressure; chemical indicators change colour with exposure; biological indicators containing Geobacillus stearothermophilus spores confirm that the cycle actually killed spores. Dry heat uses hot air at about 160 to 170 degrees C for two hours and is suitable for glassware, metal instruments and powders; it kills by oxidation and requires longer times because heat transfer is poor. Incineration destroys disposable contaminated waste. Heat-labile solutions are sterilised by filtration through a membrane with a pore size that retains bacteria, usually 0.22 micrometres, or by ethylene oxide or radiation. Sterilisation of prion-contaminated material requires special protocols. Every load should be documented with its cycle parameters, indicator results and release decision.",
+        "source": "Bailey & Scott's Diagnostic Microbiology; WHO Manual of Basic Techniques for a Health Laboratory"
+      },
+      {
+        "heading": "Disinfection and chemical agents",
+        "tier": "A",
+        "bloom_level": "understand",
+        "body": "Disinfection reduces the number of pathogenic microorganisms but does not necessarily destroy spores. The choice depends on the organism, the item and the organic load. Alcohols, usually 60 to 90 percent ethanol or isopropanol, are effective against many bacteria and enveloped viruses but evaporate quickly and are not sporicidal. Sodium hypochlorite is a broad-spectrum disinfectant whose activity depends on available chlorine; it is inactivated by organic matter and must be prepared fresh at the concentration specified for the task. Glutaraldehyde at about 2 percent is used for high-level disinfection of heat-sensitive equipment, but it is irritant, requires activation and adequate contact time, and must be monitored. Quaternary ammonium compounds are useful for surfaces but have limited activity against mycobacteria and spores. Phenolics are toxic and corrosive. Hydrogen peroxide and peracetic acid have broad activity and are used in automated processors. High-level disinfection kills all microorganisms except large numbers of spores; low-level disinfection kills most vegetative bacteria and enveloped viruses. Cleaning must precede disinfection because blood, pus and biofilm protect organisms. Concentration, contact time, temperature, pH and shelf life must follow the manufacturer's instructions. Disinfectants are not sterilants, and a surface that looks clean is not necessarily disinfected.",
+        "source": "WHO Manual of Basic Techniques for a Health Laboratory; Bailey & Scott's Diagnostic Microbiology"
+      },
+      {
+        "heading": "Culture media and quality control",
+        "tier": "B",
+        "bloom_level": "evaluate",
+        "body": "Culture media provide the nutrients, water, salt and pH needed for microbial growth. Basal media such as nutrient agar support many organisms; enriched media such as blood agar add nutrients and reveal haemolysis; selective media contain inhibitors that suppress unwanted organisms; differential media use indicators to distinguish colonies by biochemical activity; transport media preserve viability during transit without supporting multiplication. MacConkey agar is selective for Gram-negative bacilli and differential for lactose fermentation, while TCBS agar selects Vibrio species and distinguishes sucrose fermenters. Lowenstein-Jensen medium is used for mycobacteria. Media are prepared with accurate weighing, pH adjustment, correct sterilisation and careful dispensing. Heat-labile supplements such as blood, vitamins and antibiotics are added after cooling. Each batch should be quality controlled for sterility, growth promotion and, where relevant, inhibition or differentiation, using defined reference strains. Plates are stored at the recommended temperature, protected from drying and light, and used within their shelf life. A medium that supports growth but gives the wrong colonial appearance can mislead identification. Media performance is part of the laboratory quality system, and records should allow a faulty batch to be traced and recalled.",
+        "source": "Bailey & Scott's Diagnostic Microbiology; CLSI M22 Quality Control of Commercially Prepared Culture Media"
+      }
+    ]
+  },
+  "mcqs": [
+    {
+      "id": "m5-sterilisation-media-q01",
+      "stem": "The standard autoclave cycle for routine media is:",
+      "options": [
+        "100 degrees C at atmospheric pressure for 30 minutes",
+        "121 degrees C at 15 psi for 15 minutes",
+        "160 degrees C for 2 hours",
+        "134 degrees C at 30 psi for 3 minutes"
+      ],
+      "correct_index": 1,
+      "explanation": "Moist heat at 121 degrees C (15 psi) for 15 minutes kills spores; 134 degrees C cycles are used for rapid instrument sterilisation, and dry heat requires 160-170 degrees C for 2 hours.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "easy",
+      "source_type": "practice_question",
+      "source_reference": ""
+    }
+  ],
+  "exam_questions": [
+    {
+      "id": "m5-sterilisation-media-e01",
+      "question": "Explain the principle of autoclaving and describe how culture media are quality controlled.",
+      "marks": 10,
+      "type": "long_answer",
+      "answer": "Autoclaving uses saturated steam under pressure to raise the boiling point; moist heat denatures proteins and kills spores at 121 degrees C for 15 minutes. Each load is monitored with physical indicators, chemical indicator tape and biological spores. Media are checked for sterility, ability to support growth of control organisms and selectivity or inhibition where applicable.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "source_type": "practice_question",
+      "source_reference": ""
+    }
+  ],
+  "viva": [
+    {
+      "id": "m5-sterilisation-media-v01",
+      "question": "Why is moist heat more effective than dry heat?",
+      "answer": "Steam transfers latent heat and denatures proteins at lower temperatures and in a shorter time than dry heat.",
+      "bloom_level": "understand",
+      "tier": "A"
+    },
+    {
+      "id": "m5-sterilisation-media-v02",
+      "question": "What is a selective medium?",
+      "answer": "A medium containing inhibitors that suppress unwanted organisms while allowing the target organism to grow, such as MacConkey agar for Gram-negative bacilli.",
+      "bloom_level": "understand",
+      "tier": "A"
+    }
+  ],
+  "practicals": [],
+  "checklist": [
+    "Read each listed topic and write a one-line summary.",
+    "Define the key terms in your own words.",
+    "Attempt the practice MCQ and review the explanation.",
+    "Answer the viva questions aloud without looking at the model answers."
+  ],
+  "sources": [
+    "Collee JG, Fraser AG, Marmion BP, Simmons A. Mackie and McCartney Practical Medical Microbiology. Elsevier.",
+    "Koneman EW, Allen SD, Janda WM, et al. Koneman's Color Atlas and Textbook of Diagnostic Microbiology. Wolters Kluwer.",
+    "World Health Organization. Laboratory Biosafety Manual. 4th ed.",
+    "Clinical and Laboratory Standards Institute. Performance Standards for Antimicrobial Susceptibility Testing."
+  ],
+  "subject_id": "mmicrobiology"
+}

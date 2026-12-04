@@ -1,0 +1,11 @@
+{
+  "id": "mhistopathology",
+  "slug": "histopathology",
+  "title": "Histopathology",
+  "subtitle": "Tissue processing, staining and surgical pathology",
+  "color_hex": "#27AE60",
+  "icon": "pathology",
+  "module_number": 6,
+  "order": 6,
+  "content_status": "expanded"
+}

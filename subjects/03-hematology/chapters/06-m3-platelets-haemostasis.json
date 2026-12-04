@@ -1,0 +1,211 @@
+{
+  "id": "m3-platelets-haemostasis",
+  "slug": "m3-platelets-haemostasis",
+  "title": "Platelets and Primary Haemostasis",
+  "subtitle": "Plug formation and platelet disorders",
+  "tier": "A",
+  "scope_label": "core",
+  "order": 6,
+  "estimated_minutes": 75,
+  "content_status": "expanded",
+  "version": 2,
+  "objectives": [
+    "Explain platelet structure and production",
+    "Explain adhesion, activation and aggregation",
+    "Explain primary haemostasis",
+    "Explain thrombocytopenia",
+    "Explain platelet function disorders"
+  ],
+  "bloom": {
+    "remember": [
+      "Platelet structure and production"
+    ],
+    "understand": [
+      "Adhesion, activation and aggregation",
+      "Platelet function disorders"
+    ],
+    "apply": [
+      "Primary haemostasis"
+    ],
+    "analyze": [
+      "Thrombocytopenia"
+    ]
+  },
+  "topics": [
+    {
+      "id": "m3-platelets-haemostasis-t1",
+      "slug": "platelet-structure-and-production",
+      "title": "Platelet structure and production",
+      "tier": "A",
+      "bloom_level": "remember",
+      "summary": "Megakaryocyte fragmentation, granules and membrane glycoproteins.",
+      "video_id": null
+    },
+    {
+      "id": "m3-platelets-haemostasis-t2",
+      "slug": "adhesion-activation-and-aggregation",
+      "title": "Adhesion, activation and aggregation",
+      "tier": "A",
+      "bloom_level": "understand",
+      "summary": "von Willebrand factor, collagen, GPIb/IX/V and GPIIb/IIIa.",
+      "video_id": null
+    },
+    {
+      "id": "m3-platelets-haemostasis-t3",
+      "slug": "primary-haemostasis",
+      "title": "Primary haemostasis",
+      "tier": "A",
+      "bloom_level": "apply",
+      "summary": "Vasoconstriction, platelet plug formation and the bleeding time.",
+      "video_id": null
+    },
+    {
+      "id": "m3-platelets-haemostasis-t4",
+      "slug": "thrombocytopenia",
+      "title": "Thrombocytopenia",
+      "tier": "A",
+      "bloom_level": "analyze",
+      "summary": "Reduced production, increased destruction and sequestration.",
+      "video_id": null
+    },
+    {
+      "id": "m3-platelets-haemostasis-t5",
+      "slug": "platelet-function-disorders",
+      "title": "Platelet function disorders",
+      "tier": "A",
+      "bloom_level": "understand",
+      "summary": "Glanzmann thrombasthenia, Bernard-Soulier syndrome and drug effects.",
+      "video_id": null
+    }
+  ],
+  "sections": {
+    "definitions": [
+      {
+        "term": "Thrombopoietin",
+        "definition": "A hepatic hormone that stimulates megakaryocyte proliferation, maturation and platelet production."
+      },
+      {
+        "term": "von Willebrand factor",
+        "definition": "A large multimeric plasma protein that binds collagen and platelet GPIb-IX-V, mediating platelet adhesion at sites of injury."
+      },
+      {
+        "term": "GPIIb/IIIa",
+        "definition": "The platelet fibrinogen receptor that undergoes conformational activation and cross-links platelets during aggregation."
+      },
+      {
+        "term": "Primary haemostasis",
+        "definition": "The initial response to vascular injury, comprising vasoconstriction, platelet adhesion, activation and formation of a platelet plug."
+      },
+      {
+        "term": "Thrombocytopenia",
+        "definition": "A platelet count below the age-specific reference interval, predisposing to mucocutaneous bleeding."
+      },
+      {
+        "term": "Platelet satellitism",
+        "definition": "A phenomenon in which platelets adhere to neutrophils in EDTA blood, causing a falsely low automated platelet count."
+      }
+    ],
+    "lab_principle": "",
+    "reagents": [],
+    "procedure": [],
+    "formulas": [],
+    "reference_ranges": [],
+    "clinical_significance": [],
+    "common_errors": [],
+    "quality_control": [],
+    "revision_notes": [
+      "This is an outline chapter. The verified scope is the 5 topics listed above.",
+      "Detailed theory, practical procedure and a full question bank are being authored.",
+      "Use the practice MCQ and viva questions to check recall before moving on.",
+      "Platelet clumping in EDTA is the commonest cause of pseudothrombocytopenia; examine the film and repeat the count in citrate or heparin before reporting.",
+      "Bernard-Soulier syndrome affects adhesion through GPIb-IX-V and produces giant platelets, while Glanzmann thrombasthenia affects aggregation through GPIIb/IIIa with normal platelet size.",
+      "A normal platelet count does not exclude a platelet function disorder; consider aggregometry or closure time when the bleeding history is suggestive.",
+      "Heparin-induced thrombocytopenia typically causes a falling platelet count with thrombosis rather than bleeding, and urgent laboratory and clinical assessment is required."
+    ],
+    "theory": [
+      {
+        "heading": "Platelet production, structure and lifespan",
+        "tier": "A",
+        "bloom_level": "remember",
+        "body": "Platelets are anucleate fragments released from megakaryocytes in the bone marrow. Thrombopoietin, produced mainly by the liver, stimulates megakaryocyte proliferation and maturation, and each megakaryocyte sheds thousands of platelets into the sinusoidal circulation. Platelets circulate for about seven to ten days and are removed by the spleen and reticuloendothelial system. They contain alpha granules, which store fibrinogen, von Willebrand factor, platelet factor 4 and growth factors, and dense granules, which store ADP, ATP, serotonin and calcium. The surface membrane carries glycoprotein complexes that mediate adhesion and aggregation, including GPIb-IX-V for von Willebrand factor and GPIIb/IIIa for fibrinogen. Platelets also have a canalicular system and a contractile cytoskeleton that support shape change and clot retraction. A normal platelet count is maintained by a balance between production and consumption, and the count can fall through reduced production, increased destruction, sequestration or dilution. Many laboratories report a reference interval of roughly 150 to 450 times ten to the ninth power per litre, but the interval is method-dependent. Platelet size varies inversely with count in many inherited disorders, and a high mean platelet volume with thrombocytopenia suggests increased destruction.",
+        "source": "Dacie and Lewis Practical Haematology"
+      },
+      {
+        "heading": "Adhesion, activation and aggregation",
+        "tier": "A",
+        "bloom_level": "understand",
+        "body": "Primary haemostasis begins with vasoconstriction and exposure of subendothelial collagen at the site of injury. Von Willebrand factor binds collagen and platelet GPIb-IX-V, allowing platelets to adhere despite the high shear force of flowing blood. Adhesion triggers activation: platelets change shape, release granule contents, generate thromboxane A2 and expose phosphatidylserine. ADP and thromboxane A2 recruit further platelets, and the conformational change of GPIIb/IIIa allows fibrinogen to cross-link adjacent platelets, producing aggregation and a platelet plug. The plug is stabilised later by fibrin formed through the coagulation cascade. Laboratory assessment includes the platelet count, examination of the film for clumps and large platelets, and platelet function tests such as aggregometry, the closure time and flow cytometry. Bleeding time is rarely used now because it is invasive, poorly standardised and insensitive. A normal platelet count does not exclude a function defect, and a prolonged closure time does not diagnose a specific disorder. The platelet plug is temporary unless fibrin stabilises it, which is why disorders of coagulation can bleed after primary haemostasis appears intact.",
+        "source": "Bain BJ. Blood Cells: A Practical Guide"
+      },
+      {
+        "heading": "Thrombocytopenia, function defects and spurious counts",
+        "tier": "A",
+        "bloom_level": "analyze",
+        "body": "Thrombocytopenia is classified by mechanism. Reduced production occurs in marrow failure, chemotherapy, alcohol excess, megaloblastic anaemia and inherited disorders. Increased destruction occurs in immune thrombocytopenia, thrombotic thrombocytopenic purpura, haemolytic uraemic syndrome, disseminated intravascular coagulation, drug-induced thrombocytopenia and heparin-induced thrombocytopenia. Sequestration occurs in splenomegaly, and dilution occurs after massive transfusion. The film is essential: platelet clumping, platelet satellitism and large platelets can all mislead the analyser. Inherited function disorders include Bernard-Soulier syndrome, a defect of GPIb-IX-V with giant platelets and thrombocytopenia, and Glanzmann thrombasthenia, a defect of GPIIb/IIIa with a normal count. Acquired function defects are common with aspirin, clopidogrel and uraemia. A falling platelet count with thrombosis suggests heparin-induced thrombocytopenia or a microangiopathy, and the laboratory should communicate the result urgently. Mucocutaneous bleeding with a normal count should prompt consideration of von Willebrand disease or a platelet function disorder. Bleeding severity depends on the count and on platelet function, and a count above the usual transfusion threshold does not guarantee normal haemostasis in a patient taking antiplatelet drugs. The laboratory should report the film findings that explain an unexpected count.",
+        "source": "Hoffbrand AV, Higgs DR, Keeling DM, Mehta AB. Postgraduate Haematology"
+      }
+    ]
+  },
+  "mcqs": [
+    {
+      "id": "m3-platelets-haemostasis-q01",
+      "stem": "von Willebrand factor is primarily responsible for:",
+      "options": [
+        "Platelet adhesion to exposed collagen",
+        "Fibrin polymerisation",
+        "Clot retraction",
+        "Fibrinolysis"
+      ],
+      "correct_index": 0,
+      "explanation": "vWF bridges platelet GPIb/IX/V to collagen under shear stress and also carries factor VIII; deficiency causes a mucocutaneous bleeding tendency.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "difficulty": "medium",
+      "source_type": "practice_question",
+      "source_reference": ""
+    }
+  ],
+  "exam_questions": [
+    {
+      "id": "m3-platelets-haemostasis-e01",
+      "question": "Explain primary haemostasis and describe how platelet function is assessed in the laboratory.",
+      "marks": 5,
+      "type": "short_note",
+      "answer": "Primary haemostasis begins with vasoconstriction, followed by platelet adhesion via vWF and GPIb, activation, granule release and aggregation through GPIIb/IIIa and fibrinogen. Laboratory assessment includes platelet count, peripheral film, bleeding time or PFA-100, and specific aggregation or flow cytometry studies when a function defect is suspected.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "source_type": "practice_question",
+      "source_reference": ""
+    }
+  ],
+  "viva": [
+    {
+      "id": "m3-platelets-haemostasis-v01",
+      "question": "Why is the bleeding time prolonged in thrombocytopenia?",
+      "answer": "Platelet plug formation is impaired when the platelet count is very low, typically below 50 x 10^9/L.",
+      "bloom_level": "understand",
+      "tier": "A"
+    },
+    {
+      "id": "m3-platelets-haemostasis-v02",
+      "question": "What is the defect in Glanzmann thrombasthenia?",
+      "answer": "Absent or dysfunctional platelet GPIIb/IIIa, causing failure of platelet aggregation with a normal platelet count and normal adhesion.",
+      "bloom_level": "understand",
+      "tier": "A"
+    }
+  ],
+  "practicals": [],
+  "checklist": [
+    "Read each listed topic and write a one-line summary.",
+    "Define the key terms in your own words.",
+    "Attempt the practice MCQ and review the explanation.",
+    "Answer the viva questions aloud without looking at the model answers."
+  ],
+  "sources": [
+    "Bain BJ, Bates I, Laffan MA. Dacie and Lewis Practical Haematology. 13th ed. Elsevier.",
+    "Hoffbrand AV, Higgs DR, Keeling DM, Mehta AB. Postgraduate Haematology. 7th ed. Wiley-Blackwell.",
+    "World Health Organization. Haemoglobin Concentrations for the Diagnosis of Anaemia and Assessment of Severity.",
+    "Clinical and Laboratory Standards Institute. Collection, Transport and Processing of Blood Specimens."
+  ],
+  "subject_id": "mhematology"
+}

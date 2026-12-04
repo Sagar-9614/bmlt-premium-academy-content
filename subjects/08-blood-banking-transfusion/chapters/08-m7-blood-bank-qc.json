@@ -1,0 +1,209 @@
+{
+  "id": "m7-blood-bank-qc",
+  "slug": "m7-blood-bank-qc",
+  "title": "Quality Management and Regulatory Standards in Blood Banking",
+  "subtitle": "Audit, accreditation and safety",
+  "tier": "A",
+  "scope_label": "core",
+  "order": 8,
+  "estimated_minutes": 75,
+  "content_status": "expanded",
+  "version": 2,
+  "objectives": [
+    "Explain quality management system",
+    "Explain donor screening quality",
+    "Explain component quality control",
+    "Explain documentation and traceability",
+    "Explain accreditation and inspection"
+  ],
+  "bloom": {
+    "understand": [
+      "Quality management system",
+      "Accreditation and inspection"
+    ],
+    "apply": [
+      "Donor screening quality",
+      "Component quality control"
+    ],
+    "evaluate": [
+      "Documentation and traceability"
+    ]
+  },
+  "topics": [
+    {
+      "id": "m7-blood-bank-qc-t1",
+      "slug": "quality-management-system",
+      "title": "Quality management system",
+      "tier": "A",
+      "bloom_level": "understand",
+      "summary": "Policies, processes, documents and continual improvement.",
+      "video_id": null
+    },
+    {
+      "id": "m7-blood-bank-qc-t2",
+      "slug": "donor-screening-quality",
+      "title": "Donor screening quality",
+      "tier": "A",
+      "bloom_level": "apply",
+      "summary": "Questionnaire, testing algorithm and confirmatory testing.",
+      "video_id": null
+    },
+    {
+      "id": "m7-blood-bank-qc-t3",
+      "slug": "component-quality-control",
+      "title": "Component quality control",
+      "tier": "A",
+      "bloom_level": "apply",
+      "summary": "Volume, haemoglobin, platelet count, sterility and labelling.",
+      "video_id": null
+    },
+    {
+      "id": "m7-blood-bank-qc-t4",
+      "slug": "documentation-and-traceability",
+      "title": "Documentation and traceability",
+      "tier": "A",
+      "bloom_level": "evaluate",
+      "summary": "Donor-to-recipient linkage and record retention.",
+      "video_id": null
+    },
+    {
+      "id": "m7-blood-bank-qc-t5",
+      "slug": "accreditation-and-inspection",
+      "title": "Accreditation and inspection",
+      "tier": "A",
+      "bloom_level": "understand",
+      "summary": "National standards, NABH and AABB requirements.",
+      "video_id": null
+    }
+  ],
+  "sections": {
+    "definitions": [
+      {
+        "term": "Quality management system",
+        "definition": "The organisational structure, policies, procedures and resources that ensure consistent quality across all laboratory activities."
+      },
+      {
+        "term": "Quality control",
+        "definition": "The routine testing of reagents, equipment and products against defined specifications to confirm acceptable performance."
+      },
+      {
+        "term": "Validation",
+        "definition": "The documented evidence that a process, method or system consistently produces a result that meets its intended use."
+      },
+      {
+        "term": "Traceability",
+        "definition": "The ability to follow a donation and its components from the donor to the recipient and back, through linked records."
+      },
+      {
+        "term": "Look-back",
+        "definition": "An investigation that traces a donor with a confirmed transfusion-transmitted infection to previous recipients so that they can be tested and treated."
+      },
+      {
+        "term": "Accreditation",
+        "definition": "Formal recognition by an independent body that a laboratory meets defined standards of quality and competence."
+      }
+    ],
+    "lab_principle": "",
+    "reagents": [],
+    "procedure": [],
+    "formulas": [],
+    "reference_ranges": [],
+    "clinical_significance": [],
+    "common_errors": [],
+    "quality_control": [],
+    "revision_notes": [
+      "This is an outline chapter. The verified scope is the 5 topics listed above.",
+      "Detailed theory, practical procedure and a full question bank are being authored.",
+      "Use the practice MCQ and viva questions to check recall before moving on.",
+      "A quality management system covers the whole pathway from donor recruitment to recipient follow-up, not only laboratory testing.",
+      "Component quality control checks volume, cell content, sterility and labelling against defined limits and reviews trends.",
+      "Traceability links each donation to every component and recipient, enabling look-back, recall and investigation.",
+      "Accreditation and external inspection verify the system, but daily documentation and corrective action are what maintain quality."
+    ],
+    "theory": [
+      {
+        "heading": "The quality management system in blood banking",
+        "tier": "A",
+        "bloom_level": "understand",
+        "body": "A blood bank quality management system covers every activity from donor recruitment to recipient follow-up. It includes a quality policy, standard operating procedures, document control, training and competency assessment, equipment qualification and maintenance, supplier qualification, incident management, internal audit and continual improvement. The system should be based on national standards and, where applicable, international accreditation requirements. Quality control is the routine checking of materials, reagents, equipment and products against defined specifications. Quality assurance is the wider programme that reviews whether the system is working, through indicators, audits, external assessment and management review. Validation is the documented evidence that a process consistently produces a result that meets its intended use. Change control ensures that new reagents, equipment or procedures are assessed before implementation. Staff must be trained and their competence assessed, and records must be legible, attributable, contemporaneous, original and accurate. A quality system is not a folder of certificates; it is the daily discipline that prevents errors and detects them early when they occur. External quality assessment provides an independent comparison with peer laboratories.",
+        "source": "AABB Technical Manual; National Blood Transfusion Council, India. Standards for Blood Banks and Blood Transfusion Services"
+      },
+      {
+        "heading": "Donor screening and component quality control",
+        "tier": "A",
+        "bloom_level": "apply",
+        "body": "Donor screening quality depends on a validated questionnaire, trained staff, privacy, correct identification and a consistent interview. The testing algorithm for transfusion-transmitted infections usually includes serological assays for HIV, hepatitis B, hepatitis C, syphilis and, where required, malaria, together with nucleic acid testing for selected viruses. Reactive results require confirmatory testing and donor notification, and the donor must be deferred according to policy. Look-back traces previous donations from a confirmed positive donor to recipients. Component quality control checks volume, red cell mass or haemoglobin, platelet yield, plasma factor activity, sterility and labelling against defined limits. Sampling plans and frequencies are set by national standards and accreditation requirements, and results are reviewed statistically for trends. Failures trigger investigation, corrective action and, where necessary, recall. Equipment such as refrigerators, freezers, centrifuges, platelet agitators and plasma thawers must be qualified, monitored and maintained, with alarms and backup systems. Temperature excursions require assessment of component viability and safety before issue. Donor notification must be confidential and linked to counselling and referral. Each donation must be traceable to its test results and components.",
+        "source": "AABB Technical Manual; WHO blood safety guidance on screening and quality assurance"
+      },
+      {
+        "heading": "Traceability, accreditation and continual improvement",
+        "tier": "B",
+        "bloom_level": "evaluate",
+        "body": "Traceability is the ability to follow a donation from the donor through every component to the recipient, and back again. It requires a unique donation number, accurate labels, linked records and secure storage of data for the period required by national standards. Traceability supports look-back, recall, investigation of adverse reactions and defence of the laboratory's decisions. Documentation must be complete, legible and protected from alteration; electronic systems need access controls, audit trails and backup. Accreditation and inspection provide external verification of the quality system. Inspectors review policies, procedures, records, equipment, staff competence and outcomes. Non-conformities should be addressed through root cause analysis and corrective and preventive action, with verification that the action was effective. Key performance indicators may include donor deferral rates, component discard rates, temperature deviations, reporting rates for adverse reactions and turnaround time for issue. The laboratory should learn from errors and near misses, share lessons, and review the system regularly. Accreditation is a means to safer transfusion, not an end in itself. Records should be retained for the period required by national standards, and obsolete documents should be removed from use.",
+        "source": "AABB Technical Manual; ISBT/WHO blood safety guidance; NABH accreditation standards"
+      }
+    ]
+  },
+  "mcqs": [
+    {
+      "id": "m7-blood-bank-qc-q01",
+      "stem": "A look-back investigation in a blood bank is performed to:",
+      "options": [
+        "Check refrigerator temperature",
+        "Trace a transfusion-transmitted infection from donor to recipients",
+        "Audit staff training",
+        "Verify blood bag labels"
+      ],
+      "correct_index": 1,
+      "explanation": "Look-back traces a donor with a confirmed positive infectious disease test to previous recipients so that they can be informed, tested and treated.",
+      "bloom_level": "analyze",
+      "tier": "A",
+      "difficulty": "medium",
+      "source_type": "practice_question",
+      "source_reference": ""
+    }
+  ],
+  "exam_questions": [
+    {
+      "id": "m7-blood-bank-qc-e01",
+      "question": "Describe the quality control programme for blood components.",
+      "marks": 10,
+      "type": "long_answer",
+      "answer": "Each component is monitored for volume, cell content, haemoglobin or platelet yield, sterility and correct labelling. Red cells are checked for haemolysis, platelets for count and pH, and plasma for factor activity. Results are compared with defined limits, failures are investigated and trends are reviewed through audits and accreditation inspections.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "source_type": "practice_question",
+      "source_reference": ""
+    }
+  ],
+  "viva": [
+    {
+      "id": "m7-blood-bank-qc-v01",
+      "question": "Why is traceability essential in a blood bank?",
+      "answer": "It links each donation to every component and recipient, enabling look-back, recall and investigation of adverse events.",
+      "bloom_level": "understand",
+      "tier": "A"
+    },
+    {
+      "id": "m7-blood-bank-qc-v02",
+      "question": "What is the purpose of external quality assessment in blood banking?",
+      "answer": "It independently verifies the accuracy of grouping, antibody screening and infectious disease testing against peer laboratories.",
+      "bloom_level": "understand",
+      "tier": "A"
+    }
+  ],
+  "practicals": [],
+  "checklist": [
+    "Read each listed topic and write a one-line summary.",
+    "Define the key terms in your own words.",
+    "Attempt the practice MCQ and review the explanation.",
+    "Answer the viva questions aloud without looking at the model answers."
+  ],
+  "sources": [
+    "Harmening DM. Modern Blood Banking and Transfusion Practices. 7th ed. F.A. Davis.",
+    "Fung MK, Grossman BJ, Hillyer CD, Westhoff CM. Technical Manual. AABB.",
+    "National Blood Transfusion Council, India. Standards for Blood Banks and Blood Transfusion Services.",
+    "World Health Organization. Blood Donor Selection: Guidelines on Assessing Donor Suitability for Blood Donation."
+  ],
+  "subject_id": "mblood_banking_transfusion"
+}

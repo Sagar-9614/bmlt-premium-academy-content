@@ -13,7 +13,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: content-publish-merge
+  group: content-write
   cancel-in-progress: false
 
 jobs:
@@ -61,7 +61,7 @@ jobs:
           print("Validated content", version)
           PY
 
-      - name: Merge into main
+      - name: Merge and regenerate split files
         env:
           BRANCH: ${{ github.ref_name }}
         run: |
@@ -71,9 +71,28 @@ jobs:
           git fetch origin main
           git reset --hard origin/main
           git merge --no-ff "origin/$BRANCH" -m "content: merge $BRANCH into main"
-          # This push uses GITHUB_TOKEN, so update-manifest.yml will not be
-          # triggered by it. The publish branch already contains a validated
-          # version.json, which is what students download.
+
+          # The branch may carry either the split files (GitHub / future admin
+          # builds) or the assembled curriculum.json (current admin app).
+          # Assemble when folders changed, split when only the JSON changed.
+          changed="$(git diff --name-only origin/main...HEAD)"
+          echo "Files changed by $BRANCH:"
+          echo "$changed"
+          if grep -qE '^(subjects/|_meta\.json)' <<<"$changed"; then
+            echo "Assembling curriculum.json from split files."
+            python3 tools/curriculum.py assemble
+          else
+            echo "Splitting curriculum.json into subject files."
+            python3 tools/curriculum.py split
+          fi
+          python3 tools/curriculum.py verify
+          git add -A
+          if ! git diff --cached --quiet; then
+            # Keep the merge commit as the single atomic publish commit.
+            git commit --amend --no-edit
+          fi
+          # GITHUB_TOKEN pushes do not trigger other workflows, so this
+          # workflow regenerates both the split files and version.json itself.
           git push origin main
 
       - name: Delete the temporary branch

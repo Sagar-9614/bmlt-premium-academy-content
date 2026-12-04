@@ -1,0 +1,209 @@
+{
+  "id": "m8-hypersensitivity-autoimmunity",
+  "slug": "m8-hypersensitivity-autoimmunity",
+  "title": "Hypersensitivity Reactions and Autoimmunity",
+  "subtitle": "When immunity harms",
+  "tier": "A",
+  "scope_label": "core",
+  "order": 5,
+  "estimated_minutes": 75,
+  "content_status": "expanded",
+  "version": 2,
+  "objectives": [
+    "Explain type I hypersensitivity",
+    "Explain type II and III hypersensitivity",
+    "Explain type IV hypersensitivity",
+    "Explain autoimmunity mechanisms",
+    "Explain autoantibody testing"
+  ],
+  "bloom": {
+    "understand": [
+      "Type IV hypersensitivity"
+    ],
+    "apply": [
+      "Type I hypersensitivity",
+      "Autoantibody testing"
+    ],
+    "analyze": [
+      "Type II and III hypersensitivity",
+      "Autoimmunity mechanisms"
+    ]
+  },
+  "topics": [
+    {
+      "id": "m8-hypersensitivity-autoimmunity-t1",
+      "slug": "type-i-hypersensitivity",
+      "title": "Type I hypersensitivity",
+      "tier": "A",
+      "bloom_level": "apply",
+      "summary": "IgE, mast cells, histamine and anaphylaxis.",
+      "video_id": null
+    },
+    {
+      "id": "m8-hypersensitivity-autoimmunity-t2",
+      "slug": "type-ii-and-iii-hypersensitivity",
+      "title": "Type II and III hypersensitivity",
+      "tier": "A",
+      "bloom_level": "analyze",
+      "summary": "Antibody-mediated cell damage and immune complex disease.",
+      "video_id": null
+    },
+    {
+      "id": "m8-hypersensitivity-autoimmunity-t3",
+      "slug": "type-iv-hypersensitivity",
+      "title": "Type IV hypersensitivity",
+      "tier": "A",
+      "bloom_level": "understand",
+      "summary": "T cell-mediated delayed reactions.",
+      "video_id": null
+    },
+    {
+      "id": "m8-hypersensitivity-autoimmunity-t4",
+      "slug": "autoimmunity-mechanisms",
+      "title": "Autoimmunity mechanisms",
+      "tier": "A",
+      "bloom_level": "analyze",
+      "summary": "Loss of tolerance, genetic susceptibility and environmental triggers.",
+      "video_id": null
+    },
+    {
+      "id": "m8-hypersensitivity-autoimmunity-t5",
+      "slug": "autoantibody-testing",
+      "title": "Autoantibody testing",
+      "tier": "A",
+      "bloom_level": "apply",
+      "summary": "ANA, rheumatoid factor, anti-CCP and organ-specific antibodies.",
+      "video_id": null
+    }
+  ],
+  "sections": {
+    "definitions": [
+      {
+        "term": "Hypersensitivity",
+        "definition": "Exaggerated or inappropriate immune response that causes tissue damage on exposure to an antigen that is usually harmless."
+      },
+      {
+        "term": "Sensitisation",
+        "definition": "Initial exposure to an allergen that induces allergen-specific IgE and primes mast cells for a subsequent immediate reaction."
+      },
+      {
+        "term": "Immune complex",
+        "definition": "Lattice of antigen and antibody that may circulate and deposit in tissues, activating complement and causing inflammation."
+      },
+      {
+        "term": "Autoimmunity",
+        "definition": "Immune response directed against the body's own tissues because self-tolerance has failed."
+      },
+      {
+        "term": "Immune tolerance",
+        "definition": "State in which the immune system does not mount a damaging response against a particular antigen, especially self antigens."
+      },
+      {
+        "term": "Autoantibody",
+        "definition": "Antibody that binds a self antigen and may be a marker of autoimmune disease or, in some cases, directly pathogenic."
+      }
+    ],
+    "lab_principle": "",
+    "reagents": [],
+    "procedure": [],
+    "formulas": [],
+    "reference_ranges": [],
+    "clinical_significance": [],
+    "common_errors": [],
+    "quality_control": [],
+    "revision_notes": [
+      "This is an outline chapter. The verified scope is the 5 topics listed above.",
+      "Detailed theory, practical procedure and a full question bank are being authored.",
+      "Use the practice MCQ and viva questions to check recall before moving on.",
+      "Type I hypersensitivity is IgE and mast cell mediated and occurs within minutes, whereas type IV is T-cell mediated and peaks at 48 to 72 hours.",
+      "Type II antibodies bind cell-surface or matrix antigens, while type III disease is caused by circulating immune complexes that deposit in tissues.",
+      "ANA is a sensitive screening test but not specific; titre, pattern, specific antibodies and clinical features determine its significance.",
+      "Rheumatoid factor is sensitive but not specific for rheumatoid arthritis, whereas anti-CCP is more specific and may predict erosive disease."
+    ],
+    "theory": [
+      {
+        "heading": "The four types of hypersensitivity",
+        "tier": "A",
+        "bloom_level": "analyze",
+        "body": "Hypersensitivity reactions are classified by mechanism. Type I is immediate IgE-mediated allergy. Allergen cross-links IgE on mast cells and basophils, triggering release of histamine, tryptase, leukotrienes and prostaglandins within minutes. It causes urticaria, rhinitis, asthma and, at worst, anaphylaxis. Type II is antibody-mediated damage to cells or extracellular matrix. IgG or IgM bind surface antigens, activate complement or recruit effector cells, as in autoimmune haemolytic anaemia, Goodpasture disease and haemolytic disease of the newborn. Type III is immune complex disease. Circulating complexes deposit in small vessels, activate complement and attract neutrophils, producing vasculitis, serum sickness and lupus nephritis. Type IV is T-cell mediated and delayed, peaking after forty-eight to seventy-two hours. Sensitised T cells release cytokines and recruit macrophages, as in contact dermatitis, tuberculosis granulomas and drug reactions. Laboratory support differs by type: specific IgE and tryptase for type I, direct antiglobulin tests and autoantibodies for type II, complement and cryoglobulins for type III, and interferon gamma release or patch testing for type IV. The timing and history remain central to interpretation.",
+        "source": "Abbas AK, Lichtman AH, Pillai S. Cellular and Molecular Immunology. Elsevier."
+      },
+      {
+        "heading": "Autoantibody testing and interpretation",
+        "tier": "A",
+        "bloom_level": "apply",
+        "body": "Autoantibody testing starts with a sensitive screening test and proceeds to specific assays when the clinical probability is sufficient. Antinuclear antibody testing by indirect immunofluorescence on HEp-2 cells is the standard screen for systemic autoimmune disease. The report should include titre and pattern, because a low titre can occur in healthy people and pattern gives clues such as homogeneous staining in lupus or centromere staining in limited scleroderma. Specific antibodies are then tested by ELISA, line immunoassay or other methods: anti-double-stranded DNA and anti-Sm for lupus, anti-Ro and anti-La for Sjogren syndrome, anti-Scl-70 for diffuse scleroderma and anti-Jo-1 for myositis. Rheumatoid factor is usually an IgM antibody against the Fc portion of IgG; it is sensitive but not specific for rheumatoid arthritis. Anti-cyclic citrullinated peptide is more specific and may predict erosive disease. Organ-specific tests include anti-thyroid peroxidase, anti-gastric parietal cell and anti-glomerular basement membrane antibodies. Pre-analytically, serum is preferred, haemolysis and lipaemia should be avoided, and samples should be stored appropriately. Post-analytically, results must be interpreted against pretest probability, because a positive test in a low-risk patient is often false positive.",
+        "source": "McPherson RA, Pincus MR. Henry's Clinical Diagnosis and Management by Laboratory Methods. Elsevier."
+      },
+      {
+        "heading": "Tolerance failure and serological pitfalls",
+        "tier": "B",
+        "bloom_level": "evaluate",
+        "body": "Autoimmunity arises when self-tolerance fails. Central tolerance deletes strongly self-reactive T and B cells in the thymus and bone marrow, but not every self-antigen is expressed there; the transcription regulator AIRE helps present many tissue antigens in the thymus, and its deficiency causes autoimmune polyendocrine syndrome type 1. Peripheral tolerance adds safety through regulatory T cells, anergy, clonal deletion and immune privilege. Genetic susceptibility is strongest at HLA loci: HLA-DR4 is associated with rheumatoid arthritis, HLA-B27 with ankylosing spondylitis and HLA-DQ2 or DQ8 with coeliac disease. Environmental triggers include infection, smoking, ultraviolet light and some drugs. Molecular mimicry, epitope spreading and bystander activation are proposed mechanisms. Laboratory pitfalls are common. Antinuclear antibody and rheumatoid factor can be positive in infection, malignancy, ageing and drug effects, so neither diagnoses disease alone. Anti-double-stranded DNA and complement are more useful for monitoring lupus activity than for screening. Drug-induced lupus often gives anti-histone antibodies. Line immunoassays can show cross-reactive bands, and a negative result does not exclude seronegative disease. Diagnosis requires compatible clinical features plus laboratory evidence.",
+        "source": "Kindt TJ, Goldsby RA, Osborne BA, Kuby J. Kuby Immunology. Macmillan."
+      }
+    ]
+  },
+  "mcqs": [
+    {
+      "id": "m8-hypersensitivity-autoimmunity-q01",
+      "stem": "Type I hypersensitivity is mediated by:",
+      "options": [
+        "IgG and complement",
+        "IgE and mast cells",
+        "Immune complexes",
+        "T cells"
+      ],
+      "correct_index": 1,
+      "explanation": "Allergen cross-links IgE on mast cells, triggering degranulation and release of histamine and other mediators within minutes.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "easy",
+      "source_type": "practice_question",
+      "source_reference": ""
+    }
+  ],
+  "exam_questions": [
+    {
+      "id": "m8-hypersensitivity-autoimmunity-e01",
+      "question": "Describe the four types of hypersensitivity reaction with one clinical example of each.",
+      "marks": 10,
+      "type": "long_answer",
+      "answer": "Type I is IgE-mediated immediate hypersensitivity, e.g. anaphylaxis. Type II is antibody-mediated cell destruction, e.g. autoimmune haemolytic anaemia. Type III is immune complex deposition, e.g. systemic lupus erythematosus. Type IV is T cell-mediated delayed hypersensitivity, e.g. contact dermatitis or tuberculosis granuloma.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "source_type": "practice_question",
+      "source_reference": ""
+    }
+  ],
+  "viva": [
+    {
+      "id": "m8-hypersensitivity-autoimmunity-v01",
+      "question": "What is the difference between type II and type III hypersensitivity?",
+      "answer": "Type II antibodies bind antigens on cell surfaces or matrices; type III involves circulating immune complexes that deposit in tissues.",
+      "bloom_level": "understand",
+      "tier": "A"
+    },
+    {
+      "id": "m8-hypersensitivity-autoimmunity-v02",
+      "question": "What is the significance of a positive ANA test?",
+      "answer": "It is a sensitive screening test for systemic autoimmune disease but is not specific; titre, pattern and clinical context determine significance.",
+      "bloom_level": "understand",
+      "tier": "A"
+    }
+  ],
+  "practicals": [],
+  "checklist": [
+    "Read each listed topic and write a one-line summary.",
+    "Define the key terms in your own words.",
+    "Attempt the practice MCQ and review the explanation.",
+    "Answer the viva questions aloud without looking at the model answers."
+  ],
+  "sources": [
+    "Abbas AK, Lichtman AH, Pillai S. Cellular and Molecular Immunology. Elsevier.",
+    "Kindt TJ, Goldsby RA, Osborne BA, Kuby J. Kuby Immunology. Macmillan.",
+    "Clinical and Laboratory Standards Institute. Detection and Quantitation of Immunoglobulins.",
+    "World Health Organization. Manual for the Laboratory Diagnosis of Immunological Disorders."
+  ],
+  "subject_id": "mimmunology_serology"
+}

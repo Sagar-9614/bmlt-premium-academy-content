@@ -1,0 +1,211 @@
+{
+  "id": "m4-semen-analysis",
+  "slug": "m4-semen-analysis",
+  "title": "Semen Analysis and Fertility Testing",
+  "subtitle": "WHO semen parameters and interpretation",
+  "tier": "A",
+  "scope_label": "core",
+  "order": 6,
+  "estimated_minutes": 75,
+  "content_status": "expanded",
+  "version": 2,
+  "objectives": [
+    "Explain collection and transport",
+    "Explain macroscopic examination",
+    "Explain microscopic examination",
+    "Explain wHO reference limits",
+    "Explain fertility testing"
+  ],
+  "bloom": {
+    "understand": [
+      "Macroscopic examination"
+    ],
+    "apply": [
+      "Collection and transport",
+      "Microscopic examination"
+    ],
+    "analyze": [
+      "WHO reference limits"
+    ],
+    "evaluate": [
+      "Fertility testing"
+    ]
+  },
+  "topics": [
+    {
+      "id": "m4-semen-analysis-t1",
+      "slug": "collection-and-transport",
+      "title": "Collection and transport",
+      "tier": "A",
+      "bloom_level": "apply",
+      "summary": "Abstinence, container, temperature and delivery time.",
+      "video_id": null
+    },
+    {
+      "id": "m4-semen-analysis-t2",
+      "slug": "macroscopic-examination",
+      "title": "Macroscopic examination",
+      "tier": "A",
+      "bloom_level": "understand",
+      "summary": "Volume, colour, viscosity, pH and liquefaction.",
+      "video_id": null
+    },
+    {
+      "id": "m4-semen-analysis-t3",
+      "slug": "microscopic-examination",
+      "title": "Microscopic examination",
+      "tier": "A",
+      "bloom_level": "apply",
+      "summary": "Concentration, motility, vitality, morphology and round cells.",
+      "video_id": null
+    },
+    {
+      "id": "m4-semen-analysis-t4",
+      "slug": "who-reference-limits",
+      "title": "WHO reference limits",
+      "tier": "A",
+      "bloom_level": "analyze",
+      "summary": "Lower reference limits and their interpretation.",
+      "video_id": null
+    },
+    {
+      "id": "m4-semen-analysis-t5",
+      "slug": "fertility-testing",
+      "title": "Fertility testing",
+      "tier": "A",
+      "bloom_level": "evaluate",
+      "summary": "Repeat analysis, antisperm antibodies and referral criteria.",
+      "video_id": null
+    }
+  ],
+  "sections": {
+    "definitions": [
+      {
+        "term": "Oligozoospermia",
+        "definition": "A sperm concentration below the lower reference limit in the ejaculate."
+      },
+      {
+        "term": "Azoospermia",
+        "definition": "Absence of spermatozoa in the ejaculate, confirmed by examination of a centrifuged sample."
+      },
+      {
+        "term": "Asthenozoospermia",
+        "definition": "Reduced sperm motility, particularly progressive motility, below the applicable reference limit."
+      },
+      {
+        "term": "Teratozoospermia",
+        "definition": "An increased proportion of spermatozoa with abnormal morphology on strict assessment."
+      },
+      {
+        "term": "Liquefaction",
+        "definition": "The process by which the seminal coagulum becomes liquid, normally within about an hour of ejaculation."
+      },
+      {
+        "term": "Strict morphology",
+        "definition": "A standardised method of sperm morphology assessment that classifies sperm against strict shape criteria rather than loose descriptive categories."
+      }
+    ],
+    "lab_principle": "",
+    "reagents": [],
+    "procedure": [],
+    "formulas": [],
+    "reference_ranges": [],
+    "clinical_significance": [],
+    "common_errors": [],
+    "quality_control": [],
+    "revision_notes": [
+      "This is an outline chapter. The verified scope is the 5 topics listed above.",
+      "Detailed theory, practical procedure and a full question bank are being authored.",
+      "Use the practice MCQ and viva questions to check recall before moving on.",
+      "Collect semen after two to seven days of abstinence and deliver it within about an hour at body temperature.",
+      "The first portion of the ejaculate is richest in sperm, so incomplete collection can falsely lower the count.",
+      "Azoospermia should be confirmed on a centrifuged sample before it is reported.",
+      "WHO lower reference limits are fifth-centile values from fertile men, not diagnostic thresholds for infertility."
+    ],
+    "theory": [
+      {
+        "heading": "Spermatogenesis and specimen collection",
+        "tier": "A",
+        "bloom_level": "apply",
+        "body": "Semen is a complex fluid produced by the testes, epididymides, prostate, seminal vesicles and bulbourethral glands. Spermatozoa are formed in the seminiferous tubules, mature in the epididymis and are suspended in seminal plasma at ejaculation. Because sperm quality varies with abstinence, illness, temperature and time since collection, standardisation is essential. The World Health Organization recommends an abstinence period of two to seven days, collection by masturbation into a sterile wide-mouthed container, and complete collection of the ejaculate, since the first portion is richest in sperm. The specimen should be delivered to the laboratory within about one hour and kept near body temperature, because cooling reduces motility and temperature shock can kill cells. Lubricants, condoms and interrupted coitus are unsuitable because they may contain spermicides or contaminate the sample. The container is labelled with the patient identity, collection time and abstinence period. If the result is abnormal, a repeat analysis after an appropriate interval is usually needed before clinical decisions are made. The laboratory should provide clear written instructions, a private collection room and a protocol for samples collected at home. Chain of custody and identity checks are essential when the result may be used for medico-legal or assisted reproduction purposes.",
+        "source": "WHO Laboratory Manual for the Examination and Processing of Human Semen, 6th ed."
+      },
+      {
+        "heading": "Macroscopic and microscopic examination",
+        "tier": "A",
+        "bloom_level": "understand",
+        "body": "Macroscopic examination records volume, colour, odour, pH, viscosity and liquefaction. Normal semen is greyish-opaque and liquefies within about an hour at room temperature; failure to liquefy may reflect prostatic dysfunction. Volume is measured in a graduated container, and pH is measured after liquefaction because the clot may be alkaline. Microscopic examination begins with a well-mixed sample and a wet preparation. Sperm concentration is counted in an improved Neubauer haemocytometer after appropriate dilution, and total sperm number is concentration multiplied by volume. Motility is graded as progressive, non-progressive or immotile, and the percentage of progressively motile sperm is reported. Vitality distinguishes live from dead sperm, usually with eosin-nigrosin staining, and is important when motility is very low. Morphology is assessed on a stained smear using strict criteria; the presence of normal forms is reported as a percentage. Round cells, which may be leukocytes or immature germ cells, are counted and differentiated because significant leukocytospermia suggests genital tract inflammation. The WHO manual provides lower reference limits derived from fertile populations; for concentration the lower fifth-centile limit is 16 million per millilitre, but values below any limit do not by themselves prove infertility.",
+        "source": "WHO Laboratory Manual for the Examination and Processing of Human Semen, 6th ed.; Henry's Clinical Diagnosis and Management by Laboratory Methods"
+      },
+      {
+        "heading": "Interpretation, fertility testing and quality control",
+        "tier": "B",
+        "bloom_level": "evaluate",
+        "body": "Interpretation requires the whole profile rather than a single number. Azoospermia is the absence of spermatozoa in the ejaculate and should be confirmed by centrifuging the sample and examining the pellet; obstructive and non-obstructive causes require clinical and hormonal evaluation. Oligozoospermia is a low concentration, asthenozoospermia is reduced motility and teratozoospermia is abnormal morphology; combinations are common. A single abnormal result does not diagnose infertility because biological variation is substantial, and the reference limits are lower fifth-centile values from fertile men, not thresholds that separate fertile from infertile. Repeat analysis after an appropriate interval, together with assessment of the partner, is standard. Antisperm antibodies can be screened by the mixed antiglobulin reaction or immunobead test when there is unexplained infertility or sperm agglutination. Post-vasectomy specimens are examined for persistence of sperm after the agreed waiting period, and azoospermia must be confirmed according to local protocol. Quality control includes duplicate chamber counts, trained observers, regular calibration of the microscope and participation in external assessment. Pre-analytical factors such as delayed delivery, cold exposure and incomplete collection can mimic pathology, so the laboratory should record them and interpret the result cautiously.",
+        "source": "WHO Laboratory Manual for the Examination and Processing of Human Semen, 6th ed.; Henry's Clinical Diagnosis and Management by Laboratory Methods"
+      }
+    ]
+  },
+  "mcqs": [
+    {
+      "id": "m4-semen-analysis-q01",
+      "stem": "The WHO 2021 lower reference limit for sperm concentration is:",
+      "options": [
+        "10 million/mL",
+        "15 million/mL",
+        "16 million/mL",
+        "20 million/mL"
+      ],
+      "correct_index": 2,
+      "explanation": "The WHO 6th edition lower fifth-centile reference limit is 16 million spermatozoa per mL; values below this do not by themselves prove infertility.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "medium",
+      "source_type": "practice_question",
+      "source_reference": ""
+    }
+  ],
+  "exam_questions": [
+    {
+      "id": "m4-semen-analysis-e01",
+      "question": "Describe a basic semen analysis and explain why a single abnormal result does not diagnose infertility.",
+      "marks": 10,
+      "type": "long_answer",
+      "answer": "A basic analysis measures volume, pH, concentration, total sperm number, progressive motility, vitality and morphology after a standard abstinence period. Reference limits are fifth-centile values from fertile populations, and biological variation is substantial, so an abnormal result should be repeated after an appropriate interval and interpreted with the partner's assessment.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "source_type": "practice_question",
+      "source_reference": ""
+    }
+  ],
+  "viva": [
+    {
+      "id": "m4-semen-analysis-v01",
+      "question": "Why must semen be kept at body temperature during transport?",
+      "answer": "Temperature shock reduces motility and can cause false low motility results.",
+      "bloom_level": "understand",
+      "tier": "A"
+    },
+    {
+      "id": "m4-semen-analysis-v02",
+      "question": "What is azoospermia?",
+      "answer": "Absence of spermatozoa in the ejaculate, which requires confirmation on a centrifuged sample and evaluation for obstructive or non-obstructive causes.",
+      "bloom_level": "understand",
+      "tier": "A"
+    }
+  ],
+  "practicals": [],
+  "checklist": [
+    "Read each listed topic and write a one-line summary.",
+    "Define the key terms in your own words.",
+    "Attempt the practice MCQ and review the explanation.",
+    "Answer the viva questions aloud without looking at the model answers."
+  ],
+  "sources": [
+    "Henry JB. Clinical Diagnosis and Management by Laboratory Methods. Elsevier.",
+    "World Health Organization. Manual of Basic Techniques for a Health Laboratory. 2nd ed.",
+    "Clinical and Laboratory Standards Institute. Urinalysis and Body Fluids.",
+    "World Health Organization. WHO Laboratory Manual for the Examination and Processing of Human Semen. 6th ed."
+  ],
+  "subject_id": "mclinical_pathology"
+}

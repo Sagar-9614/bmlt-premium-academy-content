@@ -1,0 +1,11 @@
+{
+  "id": "mclinical_pathology",
+  "slug": "clinical-pathology",
+  "title": "Clinical Pathology",
+  "subtitle": "Urine, stool, body fluids and bedside testing",
+  "color_hex": "#8B4513",
+  "icon": "science",
+  "module_number": 4,
+  "order": 4,
+  "content_status": "expanded"
+}

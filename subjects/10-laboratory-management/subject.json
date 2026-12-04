@@ -1,0 +1,11 @@
+{
+  "id": "mlaboratory_management",
+  "slug": "laboratory-management",
+  "title": "Laboratory Management",
+  "subtitle": "Quality, people, data and resources",
+  "color_hex": "#B7791F",
+  "icon": "management",
+  "module_number": 10,
+  "order": 10,
+  "content_status": "expanded"
+}

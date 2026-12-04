@@ -1,0 +1,209 @@
+{
+  "id": "m9-human-resources",
+  "slug": "m9-human-resources",
+  "title": "Human Resource Management and Training",
+  "subtitle": "The right people, trained well",
+  "tier": "A",
+  "scope_label": "core",
+  "order": 3,
+  "estimated_minutes": 75,
+  "content_status": "expanded",
+  "version": 2,
+  "objectives": [
+    "Explain staffing and job descriptions",
+    "Explain induction and training",
+    "Explain competency assessment",
+    "Explain performance appraisal",
+    "Explain staff safety and wellbeing"
+  ],
+  "bloom": {
+    "understand": [
+      "Staffing and job descriptions",
+      "Staff safety and wellbeing"
+    ],
+    "apply": [
+      "Induction and training",
+      "Competency assessment"
+    ],
+    "evaluate": [
+      "Performance appraisal"
+    ]
+  },
+  "topics": [
+    {
+      "id": "m9-human-resources-t1",
+      "slug": "staffing-and-job-descriptions",
+      "title": "Staffing and job descriptions",
+      "tier": "A",
+      "bloom_level": "understand",
+      "summary": "Roles, qualifications and competence requirements.",
+      "video_id": null
+    },
+    {
+      "id": "m9-human-resources-t2",
+      "slug": "induction-and-training",
+      "title": "Induction and training",
+      "tier": "A",
+      "bloom_level": "apply",
+      "summary": "Initial training, supervision and sign-off.",
+      "video_id": null
+    },
+    {
+      "id": "m9-human-resources-t3",
+      "slug": "competency-assessment",
+      "title": "Competency assessment",
+      "tier": "A",
+      "bloom_level": "apply",
+      "summary": "Direct observation, blind samples and periodic review.",
+      "video_id": null
+    },
+    {
+      "id": "m9-human-resources-t4",
+      "slug": "performance-appraisal",
+      "title": "Performance appraisal",
+      "tier": "A",
+      "bloom_level": "evaluate",
+      "summary": "Objectives, feedback and development plans.",
+      "video_id": null
+    },
+    {
+      "id": "m9-human-resources-t5",
+      "slug": "staff-safety-and-wellbeing",
+      "title": "Staff safety and wellbeing",
+      "tier": "A",
+      "bloom_level": "understand",
+      "summary": "Immunisation, exposure management and workload.",
+      "video_id": null
+    }
+  ],
+  "sections": {
+    "definitions": [
+      {
+        "term": "Job description",
+        "definition": "Document defining a post's title, purpose, duties, reporting relationship, qualifications, competencies and accountability."
+      },
+      {
+        "term": "Competency assessment",
+        "definition": "Documented evaluation of whether a staff member can perform assigned tasks correctly, consistently and safely."
+      },
+      {
+        "term": "Induction",
+        "definition": "Structured introduction of a new employee to the organisation, quality system, safety rules and specific work area."
+      },
+      {
+        "term": "Performance appraisal",
+        "definition": "Periodic, documented review of an employee's work against agreed objectives and expected standards of conduct."
+      },
+      {
+        "term": "Continuing professional development",
+        "definition": "Ongoing learning and training that maintains and improves a professional's knowledge and skills after initial qualification."
+      },
+      {
+        "term": "Skill mix",
+        "definition": "Combination of qualifications, experience and competencies within a team, balanced against the work required."
+      }
+    ],
+    "lab_principle": "",
+    "reagents": [],
+    "procedure": [],
+    "formulas": [],
+    "reference_ranges": [],
+    "clinical_significance": [],
+    "common_errors": [],
+    "quality_control": [],
+    "revision_notes": [
+      "This is an outline chapter. The verified scope is the 5 topics listed above.",
+      "Detailed theory, practical procedure and a full question bank are being authored.",
+      "Use the practice MCQ and viva questions to check recall before moving on.",
+      "Staffing should be based on workload, test complexity, operating hours and skill mix, not only on the number of benches.",
+      "A job description defines duties, qualifications, reporting lines and accountability and supports fair recruitment and appraisal.",
+      "Competency assessment should use several methods, including direct observation, quality control review, blind samples and problem-solving.",
+      "Competency must be reassessed after a method change, after a long absence and at defined intervals, with records of remedial training."
+    ],
+    "theory": [
+      {
+        "heading": "Staffing, job descriptions and organisation",
+        "tier": "A",
+        "bloom_level": "understand",
+        "body": "Human resource management matches staff numbers, skills and responsibilities to the workload and service requirements. Staffing calculations consider test volume, complexity, operating hours, leave, training and emergencies, not just the number of benches. A job description defines the title, reporting relationship, purpose, duties, qualifications, required competencies, accountability and safety responsibilities. A person specification lists essential and desirable attributes. Recruitment should verify identity, qualifications, registration and previous experience, and follow fair, documented processes. Induction introduces the organisation, quality system, safety rules, confidentiality, fire and emergency procedures, and the specific section. It should be recorded and evaluated, not left to informal shadowing. Clear reporting lines and delegated authority prevent confusion about who may release results, approve documents or authorise overtime. Staff retention depends on reasonable workload, career progression, recognition, fair rostering and a culture where errors can be reported without blame. Succession planning reduces dependence on one expert. In the laboratory, understaffing increases pre-analytical error, delays critical results and encourages shortcuts, so staffing decisions are quality decisions as well as financial ones.",
+        "source": "World Health Organization. Laboratory Quality Management System: Handbook."
+      },
+      {
+        "heading": "Training and competency assessment",
+        "tier": "A",
+        "bloom_level": "apply",
+        "body": "Training builds the knowledge and skill needed for safe independent work, while competency assessment verifies that the person can apply them consistently. A training plan identifies induction needs, method-specific training, safety training and continuing development. Method training should cover principles, specimen requirements, operation, calibration, quality control, maintenance, troubleshooting, reporting and limitations. Competency assessment uses several methods rather than a single written test: direct observation of routine work, review of results and quality control, blind or proficiency samples, problem-solving scenarios, and records of turnaround and error rates. Assessment should occur before independent work, at defined intervals afterwards, after a method or instrument change, and after a long absence. Assessors must be competent themselves and should use a documented checklist with defined acceptance criteria. Remedial training and reassessment are recorded when performance is unsatisfactory. Continuing professional development keeps staff current with new methods and regulations. In many laboratories, competency records are a frequent accreditation review point, and missing or generic records suggest that training is not truly controlled. Assessors should give feedback and document the outcome.",
+        "source": "International Organization for Standardization. ISO 15189:2022 Medical Laboratories."
+      },
+      {
+        "heading": "Appraisal, safety and staff wellbeing",
+        "tier": "B",
+        "bloom_level": "evaluate",
+        "body": "Performance appraisal is a structured review of an employee's work against agreed objectives and expected behaviours. It should be regular, documented and based on evidence such as quality indicators, competency results, attendance, incident reports and feedback from colleagues and clinicians. The appraisal meeting identifies achievements, discusses difficulties, sets realistic goals and agrees a development plan. It is not a substitute for immediate feedback when a serious problem occurs, and disciplinary action should follow a separate fair process. Staff safety and wellbeing are management responsibilities. Biological, chemical, ergonomic, noise and stress hazards must be assessed and controlled, and staff should be offered vaccination, training in safe sharps practice and access to post-exposure care. Long shifts, heavy workload and poor communication contribute to errors and burnout. Workplace violence and harassment require clear reporting channels. Common appraisal failures include recency bias, vague criteria, no follow-up and ratings that do not match documented performance. A fair system links individual objectives to the laboratory's quality plan and gives staff a chance to respond. Appraisal records should be retained according to institutional policy.",
+        "source": "Clinical and Laboratory Standards Institute. Quality Management System documents."
+      }
+    ]
+  },
+  "mcqs": [
+    {
+      "id": "m9-human-resources-q01",
+      "stem": "Competency of laboratory staff should be assessed at least:",
+      "options": [
+        "Once at recruitment only",
+        "Annually and after significant changes",
+        "Every five years",
+        "Only when an error occurs"
+      ],
+      "correct_index": 1,
+      "explanation": "Accreditation standards require initial and ongoing competency assessment, typically annually, and after new methods, instruments or prolonged absence.",
+      "bloom_level": "apply",
+      "tier": "A",
+      "difficulty": "easy",
+      "source_type": "practice_question",
+      "source_reference": ""
+    }
+  ],
+  "exam_questions": [
+    {
+      "id": "m9-human-resources-e01",
+      "question": "Describe how a laboratory ensures and documents staff competency.",
+      "marks": 10,
+      "type": "long_answer",
+      "answer": "Each role has a defined job description and training plan. New staff complete induction, supervised practice and a competency assessment before independent work. Ongoing assessment uses direct observation, blind samples, record review and examination, at least annually. Results, corrective actions and retraining are documented.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "source_type": "practice_question",
+      "source_reference": ""
+    }
+  ],
+  "viva": [
+    {
+      "id": "m9-human-resources-v01",
+      "question": "Why is competency assessment not the same as training?",
+      "answer": "Training transfers knowledge and skills; competency assessment verifies that the person can perform the task correctly and independently.",
+      "bloom_level": "understand",
+      "tier": "A"
+    },
+    {
+      "id": "m9-human-resources-v02",
+      "question": "What should happen after a staff member fails a competency assessment?",
+      "answer": "They should receive targeted retraining and supervised practice, followed by reassessment before resuming independent work.",
+      "bloom_level": "understand",
+      "tier": "A"
+    }
+  ],
+  "practicals": [],
+  "checklist": [
+    "Read each listed topic and write a one-line summary.",
+    "Define the key terms in your own words.",
+    "Attempt the practice MCQ and review the explanation.",
+    "Answer the viva questions aloud without looking at the model answers."
+  ],
+  "sources": [
+    "World Health Organization. Laboratory Quality Management System: Handbook.",
+    "International Organization for Standardization. ISO 15189: Medical Laboratories.",
+    "National Accreditation Board for Hospitals and Healthcare Providers. Laboratory Standards.",
+    "Burtis CA, Bruns DE. Tietz Fundamentals of Clinical Chemistry and Molecular Diagnostics."
+  ],
+  "subject_id": "mlaboratory_management"
+}

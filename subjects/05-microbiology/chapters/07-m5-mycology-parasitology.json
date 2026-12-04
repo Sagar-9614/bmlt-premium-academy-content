@@ -1,0 +1,209 @@
+{
+  "id": "m5-mycology-parasitology",
+  "slug": "m5-mycology-parasitology",
+  "title": "Medical Mycology and Parasitology",
+  "subtitle": "Fungi, protozoa and helminths",
+  "tier": "A",
+  "scope_label": "core",
+  "order": 7,
+  "estimated_minutes": 75,
+  "content_status": "expanded",
+  "version": 2,
+  "objectives": [
+    "Explain candida and Cryptococcus",
+    "Explain dermatophytes",
+    "Explain aspergillus and Mucorales",
+    "Explain malaria",
+    "Explain intestinal parasites"
+  ],
+  "bloom": {
+    "understand": [
+      "Dermatophytes",
+      "Intestinal parasites"
+    ],
+    "apply": [
+      "Candida and Cryptococcus",
+      "Malaria"
+    ],
+    "analyze": [
+      "Aspergillus and Mucorales"
+    ]
+  },
+  "topics": [
+    {
+      "id": "m5-mycology-parasitology-t1",
+      "slug": "candida-and-cryptococcus",
+      "title": "Candida and Cryptococcus",
+      "tier": "A",
+      "bloom_level": "apply",
+      "summary": "Yeast morphology, germ tube test and India ink preparation.",
+      "video_id": null
+    },
+    {
+      "id": "m5-mycology-parasitology-t2",
+      "slug": "dermatophytes",
+      "title": "Dermatophytes",
+      "tier": "A",
+      "bloom_level": "understand",
+      "summary": "KOH mount, culture and Trichophyton species.",
+      "video_id": null
+    },
+    {
+      "id": "m5-mycology-parasitology-t3",
+      "slug": "aspergillus-and-mucorales",
+      "title": "Aspergillus and Mucorales",
+      "tier": "A",
+      "bloom_level": "analyze",
+      "summary": "Septate versus non-septate hyphae and invasive disease.",
+      "video_id": null
+    },
+    {
+      "id": "m5-mycology-parasitology-t4",
+      "slug": "malaria",
+      "title": "Malaria",
+      "tier": "A",
+      "bloom_level": "apply",
+      "summary": "Thick and thin films, species identification and rapid tests.",
+      "video_id": null
+    },
+    {
+      "id": "m5-mycology-parasitology-t5",
+      "slug": "intestinal-parasites",
+      "title": "Intestinal parasites",
+      "tier": "A",
+      "bloom_level": "understand",
+      "summary": "Protozoa, helminth ova and larvae in stool.",
+      "video_id": null
+    }
+  ],
+  "sections": {
+    "definitions": [
+      {
+        "term": "Dimorphic fungus",
+        "definition": "A fungus that grows as a mould at ambient temperature and as a yeast at body temperature."
+      },
+      {
+        "term": "Germ tube",
+        "definition": "A short hyphal extension produced by a yeast cell, used to presumptively identify Candida albicans."
+      },
+      {
+        "term": "KOH mount",
+        "definition": "A wet preparation using potassium hydroxide to dissolve keratin and debris so that fungal elements become visible."
+      },
+      {
+        "term": "Septate hyphae",
+        "definition": "Fungal hyphae divided by cross-walls, typical of Aspergillus and many dermatophytes."
+      },
+      {
+        "term": "Trophozoite",
+        "definition": "The motile, feeding stage of a protozoan parasite, often seen in fresh stool or blood."
+      },
+      {
+        "term": "Parasitaemia",
+        "definition": "The proportion or number of red cells infected by malaria parasites, used to assess severity and response."
+      }
+    ],
+    "lab_principle": "",
+    "reagents": [],
+    "procedure": [],
+    "formulas": [],
+    "reference_ranges": [],
+    "clinical_significance": [],
+    "common_errors": [],
+    "quality_control": [],
+    "revision_notes": [
+      "This is an outline chapter. The verified scope is the 5 topics listed above.",
+      "Detailed theory, practical procedure and a full question bank are being authored.",
+      "Use the practice MCQ and viva questions to check recall before moving on.",
+      "India ink demonstrates the capsule of Cryptococcus as a clear halo against a dark background.",
+      "Aspergillus has septate hyphae with acute-angle branching, while Mucorales have broad, non-septate hyphae with right-angle branching.",
+      "Thick films are more sensitive for malaria, while thin films allow species identification and parasitaemia estimation.",
+      "Modified acid-fast staining is required for Cryptosporidium, Cyclospora and Cystoisospora."
+    ],
+    "theory": [
+      {
+        "heading": "Fungal morphology and laboratory diagnosis",
+        "tier": "A",
+        "bloom_level": "apply",
+        "body": "Fungi are eukaryotic organisms with chitin-containing cell walls. Yeasts are single cells that reproduce by budding, moulds form branching hyphae and mycelia, and dimorphic fungi grow as moulds at ambient temperature and as yeasts at body temperature. Candida species are common commensals that become pathogenic when mucosal barriers or immunity fail; Candida albicans forms germ tubes and true hyphae, and CHROMagar distinguishes species by colony colour. Cryptococcus neoformans is an encapsulated yeast that causes meningoencephalitis, especially in immunocompromised patients; India ink shows the capsule as a clear halo, and latex agglutination or lateral flow assays detect capsular antigen. Dermatophytes such as Trichophyton, Microsporum and Epidermophyton invade keratinised skin, hair and nails; potassium hydroxide mounts show branching septate hyphae, and culture identifies the species. Aspergillus species produce septate hyphae with acute-angle branching and can cause invasive pulmonary disease in neutropenic patients. Mucorales produce broad, ribbon-like, non-septate or sparsely septate hyphae with right-angle branching and cause rapidly progressive rhino-orbital disease, particularly in uncontrolled diabetes. Galactomannan and beta-D-glucan are adjunct markers, not stand-alone diagnoses. Culture, microscopy and clinical context must be combined, and antifungal susceptibility testing is increasingly important.",
+        "source": "Bailey & Scott's Diagnostic Microbiology; Koneman's Color Atlas and Textbook of Diagnostic Microbiology"
+      },
+      {
+        "heading": "Malaria diagnosis",
+        "tier": "A",
+        "bloom_level": "analyze",
+        "body": "Malaria is diagnosed by examining thick and thin blood films. The thick film is more sensitive because more blood is examined per field, while the thin film preserves red cell morphology and allows species identification and parasitaemia estimation. Films are stained with Giemsa at a controlled pH, or with Field stain in some laboratories, and examined under oil immersion. Plasmodium falciparum shows delicate ring forms, sometimes multiple per red cell, and banana-shaped gametocytes; high parasitaemia and schizonts in peripheral blood indicate severe disease. Plasmodium vivax shows larger rings, amoeboid trophozoites, Schuffner dots and relapse from hypnozoites. Plasmodium ovale and Plasmodium malariae have distinctive morphology, and Plasmodium knowlesi can resemble P. malariae. Rapid antigen tests detect histidine-rich protein 2 of P. falciparum or pan-species lactate dehydrogenase, but HRP-2 may persist after treatment and deletions can cause false negatives. Nucleic acid testing is useful for species confirmation, mixed infections and low parasitaemia. Quantitative parasitaemia helps assess severity and monitor response. Microscopy remains the reference method, and quality control includes stained reference slides and blinded re-reading.",
+        "source": "WHO Manual of Basic Techniques for a Health Laboratory; Garcia's Diagnostic Medical Parasitology"
+      },
+      {
+        "heading": "Intestinal parasites and quality control",
+        "tier": "B",
+        "bloom_level": "evaluate",
+        "body": "Intestinal parasites are diagnosed by stool microscopy, supported by concentration and special stains. Entamoeba histolytica trophozoites contain ingested red cells and cause dysentery and liver abscess; cysts have four nuclei. Giardia lamblia trophozoites are pear-shaped with two nuclei and a falling-leaf motility, and cysts are oval. Cryptosporidium, Cyclospora and Cystoisospora require modified acid-fast staining and can cause prolonged diarrhoea in immunocompromised patients. Helminth ova have characteristic sizes and shells: Ascaris lumbricoides produces thick-walled oval eggs, hookworm produces thin-shelled eggs, Trichuris produces barrel-shaped eggs with bipolar plugs, and Taenia produces radially striated eggs. Strongyloides stercoralis larvae may be seen in fresh stool and are better recovered by Baermann concentration or agar plate culture. Enterobius vermicularis eggs are collected by the Scotch tape test. Serology is useful for some tissue parasites but not for routine intestinal diagnosis. Concentrations increase sensitivity, but multiple specimens are still needed because egg excretion fluctuates. The laboratory must distinguish parasites from artefacts such as pollen, plant cells and starch granules, and should report the species and stage seen. Biosafety precautions apply to all stool specimens.",
+        "source": "Garcia's Diagnostic Medical Parasitology; WHO Manual of Basic Techniques for a Health Laboratory"
+      }
+    ]
+  },
+  "mcqs": [
+    {
+      "id": "m5-mycology-parasitology-q01",
+      "stem": "The gold standard for laboratory diagnosis of malaria is:",
+      "options": [
+        "Rapid antigen test",
+        "Thick and thin blood film microscopy",
+        "PCR",
+        "Bone marrow biopsy"
+      ],
+      "correct_index": 1,
+      "explanation": "Microscopy of thick and thin films allows species identification and parasite quantification; rapid tests and PCR are useful adjuncts but do not replace careful microscopy.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "easy",
+      "source_type": "practice_question",
+      "source_reference": ""
+    }
+  ],
+  "exam_questions": [
+    {
+      "id": "m5-mycology-parasitology-e01",
+      "question": "Describe the laboratory diagnosis of malaria and the significance of thick and thin films.",
+      "marks": 10,
+      "type": "long_answer",
+      "answer": "Thick films are more sensitive for detecting parasites because more blood is examined, while thin films preserve red cell morphology and allow species identification and parasitaemia estimation. Films are stained with Giemsa or Field stain. Rapid antigen tests and PCR may be used when microscopy is unavailable or for species confirmation.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "source_type": "practice_question",
+      "source_reference": ""
+    }
+  ],
+  "viva": [
+    {
+      "id": "m5-mycology-parasitology-v01",
+      "question": "What is a KOH mount used for?",
+      "answer": "It clears keratin and allows direct microscopic visualisation of fungal hyphae and spores in skin, hair and nail samples.",
+      "bloom_level": "understand",
+      "tier": "A"
+    },
+    {
+      "id": "m5-mycology-parasitology-v02",
+      "question": "How are septate and non-septate hyphae distinguished?",
+      "answer": "Septate hyphae have cross-walls and include Aspergillus; non-septate or sparsely septate broad ribbon-like hyphae suggest Mucorales.",
+      "bloom_level": "understand",
+      "tier": "A"
+    }
+  ],
+  "practicals": [],
+  "checklist": [
+    "Read each listed topic and write a one-line summary.",
+    "Define the key terms in your own words.",
+    "Attempt the practice MCQ and review the explanation.",
+    "Answer the viva questions aloud without looking at the model answers."
+  ],
+  "sources": [
+    "Collee JG, Fraser AG, Marmion BP, Simmons A. Mackie and McCartney Practical Medical Microbiology. Elsevier.",
+    "Koneman EW, Allen SD, Janda WM, et al. Koneman's Color Atlas and Textbook of Diagnostic Microbiology. Wolters Kluwer.",
+    "World Health Organization. Laboratory Biosafety Manual. 4th ed.",
+    "Clinical and Laboratory Standards Institute. Performance Standards for Antimicrobial Susceptibility Testing."
+  ],
+  "subject_id": "mmicrobiology"
+}

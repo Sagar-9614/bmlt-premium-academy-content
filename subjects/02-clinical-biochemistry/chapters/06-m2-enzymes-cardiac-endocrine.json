@@ -1,0 +1,226 @@
+{
+  "id": "m2-enzymes-cardiac-endocrine",
+  "slug": "m2-enzymes-cardiac-endocrine",
+  "title": "Enzymes, Cardiac Markers and Endocrinology",
+  "subtitle": "From troponin to TSH: immunoassay and enzyme kinetics",
+  "tier": "A",
+  "scope_label": "core",
+  "order": 6,
+  "estimated_minutes": 90,
+  "content_status": "expanded",
+  "version": 2,
+  "objectives": [
+    "Explain enzyme kinetics and units.",
+    "Explain cardiac troponin.",
+    "Explain other cardiac markers.",
+    "Explain hormone immunoassays.",
+    "Explain endocrine test interpretation."
+  ],
+  "bloom": {
+    "understand": [
+      "Enzyme kinetics and units"
+    ],
+    "apply": [
+      "Cardiac troponin",
+      "Hormone immunoassays"
+    ],
+    "analyze": [
+      "Other cardiac markers"
+    ],
+    "evaluate": [
+      "Endocrine test interpretation"
+    ]
+  },
+  "topics": [
+    {
+      "id": "m2-enzymes-cardiac-endocrine-t1",
+      "slug": "enzyme-kinetics-and-units",
+      "title": "Enzyme kinetics and units",
+      "tier": "A",
+      "bloom_level": "understand",
+      "summary": "Michaelis-Menten kinetics, international units and reaction conditions.",
+      "video_id": null
+    },
+    {
+      "id": "m2-enzymes-cardiac-endocrine-t2",
+      "slug": "cardiac-troponin",
+      "title": "Cardiac troponin",
+      "tier": "A",
+      "bloom_level": "apply",
+      "summary": "Troponin I and T, the 99th percentile and serial testing.",
+      "video_id": null
+    },
+    {
+      "id": "m2-enzymes-cardiac-endocrine-t3",
+      "slug": "other-cardiac-markers",
+      "title": "Other cardiac markers",
+      "tier": "B",
+      "bloom_level": "analyze",
+      "summary": "CK, CK-MB, myoglobin and natriuretic peptides.",
+      "video_id": null
+    },
+    {
+      "id": "m2-enzymes-cardiac-endocrine-t4",
+      "slug": "hormone-immunoassays",
+      "title": "Hormone immunoassays",
+      "tier": "A",
+      "bloom_level": "apply",
+      "summary": "Sandwich and competitive formats, calibration and interference.",
+      "video_id": null
+    },
+    {
+      "id": "m2-enzymes-cardiac-endocrine-t5",
+      "slug": "endocrine-test-interpretation",
+      "title": "Endocrine test interpretation",
+      "tier": "A",
+      "bloom_level": "evaluate",
+      "summary": "TSH, free T4, cortisol and dynamic tests.",
+      "video_id": null
+    }
+  ],
+  "sections": {
+    "definitions": [
+      {
+        "term": "Km",
+        "definition": "The substrate concentration at which an enzyme-catalysed reaction proceeds at half its maximal velocity; an inverse index of enzyme affinity for substrate."
+      },
+      {
+        "term": "International unit",
+        "definition": "The amount of enzyme that catalyses the conversion of one micromole of substrate per minute under defined conditions."
+      },
+      {
+        "term": "99th percentile upper reference limit",
+        "definition": "The concentration below which 99 percent of a healthy reference population lies, used as the threshold for abnormal cardiac troponin."
+      },
+      {
+        "term": "High-sensitivity troponin",
+        "definition": "A troponin assay that detects the protein in most healthy people and meets defined precision criteria at the 99th percentile upper reference limit."
+      },
+      {
+        "term": "Hook effect",
+        "definition": "A falsely low immunoassay result caused by very high analyte concentrations saturating the capture antibody, corrected by dilution and re-assay."
+      },
+      {
+        "term": "Heterophile antibody",
+        "definition": "An endogenous antibody that binds animal immunoglobulins used in immunoassays and can produce falsely high or low results."
+      }
+    ],
+    "lab_principle": "Enzyme activity is measured under standardised temperature, pH and substrate conditions and reported in international units per litre. Immunoassays use antibodies and labelled tracers to measure hormones and proteins. Heterophile antibodies, biotin and rheumatoid factor can cause interference; repeat testing with a different platform or dilution helps resolve discrepancies.",
+    "reagents": [],
+    "procedure": [],
+    "formulas": [],
+    "reference_ranges": [],
+    "clinical_significance": [
+      "A raised troponin indicates myocardial injury, not necessarily infarction; the clinical context determines the diagnosis.",
+      "TSH is the most sensitive first-line test for primary thyroid dysfunction because it changes logarithmically with free thyroid hormone."
+    ],
+    "common_errors": [
+      "Interpreting a single troponin without serial testing or clinical context.",
+      "Ignoring assay interference when a hormone result does not fit the clinical picture.",
+      "Using CK as a cardiac-specific marker without considering skeletal muscle injury."
+    ],
+    "quality_control": [
+      "Run immunoassay QC and monitor lot-to-lot variation.",
+      "Document sample timing for troponin and hormones.",
+      "Investigate discrepant results with dilution, alternative platform or heterophile blocking."
+    ],
+    "revision_notes": [
+      "Troponin is the preferred marker of myocardial injury.",
+      "High-sensitivity assays use the 99th percentile upper reference limit.",
+      "TSH is the first-line test for primary thyroid disease.",
+      "Biotin and heterophile antibodies can interfere with immunoassays.",
+      "Enzyme results are method-dependent; a value cannot be compared between laboratories unless the methods and reference intervals are harmonised.",
+      "Troponin above the 99th percentile is myocardial injury; the diagnosis of myocardial infarction additionally requires a dynamic change and evidence of ischaemia.",
+      "The hook effect should be suspected when a very high hormone concentration is expected clinically but the immunoassay gives a low result; dilute the sample and repeat.",
+      "TSH and free T4 should be interpreted together: a raised TSH with a low free T4 indicates primary hypothyroidism, while a low TSH with a low free T4 suggests central hypothyroidism."
+    ],
+    "theory": [
+      {
+        "heading": "Enzyme kinetics and activity units",
+        "tier": "A",
+        "bloom_level": "understand",
+        "body": "Plasma enzyme activity is measured as the rate at which substrate is converted to product under defined conditions. For many enzymes the relationship between substrate concentration and reaction rate is hyperbolic and is described by Michaelis-Menten kinetics, with Km the substrate concentration at half-maximal velocity and Vmax the maximal rate. When substrate is present in large excess, the reaction is zero order with respect to substrate and the rate depends on enzyme concentration, which is the condition used in most routine assays. Because activity depends on temperature, pH, substrate, cofactors and activators, results are comparable only when methods and units match. The international unit is the amount of enzyme that catalyses conversion of one micromole of substrate per minute, and activity is usually reported per litre. Isoenzymes catalyse the same reaction but differ in structure, kinetics and tissue distribution, which allows some tissue localisation. Many assays couple the primary reaction to a second reaction that produces NADH or a coloured dye, so the change in absorbance can be followed continuously. Pre-analytically, haemolysis, delayed separation and vigorous mixing can release enzymes from cells and falsely raise results.",
+        "source": "Tietz Fundamentals of Clinical Chemistry and Molecular Diagnostics"
+      },
+      {
+        "heading": "Cardiac troponin and the definition of infarction",
+        "tier": "A",
+        "bloom_level": "apply",
+        "body": "Cardiac troponin I and T are structural proteins of the cardiac contractile apparatus and are highly specific for myocardial injury. Modern high-sensitivity assays detect concentrations in most healthy people and report a 99th percentile upper reference limit from a reference population, with the assay's total imprecision at that limit defining its quality. A single value above the limit indicates injury; acute myocardial infarction requires a rise or fall in serial samples together with clinical evidence of ischaemia, such as symptoms, ECG changes or imaging. Serial testing intervals of one to three hours are used in accelerated algorithms, and the exact protocol depends on the guideline and assay. Troponin is also raised in myocarditis, pulmonary embolism, heart failure, sepsis, renal impairment and tachyarrhythmia, so the result must be interpreted with the clinical picture. Interference from heterophile antibodies, rheumatoid factor or fibrin can produce false positives, and assay-specific problems should be investigated when the result does not fit. Sex-specific 99th percentile values are used by many assays, and the limit must come from the assay and population that the laboratory serves. A troponin result should never be interpreted without the time of onset of symptoms.",
+        "source": "Henry's Clinical Diagnosis and Management by Laboratory Methods"
+      },
+      {
+        "heading": "Immunoassays and endocrine interpretation",
+        "tier": "B",
+        "bloom_level": "evaluate",
+        "body": "Immunoassays use antibodies to capture or compete for an analyte and a label to generate a signal. Sandwich assays use two antibodies against different epitopes and are suited to large molecules such as TSH, troponin and hCG; competitive assays use a labelled tracer and are used for small molecules such as free T4 and cortisol. Calibration converts signal to concentration, and the calibration curve must cover the clinically relevant range. Very high analyte concentrations can saturate the capture antibody and produce a falsely low result, the hook effect, which is resolved by dilution. Heterophile antibodies, rheumatoid factor, biotin supplements and assay-specific cross-reactivity can all distort results. Endocrine interpretation depends on the axis: TSH is the first-line test for primary thyroid disease because it responds logarithmically to free thyroid hormone, while cortisol and other hormones require timed samples and dynamic tests. Free hormone concentrations depend on binding proteins, so pregnancy, liver disease and nephrotic syndrome can change total levels without changing the free fraction. A result that conflicts with the clinical picture should trigger a review of sample timing, medication and assay interference before any treatment decision.",
+        "source": "Tietz Textbook of Clinical Chemistry and Molecular Diagnostics"
+      }
+    ]
+  },
+  "mcqs": [
+    {
+      "id": "m2-enzymes-cardiac-endocrine-q01",
+      "stem": "Which marker is most specific for myocardial injury?",
+      "options": [
+        "Total CK",
+        "AST",
+        "Lactate dehydrogenase",
+        "Cardiac troponin"
+      ],
+      "correct_index": 3,
+      "explanation": "Cardiac troponin I and T are expressed in cardiac muscle and are more specific than CK, AST or LDH.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "easy",
+      "source_type": "practice_question",
+      "source_reference": ""
+    }
+  ],
+  "exam_questions": [
+    {
+      "id": "m2-enzymes-cardiac-endocrine-e01",
+      "question": "Describe the use of cardiac troponin in the diagnosis of myocardial infarction.",
+      "answer": "Cardiac troponin is measured with a high-sensitivity assay and interpreted against the assay's 99th percentile upper reference limit. A rise and/or fall with at least one value above the limit, together with evidence of ischaemia (symptoms, ECG changes or imaging), defines myocardial infarction. Serial testing is required because troponin also rises in myocarditis, pulmonary embolism, sepsis, renal failure and heart failure. The delta change and clinical context distinguish acute injury from chronic elevation.",
+      "marks": 10,
+      "type": "long_answer",
+      "bloom_level": "understand",
+      "tier": "A",
+      "source_type": "practice_question",
+      "source_reference": ""
+    }
+  ],
+  "viva": [
+    {
+      "id": "m2-enzymes-cardiac-endocrine-v1",
+      "question": "Why is cardiac troponin preferred over CK-MB?",
+      "answer": "Troponin is more cardiospecific, remains elevated longer and detects smaller areas of injury.",
+      "bloom_level": "understand",
+      "tier": "A"
+    },
+    {
+      "id": "m2-enzymes-cardiac-endocrine-v2",
+      "question": "What is biotin interference?",
+      "answer": "High-dose biotin can interfere with streptavidin-biotin immunoassays, causing falsely high or low results depending on the assay format.",
+      "bloom_level": "understand",
+      "tier": "A"
+    }
+  ],
+  "practicals": [],
+  "checklist": [
+    "I can explain: Enzyme kinetics and units.",
+    "I can explain: Cardiac troponin.",
+    "I can explain: Other cardiac markers.",
+    "I can explain: Hormone immunoassays.",
+    "I can explain: Endocrine test interpretation.",
+    "I have attempted the practice MCQ and reviewed the explanation."
+  ],
+  "sources": [
+    "Rifai N, Horvath AR, Wittwer CT, eds. Tietz Textbook of Clinical Chemistry and Molecular Diagnostics. 6th ed. Elsevier.",
+    "Burtis CA, Bruns DE. Tietz Fundamentals of Clinical Chemistry and Molecular Diagnostics. 8th ed. Elsevier.",
+    "American Diabetes Association. Standards of Care in Diabetes.",
+    "KDIGO. Clinical Practice Guidelines for Kidney Disease.",
+    "World Health Organization. Use of Glycated Haemoglobin (HbA1c) in the Diagnosis of Diabetes Mellitus."
+  ],
+  "subject_id": "mclinical_biochemistry"
+}

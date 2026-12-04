@@ -1,0 +1,11 @@
+{
+  "id": "mimmunology_serology",
+  "slug": "immunology-serology",
+  "title": "Immunology and Serology",
+  "subtitle": "Immune recognition, disease and serological testing",
+  "color_hex": "#8E44AD",
+  "icon": "immunology",
+  "module_number": 9,
+  "order": 9,
+  "content_status": "expanded"
+}

@@ -1,0 +1,211 @@
+{
+  "id": "m6-histo-qc",
+  "slug": "m6-histo-qc",
+  "title": "Quality Control and Automation in Histopathology",
+  "subtitle": "Consistent diagnoses",
+  "tier": "A",
+  "scope_label": "core",
+  "order": 6,
+  "estimated_minutes": 75,
+  "content_status": "expanded",
+  "version": 2,
+  "objectives": [
+    "Explain pre-analytical quality",
+    "Explain turnaround time",
+    "Explain immunohistochemistry quality control",
+    "Explain external quality assessment",
+    "Explain automation"
+  ],
+  "bloom": {
+    "understand": [
+      "Turnaround time",
+      "Automation"
+    ],
+    "apply": [
+      "Pre-analytical quality"
+    ],
+    "analyze": [
+      "Immunohistochemistry quality control"
+    ],
+    "evaluate": [
+      "External quality assessment"
+    ]
+  },
+  "topics": [
+    {
+      "id": "m6-histo-qc-t1",
+      "slug": "pre-analytical-quality",
+      "title": "Pre-analytical quality",
+      "tier": "A",
+      "bloom_level": "apply",
+      "summary": "Fixation time, specimen orientation and block selection.",
+      "video_id": null
+    },
+    {
+      "id": "m6-histo-qc-t2",
+      "slug": "turnaround-time",
+      "title": "Turnaround time",
+      "tier": "A",
+      "bloom_level": "understand",
+      "summary": "Monitoring from receipt to report.",
+      "video_id": null
+    },
+    {
+      "id": "m6-histo-qc-t3",
+      "slug": "immunohistochemistry-quality-control",
+      "title": "Immunohistochemistry quality control",
+      "tier": "A",
+      "bloom_level": "analyze",
+      "summary": "Positive and negative controls and validation.",
+      "video_id": null
+    },
+    {
+      "id": "m6-histo-qc-t4",
+      "slug": "external-quality-assessment",
+      "title": "External quality assessment",
+      "tier": "A",
+      "bloom_level": "evaluate",
+      "summary": "Proficiency testing and peer review.",
+      "video_id": null
+    },
+    {
+      "id": "m6-histo-qc-t5",
+      "slug": "automation",
+      "title": "Automation",
+      "tier": "A",
+      "bloom_level": "understand",
+      "summary": "Tissue processors, stainers and digital pathology.",
+      "video_id": null
+    }
+  ],
+  "sections": {
+    "definitions": [
+      {
+        "term": "Quality control",
+        "definition": "The set of planned checks performed on each run, batch or instrument to confirm that it meets defined specifications."
+      },
+      {
+        "term": "Quality assurance",
+        "definition": "The broader programme that monitors and improves the quality of the whole laboratory pathway, including audits, indicators and competence assessment."
+      },
+      {
+        "term": "Turnaround time",
+        "definition": "The interval between a defined starting point, such as specimen receipt, and a defined endpoint, such as report authorisation."
+      },
+      {
+        "term": "Positive control",
+        "definition": "A tissue or sample with known expression of the target that confirms the antigen, reagents and detection system are working."
+      },
+      {
+        "term": "Negative control",
+        "definition": "A section treated identically but without the primary antibody, used to detect non-specific binding of the detection system."
+      },
+      {
+        "term": "External quality assessment",
+        "definition": "A programme in which an external body sends unknown samples and compares the laboratory's results with those of peer laboratories."
+      }
+    ],
+    "lab_principle": "",
+    "reagents": [],
+    "procedure": [],
+    "formulas": [],
+    "reference_ranges": [],
+    "clinical_significance": [],
+    "common_errors": [],
+    "quality_control": [],
+    "revision_notes": [
+      "This is an outline chapter. The verified scope is the 5 topics listed above.",
+      "Detailed theory, practical procedure and a full question bank are being authored.",
+      "Use the practice MCQ and viva questions to check recall before moving on.",
+      "Quality control checks each run, while quality assurance monitors the whole pathway through indicators, audits and competence assessment.",
+      "Immunohistochemistry needs a positive control to confirm antigen preservation and a negative control to detect non-specific binding.",
+      "Turnaround time should be measured from a defined start to a defined endpoint and reviewed by specimen type and priority.",
+      "Automation reduces manual variation but introduces reagent, loading, software and temperature failure modes that require validation and monitoring."
+    ],
+    "theory": [
+      {
+        "heading": "Quality management across the histopathology pathway",
+        "tier": "A",
+        "bloom_level": "understand",
+        "body": "Quality in histopathology is built into the whole pathway, not added at the end. A quality management system defines policies, responsibilities and procedures, and requires documentary evidence that they are followed. Pre-analytical quality covers patient identification, specimen collection, fixation, transport and accessioning. Analytical quality covers processing, embedding, sectioning, staining, immunohistochemistry and molecular testing. Post-analytical quality covers report accuracy, timeliness, delivery and retention. Quality control is the operational checking of each run, such as stains, controls and equipment, while quality assurance is the broader programme that reviews indicators, audits incidents and assesses competence. Accreditation against a recognised standard, such as ISO 15189 for medical laboratories, provides external scrutiny of the system. Key performance indicators may include turnaround time, block and slide error rates, amendment rates, frozen section concordance, immunohistochemistry control performance and external quality assessment scores. The laboratory should investigate failures, identify root causes and verify that corrective actions work. A culture in which staff report problems without blame is more effective than one that hides them. Management review closes the loop by acting on the findings.",
+        "source": "Bancroft's Theory and Practice of Histological Techniques; ISO 15189 medical laboratory requirements"
+      },
+      {
+        "heading": "Immunohistochemistry controls and validation",
+        "tier": "A",
+        "bloom_level": "apply",
+        "body": "Immunohistochemistry requires tight quality control because the result depends on antigen preservation, antibody specificity, detection chemistry and interpretation. Every staining run should include a positive control tissue with known expression of the target antigen and a negative control in which the primary antibody is omitted or replaced by an irrelevant antibody of the same species. The positive control confirms that the antigen survived fixation and processing and that the reagents worked; the negative control detects non-specific binding of the secondary antibody or detection system. New antibody lots, new detection systems and changes in antigen retrieval should be validated against the current method before routine use. The pathologist assesses intensity, proportion of positive cells, subcellular localisation and background. A weak or absent stain in a control invalidates the run, even if the patient's section looks convincing. External quality assessment schemes compare the laboratory's results with peer laboratories and are an important independent check. Digital pathology and automated stainers can improve consistency, but they still require validation, maintenance and review of images and outputs.",
+        "source": "Bancroft's Theory and Practice of Histological Techniques; College of American Pathologists laboratory accreditation standards"
+      },
+      {
+        "heading": "Turnaround time, audit and automation",
+        "tier": "B",
+        "bloom_level": "evaluate",
+        "body": "Turnaround time is a practical measure of service quality and a frequent source of clinical complaints. It should be defined from a clear starting point, such as specimen receipt, to a clear endpoint, such as report authorisation, and monitored by specimen type and priority. Delays commonly arise from incomplete request forms, late transport, inadequate fixation, processor downtime, batch staining, missing blocks, additional levels and unresolved queries. Monitoring median and high-percentile times, rather than only the average, reveals the cases that matter most. Audit should also examine diagnostic accuracy, frozen section concordance, report amendments, lost specimens and slide labelling errors. Automation reduces manual variation but introduces new failure modes: reagent carry-over, blocked probes, incorrect loading, software errors and temperature drift. Equipment must be maintained and performance verified, and staff must be trained and competency-assessed. External quality assessment and peer review provide independent feedback. When a discrepancy is found, the laboratory should correct the report, inform the clinician, review similar cases and change the process so that the error is less likely to recur.",
+        "source": "Bancroft's Theory and Practice of Histological Techniques; ISO 15189 medical laboratory requirements"
+      }
+    ]
+  },
+  "mcqs": [
+    {
+      "id": "m6-histo-qc-q01",
+      "stem": "The correct negative control for immunohistochemistry is a section that:",
+      "options": [
+        "Contains the target antigen",
+        "Is treated identically but omits the primary antibody",
+        "Is stained with haematoxylin only",
+        "Uses a different detection system"
+      ],
+      "correct_index": 1,
+      "explanation": "Omitting the primary antibody tests for non-specific binding of the secondary antibody or detection system; a positive control confirms that the antigen and reagents are working.",
+      "bloom_level": "analyze",
+      "tier": "A",
+      "difficulty": "medium",
+      "source_type": "practice_question",
+      "source_reference": ""
+    }
+  ],
+  "exam_questions": [
+    {
+      "id": "m6-histo-qc-e01",
+      "question": "Describe the quality control programme required for an immunohistochemistry laboratory.",
+      "marks": 10,
+      "type": "long_answer",
+      "answer": "Each stain run includes a positive control with known antigen expression and a negative control in which the primary antibody is omitted. Reagents are validated for specificity and sensitivity, and new lots are compared with previous lots. Slides are reviewed for background, intensity and appropriate localisation. The laboratory participates in EQA and audits concordance and turnaround time.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "source_type": "practice_question",
+      "source_reference": ""
+    }
+  ],
+  "viva": [
+    {
+      "id": "m6-histo-qc-v01",
+      "question": "Why is a positive control necessary in immunohistochemistry?",
+      "answer": "It confirms that the antigen is preserved and that the reagents and detection system are working on that run.",
+      "bloom_level": "understand",
+      "tier": "A"
+    },
+    {
+      "id": "m6-histo-qc-v02",
+      "question": "What is digital pathology?",
+      "answer": "Whole-slide imaging that allows remote viewing, archiving and computational analysis of histological slides.",
+      "bloom_level": "understand",
+      "tier": "A"
+    }
+  ],
+  "practicals": [],
+  "checklist": [
+    "Read each listed topic and write a one-line summary.",
+    "Define the key terms in your own words.",
+    "Attempt the practice MCQ and review the explanation.",
+    "Answer the viva questions aloud without looking at the model answers."
+  ],
+  "sources": [
+    "Bancroft JD, Gamble M. Theory and Practice of Histological Techniques. Elsevier.",
+    "Rosai J. Rosai and Ackerman's Surgical Pathology. Elsevier.",
+    "Nayar R, Wilbur DC. The Bethesda System for Reporting Cervical Cytology. Springer.",
+    "World Health Organization. Classification of Tumours series."
+  ],
+  "subject_id": "mhistopathology"
+}

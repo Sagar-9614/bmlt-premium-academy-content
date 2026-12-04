@@ -1,0 +1,211 @@
+{
+  "id": "m6-intro-histopathology",
+  "slug": "m6-intro-histopathology",
+  "title": "Introduction to Histopathology and Laboratory Safety",
+  "subtitle": "From biopsy to diagnosis",
+  "tier": "A",
+  "scope_label": "core",
+  "order": 1,
+  "estimated_minutes": 75,
+  "content_status": "expanded",
+  "version": 2,
+  "objectives": [
+    "Explain scope of histopathology",
+    "Explain specimen handling",
+    "Explain fixation principles",
+    "Explain laboratory safety",
+    "Explain documentation"
+  ],
+  "bloom": {
+    "remember": [
+      "Scope of histopathology"
+    ],
+    "understand": [
+      "Fixation principles"
+    ],
+    "apply": [
+      "Specimen handling",
+      "Laboratory safety"
+    ],
+    "evaluate": [
+      "Documentation"
+    ]
+  },
+  "topics": [
+    {
+      "id": "m6-intro-histopathology-t1",
+      "slug": "scope-of-histopathology",
+      "title": "Scope of histopathology",
+      "tier": "A",
+      "bloom_level": "remember",
+      "summary": "Surgical pathology, biopsy types and the diagnostic pathway.",
+      "video_id": null
+    },
+    {
+      "id": "m6-intro-histopathology-t2",
+      "slug": "specimen-handling",
+      "title": "Specimen handling",
+      "tier": "A",
+      "bloom_level": "apply",
+      "summary": "Reception, identification, gross examination and orientation.",
+      "video_id": null
+    },
+    {
+      "id": "m6-intro-histopathology-t3",
+      "slug": "fixation-principles",
+      "title": "Fixation principles",
+      "tier": "A",
+      "bloom_level": "understand",
+      "summary": "Formalin, buffered solutions and the aims of fixation.",
+      "video_id": null
+    },
+    {
+      "id": "m6-intro-histopathology-t4",
+      "slug": "laboratory-safety",
+      "title": "Laboratory safety",
+      "tier": "A",
+      "bloom_level": "apply",
+      "summary": "Formalin, xylene, sharps and chemical hazard control.",
+      "video_id": null
+    },
+    {
+      "id": "m6-intro-histopathology-t5",
+      "slug": "documentation",
+      "title": "Documentation",
+      "tier": "A",
+      "bloom_level": "evaluate",
+      "summary": "Accessioning, block and slide tracking and report filing.",
+      "video_id": null
+    }
+  ],
+  "sections": {
+    "definitions": [
+      {
+        "term": "Histopathology",
+        "definition": "The microscopic examination of tissue to identify disease, including inflammation, neoplasia, degeneration and developmental abnormalities."
+      },
+      {
+        "term": "Biopsy",
+        "definition": "A specimen of tissue removed from a living patient for diagnostic examination."
+      },
+      {
+        "term": "Gross examination",
+        "definition": "The macroscopic description and sampling of a specimen, including its size, shape, colour, consistency, margins and relationship to surrounding structures."
+      },
+      {
+        "term": "Accessioning",
+        "definition": "The process of registering a specimen in the laboratory, assigning a unique identifier and linking it to the request form and patient record."
+      },
+      {
+        "term": "Autolysis",
+        "definition": "Self-digestion of cells by their own enzymes after death or removal from the body, causing loss of nuclear and cytoplasmic detail."
+      },
+      {
+        "term": "Orientation",
+        "definition": "The marking and positioning of a specimen so that its anatomical relationships and surgical margins can be identified during gross examination and embedding."
+      }
+    ],
+    "lab_principle": "",
+    "reagents": [],
+    "procedure": [],
+    "formulas": [],
+    "reference_ranges": [],
+    "clinical_significance": [],
+    "common_errors": [],
+    "quality_control": [],
+    "revision_notes": [
+      "This is an outline chapter. The verified scope is the 5 topics listed above.",
+      "Detailed theory, practical procedure and a full question bank are being authored.",
+      "Use the practice MCQ and viva questions to check recall before moving on.",
+      "Histopathology preserves tissue architecture, so it can assess invasion, grading and margins; cytology examines individual cells without architecture.",
+      "An incisional biopsy samples part of a lesion, an excisional biopsy removes the whole lesion, and a core needle biopsy provides a narrow cylinder of tissue.",
+      "Correct specimen identification depends on agreement between the container label, request form and accession record; discrepancies must be resolved before processing.",
+      "Formalin is a carcinogen and xylene is neurotoxic and flammable; both require fume extraction, personal protective equipment, spill kits and documented waste disposal."
+    ],
+    "theory": [
+      {
+        "heading": "Scope of histopathology and the diagnostic pathway",
+        "tier": "A",
+        "bloom_level": "understand",
+        "body": "Histopathology is the branch of laboratory medicine that examines tissue to establish or exclude disease, grade tumours and assess margins. The diagnostic pathway begins when a clinician takes a biopsy and ends with a signed report that guides treatment. Biopsy types differ in the information they provide: an incisional biopsy removes part of a lesion, an excisional biopsy removes it whole, a core needle biopsy samples a narrow cylinder that preserves tissue architecture, and endoscopic or curettage specimens contain small fragments whose orientation may be lost. Cytology samples cells without architecture, whereas histology preserves the relationship between epithelium, stroma and vessels, which is essential for assessing invasion and grading. The medical laboratory technologist is responsible for correct reception, fixation, processing, sectioning and staining, and for maintaining the chain of identity at every step. A technically perfect slide is worthless if it belongs to the wrong patient, so accession numbers, block numbers and slide labels must agree. The pathologist integrates gross findings, microscopic features, ancillary tests and clinical information before issuing a report that carries legal and clinical weight.",
+        "source": "Rosai and Ackerman's Surgical Pathology; Bancroft's Theory and Practice of Histological Techniques"
+      },
+      {
+        "heading": "From specimen receipt to signed report",
+        "tier": "A",
+        "bloom_level": "apply",
+        "body": "Specimen handling begins at reception. The container must be labelled with the patient's name, identifier, anatomical site and laterality, and the request form must match it exactly. Containers should be wide-mouthed, leak-proof and filled with an appropriate volume of fixative; small biopsies need a marked cassette or lens paper to prevent loss. The specimen is described grossly, including dimensions, colour, consistency, lesions and margins, and is inked for orientation where relevant before being sampled into cassettes. Each cassette is processed through graded alcohols, a clearing agent and molten paraffin, then embedded so that the required surface faces the block. Sections are cut at 4-5 micrometres, floated onto a water bath, picked up on charged slides and stained with haematoxylin and eosin. The pathologist reviews the slides, may request levels, special stains, immunohistochemistry or molecular testing, and issues a report. Throughout, the laboratory records who handled the specimen and when, because traceability supports diagnosis, quality review and medico-legal defence. Rejecting an incorrectly labelled specimen, or resolving the problem before processing, is safer than proceeding.",
+        "source": "Bancroft's Theory and Practice of Histological Techniques; Rosai and Ackerman's Surgical Pathology"
+      },
+      {
+        "heading": "Laboratory safety and pre-analytical pitfalls",
+        "tier": "B",
+        "bloom_level": "analyze",
+        "body": "The histopathology laboratory carries chemical, biological and physical hazards. Formalin is a recognised carcinogen and irritant; its vapour must be controlled by local exhaust ventilation, closed containers and adequate room ventilation, and spills need a documented procedure with absorbent material and appropriate personal protective equipment. Xylene is flammable, neurotoxic and harmful to skin and eyes, so it is handled in a fume hood with gloves and eye protection, away from ignition sources. Sharps injuries are prevented by single-handed recapping, sharps containers placed at the point of use, and immediate reporting of exposure. Specimens are potentially infectious, so standard precautions apply to all, not only to known high-risk cases. Safety data sheets, training records, pregnancy risk assessments and waste segregation form part of the quality system. Pre-analytical error remains a major cause of wrong results: unlabelled containers, wrong fixative, delayed fixation, incomplete forms and misidentified blocks can all lead to a wrong or delayed diagnosis. A simple two-person or barcode check at accessioning, plus a policy for resolving discrepancies before any tissue is processed, prevents most serious incidents.",
+        "source": "Bancroft's Theory and Practice of Histological Techniques; laboratory safety guidance from WHO and national occupational health standards"
+      }
+    ]
+  },
+  "mcqs": [
+    {
+      "id": "m6-intro-histopathology-q01",
+      "stem": "The standard universal fixative for surgical specimens is:",
+      "options": [
+        "Absolute alcohol",
+        "10% neutral buffered formalin",
+        "Bouin solution",
+        "Glutaraldehyde"
+      ],
+      "correct_index": 1,
+      "explanation": "10% neutral buffered formalin cross-links proteins, preserves morphology and is compatible with most stains and immunohistochemistry; unbuffered formalin can form acid formalin pigment.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "easy",
+      "source_type": "practice_question",
+      "source_reference": ""
+    }
+  ],
+  "exam_questions": [
+    {
+      "id": "m6-intro-histopathology-e01",
+      "question": "Describe the handling of a surgical specimen from receipt to microscopic examination.",
+      "marks": 10,
+      "type": "long_answer",
+      "answer": "The specimen is received in a labelled container with a completed request form, accessioned, photographed if needed and examined grossly. Representative sections are taken, fixed in 10% neutral buffered formalin, processed through dehydration and clearing, embedded in paraffin, sectioned and stained with haematoxylin and eosin. The pathologist examines the slides and issues a report.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "source_type": "practice_question",
+      "source_reference": ""
+    }
+  ],
+  "viva": [
+    {
+      "id": "m6-intro-histopathology-v01",
+      "question": "Why is buffered formalin preferred to unbuffered formalin?",
+      "answer": "Buffering prevents acid formation and formalin pigment, better preserving cellular detail and antigenicity.",
+      "bloom_level": "understand",
+      "tier": "A"
+    },
+    {
+      "id": "m6-intro-histopathology-v02",
+      "question": "What is a gross examination?",
+      "answer": "The macroscopic description of a specimen including size, shape, colour, consistency and sampling of representative sections.",
+      "bloom_level": "understand",
+      "tier": "A"
+    }
+  ],
+  "practicals": [],
+  "checklist": [
+    "Read each listed topic and write a one-line summary.",
+    "Define the key terms in your own words.",
+    "Attempt the practice MCQ and review the explanation.",
+    "Answer the viva questions aloud without looking at the model answers."
+  ],
+  "sources": [
+    "Bancroft JD, Gamble M. Theory and Practice of Histological Techniques. Elsevier.",
+    "Rosai J. Rosai and Ackerman's Surgical Pathology. Elsevier.",
+    "Nayar R, Wilbur DC. The Bethesda System for Reporting Cervical Cytology. Springer.",
+    "World Health Organization. Classification of Tumours series."
+  ],
+  "subject_id": "mhistopathology"
+}

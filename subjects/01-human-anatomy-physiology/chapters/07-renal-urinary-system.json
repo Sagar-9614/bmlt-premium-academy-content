@@ -1,0 +1,541 @@
+{
+  "id": "m1-renal-urinary",
+  "slug": "renal-urinary-system",
+  "title": "Renal and Urinary System",
+  "subtitle": "Filtration, reabsorption and the laboratory assessment of kidney function",
+  "tier": "A",
+  "scope_label": "core",
+  "order": 7,
+  "estimated_minutes": 100,
+  "content_status": "complete",
+  "version": 1,
+  "objectives": [
+    "Describe the structure of the nephron and the filtration barrier.",
+    "Explain glomerular filtration, tubular reabsorption and secretion.",
+    "Outline the roles of the kidney in water, electrolyte, acid-base and blood pressure regulation.",
+    "Interpret creatinine, eGFR, urine protein and urinalysis results at a basic level.",
+    "Distinguish pre-renal, renal and post-renal causes of acute kidney injury."
+  ],
+  "bloom": {
+    "remember": [
+      "Name the parts of the nephron.",
+      "State the normal GFR and urine output ranges."
+    ],
+    "understand": [
+      "Explain how ADH changes collecting duct water permeability.",
+      "Explain why creatinine is used to estimate GFR."
+    ],
+    "apply": [
+      "Calculate creatinine clearance from serum and urine values.",
+      "Predict the effect of ACE inhibition on glomerular filtration."
+    ],
+    "analyze": [
+      "Classify an acute kidney injury as pre-renal, intrinsic or post-renal.",
+      "Interpret a urine albumin-creatinine ratio."
+    ],
+    "evaluate": [
+      "Assess whether a raised creatinine reflects kidney injury or a pre-analytical factor."
+    ],
+    "create": [
+      "Draw a nephron map linking each segment to a transport process and a clinical disorder."
+    ]
+  },
+  "topics": [
+    {
+      "id": "m1-renal-urinary--nephron",
+      "slug": "nephron-anatomy",
+      "title": "Nephron structure",
+      "tier": "A",
+      "bloom_level": "remember",
+      "summary": "Glomerulus, proximal tubule, loop of Henle, distal tubule and collecting duct.",
+      "video_id": null
+    },
+    {
+      "id": "m1-renal-urinary--filtration",
+      "slug": "glomerular-filtration",
+      "title": "Glomerular filtration",
+      "tier": "A",
+      "bloom_level": "understand",
+      "summary": "Filtration barrier, GFR, Starling forces and autoregulation.",
+      "video_id": null
+    },
+    {
+      "id": "m1-renal-urinary--reabsorption",
+      "slug": "tubular-transport",
+      "title": "Tubular reabsorption and secretion",
+      "tier": "A",
+      "bloom_level": "apply",
+      "summary": "Proximal sodium and glucose reabsorption, countercurrent mechanism, ADH and aldosterone.",
+      "video_id": null
+    },
+    {
+      "id": "m1-renal-urinary--regulation",
+      "slug": "renal-regulation",
+      "title": "RAAS, acid-base and endocrine functions",
+      "tier": "A",
+      "bloom_level": "analyze",
+      "summary": "Renin-angiotensin-aldosterone, erythropoietin, vitamin D and hydrogen ion excretion.",
+      "video_id": null
+    },
+    {
+      "id": "m1-renal-urinary--function-tests",
+      "slug": "renal-function-tests",
+      "title": "Renal function tests",
+      "tier": "A",
+      "bloom_level": "analyze",
+      "summary": "Creatinine, eGFR, urea, cystatin C, urine albumin and urinalysis.",
+      "video_id": null
+    },
+    {
+      "id": "m1-renal-urinary--aki",
+      "slug": "acute-kidney-injury",
+      "title": "Acute kidney injury",
+      "tier": "A",
+      "bloom_level": "apply",
+      "summary": "Pre-renal, intrinsic and post-renal causes; KDIGO staging and urinalysis clues.",
+      "video_id": null
+    },
+    {
+      "id": "m1-renal-urinary--dialysis",
+      "slug": "dialysis-transplant",
+      "title": "Dialysis and transplantation",
+      "tier": "B",
+      "bloom_level": "understand",
+      "summary": "Principles of haemodialysis and peritoneal dialysis; transplant monitoring.",
+      "video_id": null
+    }
+  ],
+  "sections": {
+    "theory": [
+      {
+        "heading": "Nephron structure and filtration",
+        "tier": "A",
+        "bloom_level": "remember",
+        "body": "Each kidney contains about one million nephrons. The renal corpuscle consists of the glomerulus and Bowman's capsule. The filtration barrier has fenestrated glomerular endothelial cells, the glomerular basement membrane and podocyte foot processes with slit diaphragms. It retains cells and most proteins while allowing water and small solutes through. The proximal convoluted tubule has a brush border and many mitochondria for active reabsorption. The loop of Henle creates a medullary osmotic gradient. The distal convoluted tubule and collecting duct fine-tune sodium, potassium, water and acid-base balance. Filtrate flows into the renal pelvis and ureter, is stored in the bladder and is excreted through the urethra.",
+        "source": "Guyton & Hall, 14th ed.; Tortora & Derrickson, 15th ed."
+      },
+      {
+        "heading": "GFR and tubular transport",
+        "tier": "A",
+        "bloom_level": "understand",
+        "body": "GFR is about 125 mL/min, producing roughly 180 L of filtrate per day; more than 99% is reabsorbed. GFR depends on glomerular capillary hydrostatic pressure, oncotic pressure and the filtration coefficient. Autoregulation keeps renal blood flow and GFR relatively constant over a range of pressures. The proximal tubule reabsorbs about 65% of sodium and water, virtually all glucose and amino acids, and most bicarbonate. Glucose reabsorption via SGLT2 and SGLT1 is saturable; when the transport maximum is exceeded, glucose appears in urine (renal glycosuria). The loop of Henle uses countercurrent multiplication to concentrate the medulla. ADH inserts aquaporin-2 channels in the collecting duct, increasing water reabsorption; aldosterone increases sodium reabsorption and potassium secretion.",
+        "source": "Guyton & Hall, 14th ed."
+      },
+      {
+        "heading": "Endocrine and acid-base functions",
+        "tier": "A",
+        "bloom_level": "analyze",
+        "body": "The kidney regulates blood pressure through the renin-angiotensin-aldosterone system. Renin is released from juxtaglomerular cells in response to reduced renal perfusion, reduced sodium delivery or sympathetic stimulation. Angiotensin II constricts arterioles and stimulates aldosterone, while ACE inhibitors and angiotensin receptor blockers reduce glomerular pressure and can raise creatinine, especially in renal artery stenosis. The kidney produces erythropoietin, explaining the anaemia of chronic kidney disease, and activates vitamin D, explaining renal osteodystrophy. It excretes hydrogen ions, reabsorbs bicarbonate and produces ammonium, making it the main long-term regulator of acid-base balance.",
+        "source": "Guyton & Hall, 14th ed.; Tietz Textbook of Clinical Chemistry, 6th ed."
+      }
+    ],
+    "definitions": [
+      {
+        "term": "Glomerular filtration rate",
+        "definition": "The volume of plasma filtered by the glomeruli per unit time, normally about 125 mL/min in an adult."
+      },
+      {
+        "term": "Clearance",
+        "definition": "The volume of plasma completely cleared of a substance per unit time."
+      },
+      {
+        "term": "Oliguria",
+        "definition": "Urine output less than 400 mL per day in an adult (or <0.5 mL/kg/h for 6 hours in KDIGO staging)."
+      },
+      {
+        "term": "Anuria",
+        "definition": "Essentially no urine output, often defined as less than 100 mL per day."
+      },
+      {
+        "term": "Azotaemia",
+        "definition": "Elevation of nitrogenous waste products such as urea and creatinine in blood."
+      },
+      {
+        "term": "Nephrotic syndrome",
+        "definition": "Heavy proteinuria, hypoalbuminaemia, oedema and hyperlipidaemia due to glomerular disease."
+      }
+    ],
+    "diagrams": [
+      {
+        "title": "Nephron transport map",
+        "caption": "Each segment has a characteristic transport role and clinical association.",
+        "steps": [
+          "Glomerulus: filtration (GFR ~125 mL/min)",
+          "Proximal tubule: 65% Na/water, glucose, amino acids, bicarbonate",
+          "Loop of Henle: countercurrent multiplication",
+          "Distal tubule: Na/Cl reabsorption, calcium",
+          "Collecting duct: ADH water reabsorption, aldosterone Na/K",
+          "Renal pelvis → ureter → bladder → urethra"
+        ],
+        "source": "Constructed from Guyton & Hall, 14th ed."
+      }
+    ],
+    "lab_principle": "Creatinine is a small molecule produced from muscle creatine and filtered freely at the glomerulus; it is used to estimate GFR because its plasma concentration rises as filtration falls. However, creatinine also depends on muscle mass, diet and some drugs, and tubular secretion contributes. eGFR equations adjust for age and sex (and sometimes ethnicity, which is increasingly omitted). Urinalysis combines dipstick chemistry with microscopy; specific gravity reflects urine concentration and is measured by refractometry, hydrometry or reagent strip. Urine albumin is measured by immunoturbidimetry and expressed as an albumin-to-creatinine ratio to correct for concentration.",
+    "reagents": [
+      {
+        "name": "Reagent strip for urine dipstick",
+        "composition": "Pad-based reagents for pH, protein, glucose, ketones, blood, leukocyte esterase, nitrite and specific gravity",
+        "note": "Read at the manufacturer's time; do not touch pads."
+      },
+      {
+        "name": "Urine control material",
+        "composition": "Commercial urine chemistry controls at normal and abnormal levels",
+        "note": "Use for dipstick and analyser QC."
+      }
+    ],
+    "procedure": [
+      "Collect a clean-catch midstream urine sample in a sterile container; label it.",
+      "For urinalysis, test within the stability window and mix gently before dipping.",
+      "Dip the reagent strip, remove excess urine and read at the specified times.",
+      "Examine the urine macroscopically for colour, clarity and volume.",
+      "Centrifuge a portion and examine the sediment microscopically for cells, casts and crystals.",
+      "For specific gravity by urinometer, fill a clean cylinder and read the meniscus at the correct temperature.",
+      "Record results and interpret with serum creatinine, clinical status and hydration."
+    ],
+    "formulas": [
+      {
+        "name": "Creatinine clearance (Cockcroft-Gault)",
+        "expression": "CrCl = [(140 − age) × weight (kg)] / [72 × serum creatinine (mg/dL)] × 0.85 if female",
+        "note": "Estimates creatinine clearance; not identical to measured GFR."
+      },
+      {
+        "name": "Urine albumin-to-creatinine ratio",
+        "expression": "UACR = urine albumin (mg/dL) / urine creatinine (g/dL)",
+        "note": "Reported as mg/g or mg/mmol; a spot sample is acceptable."
+      },
+      {
+        "name": "Filtration fraction",
+        "expression": "FF = GFR / renal plasma flow",
+        "note": "Normally about 20%."
+      },
+      {
+        "name": "Anion gap",
+        "expression": "AG = Na+ − (Cl− + HCO3−)",
+        "note": "Useful in metabolic acidosis; normal about 8–12 mmol/L."
+      }
+    ],
+    "reference_ranges": [
+      {
+        "parameter": "Serum creatinine, adult male",
+        "range": "0.7–1.2",
+        "unit": "mg/dL",
+        "note": "Muscle mass, diet and assay affect values."
+      },
+      {
+        "parameter": "Serum creatinine, adult female",
+        "range": "0.6–1.1",
+        "unit": "mg/dL",
+        "note": "Typical range; local laboratory intervals apply."
+      },
+      {
+        "parameter": "eGFR",
+        "range": "≥90",
+        "unit": "mL/min/1.73 m²",
+        "note": "CKD is defined by eGFR <60 or markers of kidney damage for ≥3 months."
+      },
+      {
+        "parameter": "Blood urea nitrogen",
+        "range": "7–20",
+        "unit": "mg/dL",
+        "note": "Affected by protein intake, hydration, catabolism and liver function."
+      },
+      {
+        "parameter": "Urine specific gravity",
+        "range": "1.005–1.030",
+        "unit": "dimensionless",
+        "note": "Depends on hydration; isosthenuria suggests impaired concentrating ability."
+      },
+      {
+        "parameter": "Urine pH",
+        "range": "4.5–8.0",
+        "unit": "pH units",
+        "note": "Varies with diet and acid-base status."
+      },
+      {
+        "parameter": "Urine protein (24 h)",
+        "range": "<150",
+        "unit": "mg/24 h",
+        "note": "Persistent albuminuria is a marker of kidney damage."
+      },
+      {
+        "parameter": "Urine albumin-to-creatinine ratio",
+        "range": "<30",
+        "unit": "mg/g",
+        "note": "30–300 mg/g is moderately increased albuminuria; >300 is severely increased."
+      }
+    ],
+    "clinical_significance": [
+      "A rising creatinine with oliguria suggests acute kidney injury; staging uses creatinine rise and urine output (KDIGO).",
+      "Pre-renal AKI typically shows a high urine specific gravity and low urine sodium; intrinsic renal injury may show casts and a less concentrated urine.",
+      "Persistent albuminuria is an early marker of diabetic and hypertensive kidney disease and predicts cardiovascular risk.",
+      "Anaemia and bone disease in CKD reflect reduced erythropoietin and impaired vitamin D activation."
+    ],
+    "common_errors": [
+      "Interpreting creatinine without considering muscle mass; a muscular young man may have a higher baseline.",
+      "Using eGFR equations in unstable creatinine or extremes of body size without caution.",
+      "Reading urine dipstick protein as a quantitative measurement; it is semi-quantitative and insensitive to low-level albumin.",
+      "Ignoring contamination in a urine culture or microscopy sample."
+    ],
+    "quality_control": [
+      "Run chemistry QC for creatinine and urine controls for dipstick analysis.",
+      "Check dipstick expiry and storage; do not use discoloured pads.",
+      "Verify microscope calibration and use a standardized sediment method.",
+      "Participate in external quality assessment for creatinine and urinalysis."
+    ],
+    "revision_notes": [
+      "GFR ≈125 mL/min; 180 L filtrate/day; >99% reabsorbed.",
+      "Proximal tubule: 65% Na/water, glucose, amino acids, bicarbonate.",
+      "ADH → aquaporin-2 → water reabsorption in collecting duct.",
+      "Aldosterone → Na reabsorption, K secretion.",
+      "Kidney: RAAS, erythropoietin, vitamin D activation, acid-base regulation.",
+      "Creatinine rises as GFR falls; eGFR adjusts for age and sex.",
+      "Pre-renal AKI: low urine Na, high specific gravity; intrinsic: casts, poor concentration."
+    ],
+    "case_questions": [
+      {
+        "scenario": "A 72-year-old man has vomiting and diarrhoea for three days. He is hypotensive. Creatinine has risen from 1.0 to 2.2 mg/dL. Urine output is 15 mL/h. Urine sodium is low and urine specific gravity is 1.030. Urinalysis shows no blood or protein.",
+        "questions": [
+          "What type of acute kidney injury is most likely?",
+          "What is the immediate priority?",
+          "Which drugs should be reviewed?"
+        ],
+        "model_answer": "The history of volume loss, hypotension, oliguria, low urine sodium and concentrated urine suggests pre-renal acute kidney injury due to hypovolaemia. The immediate priority is restoring circulation with careful fluid resuscitation and treating the cause, while monitoring urine output, electrolytes and creatinine. Drugs that impair renal perfusion or are nephrotoxic should be reviewed: NSAIDs, ACE inhibitors, angiotensin receptor blockers, aminoglycosides, contrast agents and diuretics. If the patient does not improve or develops red flags (hyperkalaemia, acidosis, pulmonary oedema, uraemia), urgent nephrology review and dialysis assessment are needed."
+      }
+    ]
+  },
+  "exam_questions": [
+    {
+      "id": "m1-renal-urinary-e01",
+      "question": "Define glomerular filtration rate and state its approximate normal value.",
+      "marks": 1,
+      "type": "short_answer",
+      "answer": "GFR is the volume of plasma filtered by the glomeruli per minute; approximately 125 mL/min in a healthy adult.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "source_type": "practice_question",
+      "source_reference": "Guyton & Hall, 14th ed."
+    },
+    {
+      "id": "m1-renal-urinary-e02",
+      "question": "Explain how ADH and aldosterone regulate urine formation.",
+      "marks": 5,
+      "type": "short_note",
+      "answer": "ADH, released from the posterior pituitary in response to raised plasma osmolality or reduced volume, inserts aquaporin-2 water channels in the collecting duct, increasing water reabsorption and concentrating urine. Aldosterone, released from the adrenal cortex in response to angiotensin II and hyperkalaemia, increases sodium reabsorption and potassium secretion in the distal nephron. Together they conserve water and sodium, expand extracellular volume and influence potassium balance.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "source_type": "practice_question",
+      "source_reference": "Guyton & Hall, 14th ed."
+    },
+    {
+      "id": "m1-renal-urinary-e03",
+      "question": "Discuss the laboratory assessment of kidney function and the limitations of creatinine.",
+      "marks": 10,
+      "type": "long_answer",
+      "answer": "Kidney function is assessed by glomerular filtration, tubular function and markers of damage. Serum creatinine is the most common filtration marker; it is produced from muscle creatine, filtered and partly secreted. eGFR equations using creatinine with age and sex estimate GFR, but creatinine depends on muscle mass, diet, drugs and assay, and the equations are less reliable in extremes of body size, pregnancy and unstable kidney function. Cystatin C is an alternative filtration marker less dependent on muscle mass. Urea is influenced by protein intake, catabolism and hydration. Urinalysis, urine albumin-to-creatinine ratio and microscopy detect kidney damage before GFR falls. Electrolytes, bicarbonate and acid-base status assess tubular function. Timed creatinine clearance is rarely used now but remains useful in selected situations. No single test captures all kidney functions.",
+      "bloom_level": "analyze",
+      "tier": "A",
+      "source_type": "practice_question",
+      "source_reference": "KDIGO 2024 CKD Guideline; Tietz Textbook of Clinical Chemistry, 6th ed."
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "m1-renal-urinary-q01",
+      "stem": "Most sodium and water reabsorption occurs in the:",
+      "options": [
+        "Proximal convoluted tubule",
+        "Descending limb of the loop of Henle",
+        "Distal convoluted tubule",
+        "Collecting duct"
+      ],
+      "correct_index": 0,
+      "explanation": "The proximal tubule reabsorbs about 65% of filtered sodium and water.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "easy",
+      "source_type": "practice_question",
+      "source_reference": "Guyton & Hall, 14th ed."
+    },
+    {
+      "id": "m1-renal-urinary-q02",
+      "stem": "ADH increases water reabsorption by inserting which channels in the collecting duct?",
+      "options": [
+        "ENaC",
+        "Aquaporin-2",
+        "Na+/K+-ATPase",
+        "SGLT2"
+      ],
+      "correct_index": 1,
+      "explanation": "ADH binds V2 receptors and promotes aquaporin-2 insertion into the apical membrane of collecting duct cells.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "difficulty": "medium",
+      "source_type": "practice_question",
+      "source_reference": "Guyton & Hall, 14th ed."
+    },
+    {
+      "id": "m1-renal-urinary-q03",
+      "stem": "Erythropoietin is produced mainly by the:",
+      "options": [
+        "Liver",
+        "Bone marrow",
+        "Kidney",
+        "Spleen"
+      ],
+      "correct_index": 2,
+      "explanation": "Peritubular interstitial cells in the kidney produce erythropoietin in response to hypoxia.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "easy",
+      "source_type": "practice_question",
+      "source_reference": "Guyton & Hall, 14th ed."
+    },
+    {
+      "id": "m1-renal-urinary-q04",
+      "stem": "Which finding best supports a pre-renal cause of acute kidney injury?",
+      "options": [
+        "Urine sodium 60 mmol/L",
+        "Urine specific gravity 1.030",
+        "Broad granular casts",
+        "Urine protein 3+ with oedema"
+      ],
+      "correct_index": 1,
+      "explanation": "Concentrated urine with low sodium suggests intact tubular reabsorption in response to hypovolaemia.",
+      "bloom_level": "analyze",
+      "tier": "A",
+      "difficulty": "medium",
+      "source_type": "practice_question",
+      "source_reference": "KDIGO AKI Guideline; Tietz Textbook of Clinical Chemistry, 6th ed."
+    },
+    {
+      "id": "m1-renal-urinary-q05",
+      "stem": "A urine albumin-to-creatinine ratio of 120 mg/g indicates:",
+      "options": [
+        "Normal albumin excretion",
+        "Moderately increased albuminuria",
+        "Severely increased albuminuria",
+        "Nephrotic-range proteinuria"
+      ],
+      "correct_index": 1,
+      "explanation": "30–300 mg/g is moderately increased albuminuria (formerly microalbuminuria); >300 mg/g is severely increased.",
+      "bloom_level": "apply",
+      "tier": "A",
+      "difficulty": "medium",
+      "source_type": "practice_question",
+      "source_reference": "KDIGO CKD Guideline."
+    },
+    {
+      "id": "m1-renal-urinary-q06",
+      "stem": "Which hormone system raises blood pressure by promoting sodium retention and vasoconstriction?",
+      "options": [
+        "Kallikrein-kinin system",
+        "Renin-angiotensin-aldosterone system",
+        "Prostaglandin system",
+        "Natriuretic peptide system"
+      ],
+      "correct_index": 1,
+      "explanation": "Angiotensin II vasoconstricts and stimulates aldosterone, which retains sodium and water.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "difficulty": "easy",
+      "source_type": "practice_question",
+      "source_reference": "Guyton & Hall, 14th ed."
+    }
+  ],
+  "viva": [
+    {
+      "id": "m1-renal-urinary-v01",
+      "question": "Why does creatinine rise in kidney failure?",
+      "answer": "Creatinine is filtered by the glomerulus; as GFR falls, less is cleared and plasma concentration rises until a new steady state.",
+      "bloom_level": "understand",
+      "tier": "A"
+    },
+    {
+      "id": "m1-renal-urinary-v02",
+      "question": "What is the countercurrent mechanism?",
+      "answer": "The loop of Henle and vasa recta create and maintain a medullary osmotic gradient, allowing concentrated urine to be produced under ADH.",
+      "bloom_level": "understand",
+      "tier": "A"
+    },
+    {
+      "id": "m1-renal-urinary-v03",
+      "question": "Why do ACE inhibitors raise creatinine slightly?",
+      "answer": "They reduce angiotensin II-mediated efferent arteriolar constriction, lowering glomerular pressure and GFR; a small rise may be acceptable, but a large rise requires review.",
+      "bloom_level": "analyze",
+      "tier": "A"
+    }
+  ],
+  "practicals": [
+    {
+      "id": "m1-renal-urinary-p01",
+      "title": "Urine specific gravity by urinometer",
+      "aim": "To measure urine specific gravity as an indicator of urine concentration.",
+      "principle": "Specific gravity compares the density of urine with that of water. A urinometer floats at a depth determined by urine density; the reading is corrected for temperature. Specific gravity reflects the kidney's ability to concentrate or dilute urine.",
+      "requirements": [
+        "Fresh urine sample",
+        "Clean urinometer cylinder",
+        "Calibrated urinometer",
+        "Thermometer",
+        "Gloves and eye protection",
+        "Biohazard waste container"
+      ],
+      "reagents": [
+        "No reagent"
+      ],
+      "specimen": "Fresh midstream urine collected in a clean container.",
+      "procedure": [
+        "Allow the urine to reach room temperature.",
+        "Fill the cylinder to about three-quarters full, avoiding foam.",
+        "Gently lower the urinometer and let it float freely.",
+        "Read the scale at the meniscus at eye level.",
+        "Measure the urine temperature and apply the manufacturer's correction.",
+        "Record the result and the sample appearance.",
+        "Discard urine and clean the equipment according to SOP."
+      ],
+      "observation": "The urinometer floats higher in concentrated urine and lower in dilute urine.",
+      "calculation": "Corrected SG = measured SG + 0.001 × (urine temperature − calibration temperature), using the manufacturer's correction factor.",
+      "reference_range": "1.005–1.030 (dimensionless). Random samples vary with hydration; first-morning urine is more concentrated.",
+      "interpretation": "High SG suggests dehydration or SIADH; low SG suggests dilute urine, diabetes insipidus or excess fluid intake. Isosthenuria (fixed SG near 1.010) suggests impaired concentrating ability. SG must be interpreted with osmolality and clinical status.",
+      "precautions": [
+        "Treat urine as potentially infectious.",
+        "Handle the glass urinometer carefully.",
+        "Avoid bubbles and foam.",
+        "Do not use a urinometer with a cracked bulb."
+      ],
+      "errors": [
+        "Reading the top rather than the meniscus.",
+        "Not correcting for temperature.",
+        "Urine too hot or too cold.",
+        "Insufficient urine volume causing the urinometer to touch the bottom."
+      ],
+      "viva": [
+        {
+          "question": "What does a fixed specific gravity of 1.010 suggest?",
+          "answer": "Isosthenuria, indicating the kidney can neither concentrate nor dilute urine effectively; it is seen in chronic kidney disease."
+        },
+        {
+          "question": "Why is specific gravity not the same as osmolality?",
+          "answer": "Specific gravity depends on the mass and number of dissolved particles, including large molecules such as glucose and protein; osmolality depends on the number of osmotically active particles."
+        }
+      ],
+      "safety_note": "Educational demonstration only. Use standard precautions and follow the institution's SOP. Do not report teaching results for clinical use.",
+      "content_status": "complete"
+    }
+  ],
+  "checklist": [
+    "I can label the nephron segments.",
+    "I can explain filtration, reabsorption and secretion.",
+    "I can describe ADH and aldosterone actions.",
+    "I can interpret creatinine, eGFR and urine albumin.",
+    "I can classify pre-renal, intrinsic and post-renal AKI.",
+    "I have reviewed the MCQs and the urine specific gravity practical."
+  ],
+  "sources": [
+    "Guyton AC, Hall JE. Textbook of Medical Physiology. 14th ed. Elsevier.",
+    "Tortora GJ, Derrickson B. Principles of Anatomy and Physiology. 15th ed. Wiley.",
+    "KDIGO. Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease. 2024.",
+    "KDIGO. Clinical Practice Guideline for Acute Kidney Injury. 2012.",
+    "Rifai N, Horvath AR, Wittwer CT, eds. Tietz Textbook of Clinical Chemistry and Molecular Diagnostics. 6th ed. Elsevier."
+  ],
+  "subject_id": "m1-anatomy-physiology"
+}

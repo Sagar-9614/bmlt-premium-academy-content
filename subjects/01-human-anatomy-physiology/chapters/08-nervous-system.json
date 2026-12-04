@@ -1,0 +1,491 @@
+{
+  "id": "m1-nervous",
+  "slug": "nervous-system",
+  "title": "Nervous System",
+  "subtitle": "Signals, reflexes and the cerebrospinal fluid laboratory",
+  "tier": "B",
+  "scope_label": "core",
+  "order": 8,
+  "estimated_minutes": 95,
+  "content_status": "complete",
+  "version": 1,
+  "objectives": [
+    "Describe the neuron, synapse and propagation of an action potential.",
+    "Outline the divisions of the nervous system and the reflex arc.",
+    "Compare sympathetic and parasympathetic effects.",
+    "Explain the formation, circulation and composition of cerebrospinal fluid.",
+    "Interpret basic CSF findings in meningitis."
+  ],
+  "bloom": {
+    "remember": [
+      "Name the parts of a neuron.",
+      "State the normal CSF white cell count and protein range."
+    ],
+    "understand": [
+      "Explain the resting membrane potential and the role of the Na+/K+-ATPase.",
+      "Explain why myelination speeds conduction."
+    ],
+    "apply": [
+      "Trace a stretch reflex from receptor to effector.",
+      "Predict the effect of a sympathetic surge on heart rate and pupils."
+    ],
+    "analyze": [
+      "Distinguish bacterial from viral meningitis using CSF patterns.",
+      "Localise a lesion using a reflex abnormality."
+    ],
+    "evaluate": [
+      "Assess whether a traumatic tap explains CSF red cells."
+    ],
+    "create": [
+      "Draw a reflex arc and label each component."
+    ]
+  },
+  "topics": [
+    {
+      "id": "m1-nervous--neuron",
+      "slug": "neuron",
+      "title": "Neuron and action potential",
+      "tier": "A",
+      "bloom_level": "understand",
+      "summary": "Dendrites, soma, axon, myelin, resting potential, depolarisation and repolarisation.",
+      "video_id": null
+    },
+    {
+      "id": "m1-nervous--synapse",
+      "slug": "synapse",
+      "title": "Synaptic transmission",
+      "tier": "A",
+      "bloom_level": "apply",
+      "summary": "Neurotransmitters, receptors, excitatory and inhibitory postsynaptic potentials.",
+      "video_id": null
+    },
+    {
+      "id": "m1-nervous--cns-pns",
+      "slug": "cns-pns",
+      "title": "Organisation of the nervous system",
+      "tier": "A",
+      "bloom_level": "remember",
+      "summary": "Brain, spinal cord, cranial and spinal nerves, somatic and autonomic divisions.",
+      "video_id": null
+    },
+    {
+      "id": "m1-nervous--reflex",
+      "slug": "reflex-arc",
+      "title": "Reflex arc",
+      "tier": "A",
+      "bloom_level": "apply",
+      "summary": "Receptor, afferent, integration, efferent and effector; stretch and withdrawal reflexes.",
+      "video_id": null
+    },
+    {
+      "id": "m1-nervous--autonomic",
+      "slug": "autonomic-nervous-system",
+      "title": "Autonomic nervous system",
+      "tier": "A",
+      "bloom_level": "analyze",
+      "summary": "Sympathetic and parasympathetic anatomy, neurotransmitters and organ effects.",
+      "video_id": null
+    },
+    {
+      "id": "m1-nervous--csf",
+      "slug": "csf",
+      "title": "Cerebrospinal fluid",
+      "tier": "A",
+      "bloom_level": "analyze",
+      "summary": "Choroid plexus, circulation, blood-brain barrier and CSF analysis.",
+      "video_id": null
+    },
+    {
+      "id": "m1-nervous--meningitis",
+      "slug": "meningitis-csf",
+      "title": "Meningitis and CSF patterns",
+      "tier": "A",
+      "bloom_level": "analyze",
+      "summary": "Bacterial, viral and tuberculous meningitis; cell differential and chemistry.",
+      "video_id": null
+    }
+  ],
+  "sections": {
+    "theory": [
+      {
+        "heading": "Neurons and action potentials",
+        "tier": "A",
+        "bloom_level": "understand",
+        "body": "A neuron has dendrites that receive input, a cell body with the nucleus, and an axon that conducts output. The resting membrane potential is about −70 mV, maintained by the Na+/K+-ATPase and selective permeability. A stimulus opens voltage-gated sodium channels; sodium enters, the membrane depolarises and an action potential is generated. Potassium channels then open and the membrane repolarises, often with a brief hyperpolarisation. The action potential is all-or-none and propagates along the axon. Myelination by oligodendrocytes in the CNS and Schwann cells in the PNS enables saltatory conduction, increasing speed. Demyelination slows conduction and produces neurological deficits.",
+        "source": "Guyton & Hall, 14th ed.; Tortora & Derrickson, 15th ed."
+      },
+      {
+        "heading": "Synapses and neurotransmitters",
+        "tier": "A",
+        "bloom_level": "apply",
+        "body": "At a chemical synapse, an action potential depolarises the presynaptic terminal, calcium enters, and neurotransmitter vesicles fuse with the membrane. The transmitter binds postsynaptic receptors, producing an excitatory or inhibitory postsynaptic potential. Acetylcholine is the transmitter at the neuromuscular junction and in parasympathetic ganglia; noradrenaline dominates sympathetic postganglionic effects. Dopamine, serotonin, GABA, glutamate and glycine are important CNS transmitters. Many drugs and toxins act here: organophosphates inhibit acetylcholinesterase, causing cholinergic excess; botulinum toxin blocks acetylcholine release; myasthenia gravis reduces acetylcholine receptors.",
+        "source": "Guyton & Hall, 14th ed.; Tortora & Derrickson, 15th ed."
+      },
+      {
+        "heading": "Reflexes, autonomic function and CSF",
+        "tier": "A",
+        "bloom_level": "analyze",
+        "body": "A reflex arc consists of a receptor, afferent sensory neuron, integration centre (often in the spinal cord), efferent motor neuron and effector. The knee-jerk reflex is a monosynaptic stretch reflex: tapping the patellar tendon stretches the quadriceps, afferent fibres synapse on motor neurons that contract the quadriceps, while inhibitory interneurons relax the hamstrings. The autonomic nervous system regulates involuntary functions: sympathetic activity prepares for stress (increased heart rate, bronchodilation, pupil dilation, reduced gut motility), while parasympathetic activity promotes rest and digestion. CSF is produced mainly by the choroid plexus, circulates through the ventricles and subarachnoid space, and is reabsorbed by arachnoid villi. It cushions the brain, removes waste and provides a diagnostic window into the CNS.",
+        "source": "Guyton & Hall, 14th ed.; Tietz Textbook of Clinical Chemistry, 6th ed."
+      }
+    ],
+    "definitions": [
+      {
+        "term": "Action potential",
+        "definition": "A rapid, all-or-none change in membrane potential that propagates along an excitable cell."
+      },
+      {
+        "term": "Synapse",
+        "definition": "The junction between neurons, or between a neuron and an effector, where signals are transmitted."
+      },
+      {
+        "term": "Reflex arc",
+        "definition": "The neural pathway that mediates an involuntary response to a stimulus."
+      },
+      {
+        "term": "Cerebrospinal fluid",
+        "definition": "A clear fluid produced mainly by the choroid plexus that surrounds and cushions the brain and spinal cord."
+      },
+      {
+        "term": "Blood-brain barrier",
+        "definition": "A selective barrier formed by tight junctions between capillary endothelial cells and astrocyte processes that limits entry of many substances into the CNS."
+      },
+      {
+        "term": "Meningitis",
+        "definition": "Inflammation of the meninges, usually infectious, diagnosed by CSF analysis."
+      }
+    ],
+    "diagrams": [
+      {
+        "title": "Knee-jerk reflex arc",
+        "caption": "A monosynaptic stretch reflex with reciprocal inhibition.",
+        "steps": [
+          "Patellar tendon tap → quadriceps stretch",
+          "Muscle spindle → afferent sensory neuron",
+          "Spinal cord synapse → efferent motor neuron",
+          "Quadriceps contracts (knee extends)",
+          "Inhibitory interneuron → hamstring relaxation"
+        ],
+        "source": "Constructed from Guyton & Hall, 14th ed."
+      }
+    ],
+    "lab_principle": "CSF is collected by lumbar puncture under aseptic technique, usually into separate tubes for cell count, chemistry and microbiology. Cell counts are performed manually or by automated analysers; protein and glucose are measured spectrophotometrically or enzymatically. A traumatic tap introduces blood, which can be distinguished from true subarachnoid haemorrhage by clearing across tubes and by xanthochromia, though neither is perfectly reliable. CSF glucose is interpreted alongside a simultaneous plasma glucose.",
+    "reagents": [
+      {
+        "name": "CSF diluent (if manual count)",
+        "composition": "Isotonic saline or a validated diluent",
+        "note": "Avoid diluents that lyse cells."
+      },
+      {
+        "name": "Gram stain reagents",
+        "composition": "Crystal violet, iodine, decolouriser and safranin",
+        "note": "Used for direct microscopy; follow the microbiology SOP."
+      }
+    ],
+    "procedure": [
+      "Confirm the request, consent and contraindications for lumbar puncture.",
+      "Collect CSF aseptically into the specified tubes; label each tube with time and sequence.",
+      "Send promptly to the laboratory; do not delay cell counts.",
+      "Perform macroscopic examination (colour, clarity) and cell count.",
+      "Centrifuge and measure protein and glucose; request microbiological tests.",
+      "Interpret with simultaneous plasma glucose and the clinical picture.",
+      "Report critical findings urgently according to policy."
+    ],
+    "formulas": [
+      {
+        "name": "CSF:plasma glucose ratio",
+        "expression": "CSF glucose ÷ plasma glucose",
+        "note": "Normally about 0.6; lower in bacterial and tuberculous meningitis."
+      },
+      {
+        "name": "Corrected CSF white cell count after traumatic tap",
+        "expression": "Corrected WBC = CSF WBC − (CSF RBC × plasma WBC / plasma RBC)",
+        "note": "Approximate; interpret with caution."
+      }
+    ],
+    "reference_ranges": [
+      {
+        "parameter": "CSF white cell count, adult",
+        "range": "0–5",
+        "unit": "cells/µL",
+        "note": "Predominantly lymphocytes; values vary by laboratory."
+      },
+      {
+        "parameter": "CSF protein",
+        "range": "15–45",
+        "unit": "mg/dL",
+        "note": "Higher in neonates and in many CNS disorders."
+      },
+      {
+        "parameter": "CSF glucose",
+        "range": "50–80",
+        "unit": "mg/dL",
+        "note": "About 60% of simultaneous plasma glucose; interpret together."
+      },
+      {
+        "parameter": "CSF lactate",
+        "range": "<2.1",
+        "unit": "mmol/L",
+        "note": "Raised in bacterial meningitis; assay-dependent."
+      },
+      {
+        "parameter": "Intracranial pressure, adult",
+        "range": "5–15",
+        "unit": "mmHg",
+        "note": "Measured in specific clinical settings; not a routine laboratory test."
+      }
+    ],
+    "clinical_significance": [
+      "Bacterial meningitis typically shows neutrophilic pleocytosis, high protein and low glucose; viral meningitis often shows lymphocytic pleocytosis with normal glucose.",
+      "Tuberculous meningitis often shows a lymphocytic picture with low glucose and high protein; confirmation requires microbiology or molecular testing.",
+      "A reflex abnormality can localise a lesion in the afferent limb, integration centre or efferent limb.",
+      "Raised intracranial pressure is a contraindication to lumbar puncture until assessed, because of the risk of herniation."
+    ],
+    "common_errors": [
+      "Interpreting CSF glucose without a simultaneous plasma glucose.",
+      "Counting cells after a delay, which reduces cell viability.",
+      "Assuming all CSF red cells are due to subarachnoid haemorrhage; a traumatic tap is common.",
+      "Delaying transport of CSF for microbiology, which can reduce culture yield."
+    ],
+    "quality_control": [
+      "Perform cell counts promptly and use a calibrated counting chamber.",
+      "Run chemistry QC and record the analyser used.",
+      "Review Gram stains with a positive and negative control.",
+      "Document sample sequence and volume for traumatic tap interpretation."
+    ],
+    "revision_notes": [
+      "Resting potential ≈ −70 mV; Na+/K+-ATPase maintains gradients.",
+      "Myelin → saltatory conduction → faster conduction.",
+      "Reflex arc: receptor → afferent → centre → efferent → effector.",
+      "Sympathetic: fight or flight; parasympathetic: rest and digest.",
+      "CSF: clear, 0–5 WBC/µL, protein 15–45 mg/dL, glucose ~60% of plasma.",
+      "Bacterial meningitis: neutrophils, high protein, low glucose."
+    ],
+    "case_questions": [
+      {
+        "scenario": "A 19-year-old student has fever, neck stiffness and photophobia. CSF: cloudy, 1,200 white cells/µL with 90% neutrophils, protein 180 mg/dL, glucose 25 mg/dL; plasma glucose 95 mg/dL. Gram stain shows Gram-negative diplococci.",
+        "questions": [
+          "What is the most likely diagnosis?",
+          "Explain the CSF pattern.",
+          "What is the immediate laboratory priority?"
+        ],
+        "model_answer": "The clinical picture and CSF findings are consistent with acute bacterial meningitis, likely due to Neisseria meningitidis given the Gram-negative diplococci. The neutrophilic pleocytosis, high protein and low CSF:plasma glucose ratio are typical. The immediate priority is to report the Gram stain and critical CSF results urgently to the clinical team so that appropriate antimicrobial therapy can be started without delay; the sample should also be cultured and tested for susceptibility. Infection-control precautions and notification follow local public-health policy."
+      }
+    ]
+  },
+  "exam_questions": [
+    {
+      "id": "m1-nervous-e01",
+      "question": "Define a reflex arc and name its five components.",
+      "marks": 1,
+      "type": "short_answer",
+      "answer": "A reflex arc is the neural pathway mediating an involuntary response: receptor, afferent sensory neuron, integration centre, efferent motor neuron and effector.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "source_type": "practice_question",
+      "source_reference": "Guyton & Hall, 14th ed."
+    },
+    {
+      "id": "m1-nervous-e02",
+      "question": "Compare the sympathetic and parasympathetic nervous systems.",
+      "marks": 5,
+      "type": "short_note",
+      "answer": "The sympathetic system prepares the body for stress: it increases heart rate and contractility, dilates bronchioles and pupils, mobilises glucose and redirects blood to skeletal muscle, while reducing gut motility. Its preganglionic fibres are thoracolumbar and postganglionic fibres release mainly noradrenaline. The parasympathetic system promotes rest and digestion: it slows the heart, constricts pupils, increases secretions and gut motility, and promotes bladder emptying. Its fibres are craniosacral and postganglionic fibres release acetylcholine. Both have exceptions and interact with hormones.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "source_type": "practice_question",
+      "source_reference": "Tortora & Derrickson, 15th ed."
+    },
+    {
+      "id": "m1-nervous-e03",
+      "question": "Describe the formation, circulation and laboratory analysis of cerebrospinal fluid.",
+      "marks": 10,
+      "type": "long_answer",
+      "answer": "CSF is produced mainly by the choroid plexus in the lateral, third and fourth ventricles, with a smaller contribution from brain interstitial fluid. It flows through the ventricular system and subarachnoid space, is reabsorbed by arachnoid villi into the dural venous sinuses, and cushions the brain. Laboratory analysis includes macroscopic appearance, cell count and differential, protein, glucose, lactate, Gram stain, culture and molecular tests. Normal CSF is clear, contains 0–5 lymphocytes/µL, protein 15–45 mg/dL and glucose about 60% of plasma. Bacterial meningitis shows neutrophilic pleocytosis, high protein and low glucose; viral meningitis often shows lymphocytes with normal glucose; tuberculous meningitis shows lymphocytes, high protein and low glucose. Traumatic taps and delayed processing can confound results, so sample handling and clinical context are essential.",
+      "bloom_level": "analyze",
+      "tier": "A",
+      "source_type": "practice_question",
+      "source_reference": "Tietz Textbook of Clinical Chemistry, 6th ed.; WHO meningitis surveillance guidance."
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "m1-nervous-q01",
+      "stem": "The resting membrane potential of a typical neuron is approximately:",
+      "options": [
+        "−70 mV",
+        "0 mV",
+        "+30 mV",
+        "+70 mV"
+      ],
+      "correct_index": 0,
+      "explanation": "The resting potential is about −70 mV, maintained by ion gradients and selective permeability.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "easy",
+      "source_type": "practice_question",
+      "source_reference": "Guyton & Hall, 14th ed."
+    },
+    {
+      "id": "m1-nervous-q02",
+      "stem": "The neurotransmitter at the neuromuscular junction is:",
+      "options": [
+        "Noradrenaline",
+        "Acetylcholine",
+        "Dopamine",
+        "GABA"
+      ],
+      "correct_index": 1,
+      "explanation": "Motor neurons release acetylcholine, which binds nicotinic receptors on the motor end plate.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "easy",
+      "source_type": "practice_question",
+      "source_reference": "Guyton & Hall, 14th ed."
+    },
+    {
+      "id": "m1-nervous-q03",
+      "stem": "Cerebrospinal fluid is produced mainly by the:",
+      "options": [
+        "Arachnoid villi",
+        "Choroid plexus",
+        "Pia mater",
+        "Pineal gland"
+      ],
+      "correct_index": 1,
+      "explanation": "The choroid plexus produces most CSF; arachnoid villi reabsorb it.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "easy",
+      "source_type": "practice_question",
+      "source_reference": "Tortora & Derrickson, 15th ed."
+    },
+    {
+      "id": "m1-nervous-q04",
+      "stem": "Which CSF pattern is most typical of acute bacterial meningitis?",
+      "options": [
+        "Lymphocytosis with normal glucose",
+        "Neutrophilic pleocytosis with low glucose and high protein",
+        "Normal cell count with high protein",
+        "Eosinophilia with normal glucose"
+      ],
+      "correct_index": 1,
+      "explanation": "Bacterial meningitis typically produces neutrophilic pleocytosis, high protein and low CSF glucose.",
+      "bloom_level": "analyze",
+      "tier": "A",
+      "difficulty": "medium",
+      "source_type": "practice_question",
+      "source_reference": "Tietz Textbook of Clinical Chemistry, 6th ed."
+    },
+    {
+      "id": "m1-nervous-q05",
+      "stem": "The knee-jerk reflex is an example of a:",
+      "options": [
+        "Monosynaptic stretch reflex",
+        "Polysynaptic withdrawal reflex",
+        "Cranial nerve reflex",
+        "Conditioned reflex"
+      ],
+      "correct_index": 0,
+      "explanation": "The stretch reflex involves a single synapse between the afferent fibre and the motor neuron.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "difficulty": "medium",
+      "source_type": "practice_question",
+      "source_reference": "Guyton & Hall, 14th ed."
+    }
+  ],
+  "viva": [
+    {
+      "id": "m1-nervous-v01",
+      "question": "What maintains the resting membrane potential?",
+      "answer": "The Na+/K+-ATPase maintains ion gradients, and the membrane's selective permeability (more permeable to potassium at rest) sets the potential near −70 mV.",
+      "bloom_level": "understand",
+      "tier": "A"
+    },
+    {
+      "id": "m1-nervous-v02",
+      "question": "Why is a lumbar puncture contraindicated in raised intracranial pressure?",
+      "answer": "Removing CSF can cause pressure gradients and brain herniation; imaging and clinical assessment are required first.",
+      "bloom_level": "apply",
+      "tier": "A"
+    },
+    {
+      "id": "m1-nervous-v03",
+      "question": "How do you recognise a traumatic tap?",
+      "answer": "The red cell count falls across sequential tubes, and the supernatant may be clear; xanthochromia suggests true haemorrhage but is not perfectly sensitive.",
+      "bloom_level": "analyze",
+      "tier": "A"
+    }
+  ],
+  "practicals": [
+    {
+      "id": "m1-nervous-p01",
+      "title": "Patellar reflex examination (educational demonstration)",
+      "aim": "To elicit and grade the knee-jerk reflex and identify the components of the reflex arc.",
+      "principle": "Tapping the patellar tendon stretches the quadriceps muscle, activating muscle spindles. Afferent fibres synapse in the spinal cord with motor neurons supplying the quadriceps, producing contraction and knee extension. Reciprocal inhibition relaxes the hamstrings.",
+      "requirements": [
+        "Reflex hammer",
+        "Examination couch or chair",
+        "Consent and privacy",
+        "Recording form"
+      ],
+      "reagents": [
+        "No reagent"
+      ],
+      "specimen": "None; the examination is non-invasive.",
+      "procedure": [
+        "Explain the procedure and obtain consent.",
+        "Ask the participant to sit with the knee flexed to about 90° and the leg hanging freely.",
+        "Locate the patellar tendon below the patella.",
+        "Tap the tendon briskly with the reflex hammer.",
+        "Observe and grade the quadriceps contraction and knee extension.",
+        "Compare both sides and record the grade.",
+        "Stop if there is pain or discomfort."
+      ],
+      "observation": "A normal response is visible quadriceps contraction with knee extension.",
+      "calculation": "No calculation; grade 0 = absent, 1+ = diminished, 2+ = normal, 3+ = exaggerated, 4+ = clonus (grading varies by convention).",
+      "reference_range": "Normal response is 1+ to 2+ and symmetric; interpretation depends on the clinical context.",
+      "interpretation": "An absent reflex suggests a lesion in the afferent limb, anterior horn cell or efferent limb; an exaggerated reflex suggests an upper motor neuron lesion. Bilateral absence can occur in peripheral neuropathy.",
+      "precautions": [
+        "Obtain consent and maintain privacy.",
+        "Do not strike hard enough to cause pain.",
+        "Consider musculoskeletal injury before testing.",
+        "Use standard precautions and clean the hammer between participants."
+      ],
+      "errors": [
+        "Incorrect positioning or an unflexed knee.",
+        "Tapping the patella instead of the tendon.",
+        "Inconsistent force between sides.",
+        "Misinterpreting anxiety-related reinforcement."
+      ],
+      "viva": [
+        {
+          "question": "Which nerve roots mediate the knee-jerk reflex?",
+          "answer": "Mainly L3–L4, with the femoral nerve carrying afferent and efferent fibres."
+        },
+        {
+          "question": "What is reciprocal inhibition?",
+          "answer": "Activation of the agonist muscle is accompanied by inhibition of the antagonist via inhibitory interneurons, allowing coordinated movement."
+        }
+      ],
+      "safety_note": "Educational demonstration only. Obtain consent, respect privacy and follow the institution's SOP. Do not use findings for diagnosis without clinical training.",
+      "content_status": "complete"
+    }
+  ],
+  "checklist": [
+    "I can describe the neuron and action potential.",
+    "I can explain synaptic transmission and two drug examples.",
+    "I can trace a reflex arc and grade a reflex.",
+    "I can compare sympathetic and parasympathetic effects.",
+    "I can interpret a CSF pattern in meningitis.",
+    "I have reviewed the chapter MCQs and the reflex practical."
+  ],
+  "sources": [
+    "Guyton AC, Hall JE. Textbook of Medical Physiology. 14th ed. Elsevier.",
+    "Tortora GJ, Derrickson B. Principles of Anatomy and Physiology. 15th ed. Wiley.",
+    "Rifai N, Horvath AR, Wittwer CT, eds. Tietz Textbook of Clinical Chemistry and Molecular Diagnostics. 6th ed. Elsevier.",
+    "World Health Organization. Laboratory Methods for the Diagnosis of Meningitis. Geneva: WHO."
+  ],
+  "subject_id": "m1-anatomy-physiology"
+}

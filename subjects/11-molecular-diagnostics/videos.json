@@ -1,0 +1,122 @@
+[
+  {
+    "id": "video-WKAUtJQ69n8-m10-next-generation-sequencing",
+    "youtube_id": "WKAUtJQ69n8",
+    "url": "https://www.youtube.com/watch?v=WKAUtJQ69n8",
+    "title": "NGS Explained: Next Generation Sequencing Step-by-Step",
+    "channel": "ClevaLab",
+    "duration_seconds": 455,
+    "language": "English",
+    "difficulty": "beginner",
+    "topic": "Next-Generation Sequencing and Genomic Applications",
+    "objectives": [],
+    "verified_at": "2026-12-02",
+    "verification_source": "YouTube oEmbed + watch page (title, channel, duration) on 2026-12-02",
+    "chapter_ids": [
+      "m10-next-generation-sequencing"
+    ],
+    "chapter_id": "m10-next-generation-sequencing",
+    "view_count": 748245,
+    "relevance_note": "Step-by-step animation of NGS library preparation, cluster generation, sequencing by synthesis and data analysis."
+  },
+  {
+    "id": "video-rpLSvEbOmqc-m10-molecular-pcr",
+    "youtube_id": "rpLSvEbOmqc",
+    "url": "https://www.youtube.com/watch?v=rpLSvEbOmqc",
+    "title": "qPCR and PCR Explained: Real-Time PCR Animation",
+    "channel": "ClevaLab",
+    "duration_seconds": 418,
+    "language": "English",
+    "difficulty": "beginner",
+    "topic": "Molecular Diagnostics: PCR and Nucleic Acid Testing",
+    "objectives": [],
+    "verified_at": "2026-12-02",
+    "verification_source": "YouTube oEmbed + watch page (title, channel, duration) on 2026-12-02",
+    "chapter_ids": [
+      "m10-molecular-pcr"
+    ],
+    "chapter_id": "m10-molecular-pcr",
+    "view_count": 311133,
+    "relevance_note": "Animation explaining PCR, real-time detection and quantification of amplified DNA."
+  },
+  {
+    "id": "video-ZDZUAleWX78-m10-electrophoresis-blotting",
+    "youtube_id": "ZDZUAleWX78",
+    "url": "https://www.youtube.com/watch?v=ZDZUAleWX78",
+    "title": "Gel Electrophoresis",
+    "channel": "Amoeba Sisters",
+    "duration_seconds": 475,
+    "language": "English",
+    "difficulty": "beginner",
+    "topic": "Electrophoresis and Blotting Techniques",
+    "objectives": [],
+    "verified_at": "2026-12-02",
+    "verification_source": "YouTube oEmbed + watch page (title, channel, duration) on 2026-12-02",
+    "chapter_ids": [
+      "m10-electrophoresis-blotting"
+    ],
+    "chapter_id": "m10-electrophoresis-blotting",
+    "view_count": 3294699,
+    "relevance_note": "Introduces gel electrophoresis and how charged molecules are separated by size."
+  },
+  {
+    "id": "video-0apJ5Fe_fTc-m10-next-generation-sequencing",
+    "youtube_id": "0apJ5Fe_fTc",
+    "url": "https://www.youtube.com/watch?v=0apJ5Fe_fTc",
+    "title": "NGS Workflow Explained in Hindi| Next-Generation Sequencing Step by Step #NGS #biotech #genomics",
+    "channel": "apnabiotech",
+    "duration_seconds": 275,
+    "language": "Hindi",
+    "difficulty": "intermediate",
+    "topic": "Next-Generation Sequencing and Genomic Applications",
+    "objectives": [],
+    "verified_at": "2026-12-02",
+    "verification_source": "YouTube oEmbed + watch page (title, channel, duration) on 2026-12-02",
+    "chapter_ids": [
+      "m10-next-generation-sequencing"
+    ],
+    "chapter_id": "m10-next-generation-sequencing",
+    "view_count": 302,
+    "relevance_note": "Describes the NGS workflow from library preparation to sequencing and analysis."
+  },
+  {
+    "id": "video-H8mhRijHsAw-m10-electrophoresis-blotting",
+    "youtube_id": "H8mhRijHsAw",
+    "url": "https://www.youtube.com/watch?v=H8mhRijHsAw",
+    "title": "Electrophoresis in Hindi | Types | Gel electrophoresis | Application | Biochemistry | MLT",
+    "channel": "Jiyashanky MEDICAL EDUCATION",
+    "duration_seconds": 925,
+    "language": "Hindi",
+    "difficulty": "beginner",
+    "topic": "Electrophoresis and Blotting Techniques",
+    "objectives": [],
+    "verified_at": "2026-12-02",
+    "verification_source": "YouTube oEmbed + watch page (title, channel, duration) on 2026-12-02",
+    "chapter_ids": [
+      "m10-electrophoresis-blotting"
+    ],
+    "chapter_id": "m10-electrophoresis-blotting",
+    "view_count": 69479,
+    "relevance_note": "Explains electrophoresis principles, gel types and clinical applications."
+  },
+  {
+    "id": "video-zcnhx2Pdpnw-m10-molecular-pcr",
+    "youtube_id": "zcnhx2Pdpnw",
+    "url": "https://www.youtube.com/watch?v=zcnhx2Pdpnw",
+    "title": "pcr explained | pcr in hindi | polymerase chain reaction in hindi | pcr techniques in biotechnology",
+    "channel": "Biology ScienceSK",
+    "duration_seconds": 612,
+    "language": "Hindi",
+    "difficulty": "beginner",
+    "topic": "Molecular Diagnostics: PCR and Nucleic Acid Testing",
+    "objectives": [],
+    "verified_at": "2026-12-02",
+    "verification_source": "YouTube oEmbed + watch page (title, channel, duration) on 2026-12-02",
+    "chapter_ids": [
+      "m10-molecular-pcr"
+    ],
+    "chapter_id": "m10-molecular-pcr",
+    "view_count": 462850,
+    "relevance_note": "Explains PCR steps, components and exponential amplification in Hindi."
+  }
+]

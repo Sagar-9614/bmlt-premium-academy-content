@@ -1,0 +1,11 @@
+{
+  "id": "m1-anatomy-physiology",
+  "slug": "human-anatomy-physiology",
+  "title": "Human Anatomy and Physiology",
+  "subtitle": "",
+  "color_hex": "#0E7490",
+  "icon": "anatomy",
+  "module_number": 1,
+  "order": 1,
+  "content_status": "complete"
+}

@@ -1,0 +1,211 @@
+{
+  "id": "m10-poct-biosensors",
+  "slug": "m10-poct-biosensors",
+  "title": "Point-of-Care Testing, Biosensors and Future Technologies",
+  "subtitle": "Diagnostics closer to the patient",
+  "tier": "A",
+  "scope_label": "core",
+  "order": 5,
+  "estimated_minutes": 75,
+  "content_status": "expanded",
+  "version": 2,
+  "objectives": [
+    "Explain pOCT devices",
+    "Explain biosensor principles",
+    "Explain microfluidics and lab-on-a-chip",
+    "Explain wearables and continuous monitoring",
+    "Explain validation and governance"
+  ],
+  "bloom": {
+    "understand": [
+      "POCT devices",
+      "Microfluidics and lab-on-a-chip"
+    ],
+    "apply": [
+      "Biosensor principles"
+    ],
+    "analyze": [
+      "Wearables and continuous monitoring"
+    ],
+    "evaluate": [
+      "Validation and governance"
+    ]
+  },
+  "topics": [
+    {
+      "id": "m10-poct-biosensors-t1",
+      "slug": "poct-devices",
+      "title": "POCT devices",
+      "tier": "A",
+      "bloom_level": "understand",
+      "summary": "Glucose meters, blood gas analysers and rapid infectious disease tests.",
+      "video_id": null
+    },
+    {
+      "id": "m10-poct-biosensors-t2",
+      "slug": "biosensor-principles",
+      "title": "Biosensor principles",
+      "tier": "A",
+      "bloom_level": "apply",
+      "summary": "Biorecognition, transducers and signal measurement.",
+      "video_id": null
+    },
+    {
+      "id": "m10-poct-biosensors-t3",
+      "slug": "microfluidics-and-lab-on-a-chip",
+      "title": "Microfluidics and lab-on-a-chip",
+      "tier": "A",
+      "bloom_level": "understand",
+      "summary": "Small-volume handling and integrated assays.",
+      "video_id": null
+    },
+    {
+      "id": "m10-poct-biosensors-t4",
+      "slug": "wearables-and-continuous-monitoring",
+      "title": "Wearables and continuous monitoring",
+      "tier": "A",
+      "bloom_level": "analyze",
+      "summary": "Continuous glucose sensors and remote data.",
+      "video_id": null
+    },
+    {
+      "id": "m10-poct-biosensors-t5",
+      "slug": "validation-and-governance",
+      "title": "Validation and governance",
+      "tier": "A",
+      "bloom_level": "evaluate",
+      "summary": "Accuracy, connectivity, cybersecurity and clinical oversight.",
+      "video_id": null
+    }
+  ],
+  "sections": {
+    "definitions": [
+      {
+        "term": "Biosensor",
+        "definition": "An analytical device that combines a biological recognition element with a transducer to produce a measurable signal."
+      },
+      {
+        "term": "Transducer",
+        "definition": "A component that converts a chemical, biological or physical interaction into an electrical or optical signal."
+      },
+      {
+        "term": "Lateral flow assay",
+        "definition": "A membrane-based test in which sample moves by capillary action and analyte is captured at a line, producing a visible signal."
+      },
+      {
+        "term": "Microfluidics",
+        "definition": "The manipulation of small volumes of fluid, typically microlitres or less, in channels and chambers on a chip."
+      },
+      {
+        "term": "Continuous glucose monitoring",
+        "definition": "A wearable system that measures glucose in interstitial fluid at intervals and transmits the data for trend and alarm use."
+      },
+      {
+        "term": "Point-of-care testing",
+        "definition": "Testing performed near the patient by an operator outside the central laboratory, with results used for immediate clinical decisions."
+      }
+    ],
+    "lab_principle": "",
+    "reagents": [],
+    "procedure": [],
+    "formulas": [],
+    "reference_ranges": [],
+    "clinical_significance": [],
+    "common_errors": [],
+    "quality_control": [],
+    "revision_notes": [
+      "This is an outline chapter. The verified scope is the 5 topics listed above.",
+      "Detailed theory, practical procedure and a full question bank are being authored.",
+      "Use the practice MCQ and viva questions to check recall before moving on.",
+      "A biosensor has two essential parts: a selective biorecognition element and a transducer that converts the interaction into a measurable signal.",
+      "A lateral flow control line confirms that flow and reagents worked; it does not by itself prove that the analyte was absent.",
+      "Continuous glucose monitors measure interstitial glucose, which lags behind blood glucose; hypoglycaemia should be confirmed with a blood glucose measurement.",
+      "POCT governance covers training, quality control, connectivity, documentation, critical value escalation and cybersecurity under ISO 22870."
+    ],
+    "theory": [
+      {
+        "heading": "Recognition, transduction and signal",
+        "tier": "A",
+        "bloom_level": "understand",
+        "body": "A biosensor couples a biological recognition element to a transducer. The recognition element may be an enzyme, antibody, nucleic acid, receptor, aptamer or whole cell, and it provides selectivity. The transducer converts binding or reaction into an electrical, optical, piezoelectric or thermal signal. In an amperometric glucose sensor, glucose oxidase oxidises glucose and produces hydrogen peroxide, which is oxidised at an electrode; the current is proportional to glucose concentration. Lateral flow tests move sample by capillary action along a membrane; a labelled antibody binds the analyte, and a capture line produces a visible signal, with a control line confirming that flow occurred. Optical biosensors use absorbance, fluorescence, surface plasmon resonance or interferometry. Performance depends on the recognition element's affinity, the transducer's sensitivity and the sample matrix. In the laboratory, calibration, control materials and knowledge of interfering substances are needed before a biosensor result can be trusted. The recognition element must work in the real sample matrix, where proteins, cells and pH can alter binding, and wash steps or blocking reduce non-specific binding that would raise background.",
+        "source": "Tietz Fundamentals of Clinical Chemistry and Molecular Diagnostics; WHO Point-of-Care Testing: Landscape and Guidance"
+      },
+      {
+        "heading": "POCT devices, microfluidics and wearables",
+        "tier": "B",
+        "bloom_level": "apply",
+        "body": "Point-of-care devices include glucose meters, blood gas and electrolyte analysers, coagulation monitors, pregnancy and infectious disease rapid tests, cardiac troponin assays and HbA1c meters. They reduce turnaround time and bring testing closer to the patient, but they use whole blood or small volumes and are often less precise than laboratory methods. Microfluidic devices handle microlitre volumes in channels, chambers and valves on a chip; capillary, centrifugal or pressure-driven flow can integrate lysis, separation, amplification and detection. Lab-on-a-chip systems are useful where sample volume is limited or where testing must occur near the patient. Wearables include continuous glucose monitors that measure interstitial fluid glucose, usually through an enzyme electrode, with a lag behind blood glucose, and devices that transmit data wirelessly. Connectivity allows results to enter the record, but it also creates risks of transcription error, data loss and cybersecurity breach. Device selection depends on the setting: a clinic glucose meter, an ambulance blood gas analyser and a laboratory molecular platform have different requirements, and microfluidic assays often trade multiplexing or precision for speed and low sample volume.",
+        "source": "WHO Point-of-Care Testing: Landscape and Guidance; Tietz Fundamentals of Clinical Chemistry and Molecular Diagnostics"
+      },
+      {
+        "heading": "Validation, governance and safe use",
+        "tier": "A",
+        "bloom_level": "evaluate",
+        "body": "A POCT device must be verified in the setting where it will be used, against a laboratory method, across the clinically relevant range and with the intended operators. Precision, accuracy, interference, lot-to-lot variation and sample type should be assessed, and the device must be fit for the population, including neonates and patients with abnormal haematocrit. Governance covers operator training and competency, written procedures, daily and lot-specific quality control, maintenance, temperature monitoring, connectivity, result documentation and critical value escalation. ISO 22870, used with ISO 15189, sets quality requirements for point-of-care testing. Pre-analytical errors include inadequate sample, wrong timing, haematocrit interference and exposure to heat or cold; post-analytical errors include wrong units, unrecorded results and failure to act on a critical value. Cybersecurity and privacy must be planned, not added later. A device that is convenient but unconnected and unmonitored is a patient safety risk. Operator technique is a major source of error, so competency should be reassessed at defined intervals, and results generated outside the laboratory still belong to the patient record and carry the same confidentiality and retention requirements.",
+        "source": "ISO 22870 Point-of-care testing; ISO 15189 Medical laboratories; CLSI POCT01 Point-of-Care Testing"
+      }
+    ]
+  },
+  "mcqs": [
+    {
+      "id": "m10-poct-biosensors-q01",
+      "stem": "A biosensor converts:",
+      "options": [
+        "A biological signal into a measurable signal",
+        "A chemical into a drug",
+        "A cell into a colony",
+        "A protein into DNA"
+      ],
+      "correct_index": 0,
+      "explanation": "A biosensor couples a biological recognition element to a transducer that converts binding or reaction into an electrical, optical or other measurable signal.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "difficulty": "easy",
+      "source_type": "practice_question",
+      "source_reference": ""
+    }
+  ],
+  "exam_questions": [
+    {
+      "id": "m10-poct-biosensors-e01",
+      "question": "Describe the principles of biosensors and the requirements for introducing a new point-of-care test.",
+      "marks": 10,
+      "type": "long_answer",
+      "answer": "A biosensor combines a biorecognition element such as an antibody or enzyme with a transducer. Before clinical use, a POCT must be validated for accuracy, precision, analytical range and interference, and operators must be trained. Governance covers QC, connectivity, result documentation, cybersecurity and escalation of critical results.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "source_type": "practice_question",
+      "source_reference": ""
+    }
+  ],
+  "viva": [
+    {
+      "id": "m10-poct-biosensors-v01",
+      "question": "Why is connectivity important for POCT devices?",
+      "answer": "It allows results to enter the patient record automatically, reducing transcription errors and enabling remote quality monitoring.",
+      "bloom_level": "understand",
+      "tier": "A"
+    },
+    {
+      "id": "m10-poct-biosensors-v02",
+      "question": "What is a microfluidic device?",
+      "answer": "A chip-based system that manipulates small volumes of fluid to perform reactions, separation or detection with minimal sample.",
+      "bloom_level": "understand",
+      "tier": "A"
+    }
+  ],
+  "practicals": [],
+  "checklist": [
+    "Read each listed topic and write a one-line summary.",
+    "Define the key terms in your own words.",
+    "Attempt the practice MCQ and review the explanation.",
+    "Answer the viva questions aloud without looking at the model answers."
+  ],
+  "sources": [
+    "Burtis CA, Bruns DE. Tietz Fundamentals of Clinical Chemistry and Molecular Diagnostics. Elsevier.",
+    "Burtis CA, Ashwood ER, Bruns DE. Tietz Textbook of Clinical Chemistry and Molecular Diagnostics.",
+    "Clinical and Laboratory Standards Institute. Molecular Diagnostic Methods.",
+    "World Health Organization. Point-of-Care Testing: Landscape and Guidance."
+  ],
+  "subject_id": "madvanced_instrumentation"
+}
