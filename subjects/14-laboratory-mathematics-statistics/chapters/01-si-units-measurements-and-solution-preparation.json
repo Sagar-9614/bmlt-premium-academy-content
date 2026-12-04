@@ -1,0 +1,459 @@
+{
+  "id": "mlabmath-units-solutions",
+  "slug": "si-units-measurements-and-solution-preparation",
+  "title": "SI Units, Measurements and Solution Preparation",
+  "subtitle": "Convert units correctly, round honestly and prepare solutions that mean what the label says",
+  "tier": "A",
+  "scope_label": "expanded",
+  "order": 1,
+  "estimated_minutes": 100,
+  "content_status": "complete",
+  "version": 1,
+  "objectives": [
+    "Express common laboratory results in SI and conventional units and convert between them.",
+    "Apply significant figures and rounding rules to measurements and calculations.",
+    "Calculate molarity, molality, normality and percent concentration.",
+    "Prepare a solution and a serial dilution with correct technique.",
+    "Explain how buffers resist pH change and how to check a prepared buffer."
+  ],
+  "bloom": {
+    "remember": [
+      "Express common laboratory results in SI and conventional units and convert between them."
+    ],
+    "understand": [
+      "Apply significant figures and rounding rules to measurements and calculations."
+    ],
+    "apply": [
+      "Calculate molarity, molality, normality and percent concentration."
+    ],
+    "analyze": [
+      "Prepare a solution and a serial dilution with correct technique."
+    ],
+    "evaluate": [
+      "Explain how buffers resist pH change and how to check a prepared buffer."
+    ],
+    "create": []
+  },
+  "topics": [
+    {
+      "id": "mlabmath-units-solutions--si-units",
+      "slug": "si-units",
+      "title": "SI units and conversion",
+      "tier": "A",
+      "bloom_level": "apply",
+      "summary": "Base units, derived units and the factors used in clinical reports.",
+      "video_id": null
+    },
+    {
+      "id": "mlabmath-units-solutions--significant-figures",
+      "slug": "significant-figures",
+      "title": "Significant figures and rounding",
+      "tier": "A",
+      "bloom_level": "apply",
+      "summary": "Report only the digits the method can support.",
+      "video_id": null
+    },
+    {
+      "id": "mlabmath-units-solutions--concentration",
+      "slug": "concentration",
+      "title": "Molarity, molality and normality",
+      "tier": "A",
+      "bloom_level": "apply",
+      "summary": "Three ways to express the amount of solute.",
+      "video_id": null
+    },
+    {
+      "id": "mlabmath-units-solutions--dilutions-and-buffers",
+      "slug": "dilutions-and-buffers",
+      "title": "Dilutions and buffers",
+      "tier": "A",
+      "bloom_level": "apply",
+      "summary": "Serial dilutions, percent solutions and Henderson-Hasselbalch.",
+      "video_id": null
+    }
+  ],
+  "sections": {
+    "theory": [
+      {
+        "heading": "Units are part of the result",
+        "tier": "A",
+        "bloom_level": "apply",
+        "body": "The International System of Units (SI) provides a common language for measurements. The seven base units include the metre, kilogram, second, ampere, kelvin, mole and candela. Clinical laboratories mostly use derived units: mol/L for substance concentration, g/L for mass concentration, Pa for pressure and kat for catalytic activity. Many methods and clinicians still use conventional units, so conversion is a daily task. Glucose is converted from mg/dL to mmol/L by multiplying by 0.0555; cholesterol by 0.02586; creatinine by 88.4; calcium by 0.25; bilirubin by 17.1. A result without its unit is meaningless, and a unit error can be fatal. Always write the unit, check the conversion factor against the method sheet, and confirm the report matches the unit expected by the clinical team.",
+        "source": "ISO 80000-1 Quantities and units; IFCC recommendations on units."
+      },
+      {
+        "heading": "Round at the end, not in the middle",
+        "tier": "A",
+        "bloom_level": "apply",
+        "body": "Significant figures communicate the precision of a measurement. Non-zero digits are significant; zeros between them are significant; leading zeros are not; trailing zeros after a decimal point are significant. For addition and subtraction, keep the smallest number of decimal places; for multiplication and division, keep the smallest number of significant figures. Round only the final answer, because early rounding accumulates error. A calculated dose or a dilution factor should not be reported with more digits than the starting measurement supports. In the laboratory, the analyser's precision and the reference interval determine how many decimals belong in a report. Reporting a glucose as 5.1234 mmol/L implies a precision the method does not have and can hide a clinically important change.",
+        "source": "CLSI EP29 Expression of Measurement Uncertainty in Laboratory Medicine."
+      },
+      {
+        "heading": "Molarity, molality and normality",
+        "tier": "A",
+        "bloom_level": "apply",
+        "body": "Molarity (M) is moles of solute per litre of solution. Molality (m) is moles of solute per kilogram of solvent; it is independent of temperature and is useful for osmotic and freezing-point work. Normality (N) is equivalents per litre and depends on the reaction: for a monovalent acid or base it equals molarity, while for sulphuric acid it is twice the molarity. Equivalent weight is molar mass divided by the number of reactive units. When preparing a solution, calculate the mass, dissolve it in less than the final volume, adjust the pH if required, then make up to the mark in a volumetric flask. Never add solvent to the final volume before the solute has dissolved, and never prepare a volumetric solution in a measuring cylinder when accuracy matters.",
+        "source": "ISO 15189 and standard analytical chemistry practice."
+      },
+      {
+        "heading": "Dilutions and buffers",
+        "tier": "A",
+        "bloom_level": "apply",
+        "body": "A dilution obeys C1 × V1 = C2 × V2. A serial dilution repeats a fixed dilution factor and is used for calibration curves, titres and susceptibility testing. Percent concentration has three forms: weight/volume (g per 100 mL), volume/volume (mL per 100 mL) and weight/weight (g per 100 g). Normal saline 0.9% w/v contains 0.9 g sodium chloride per 100 mL. Buffers resist pH change when a weak acid and its conjugate base are present. The Henderson-Hasselbalch equation, pH = pKa + log([A−]/[HA]), predicts the pH and shows that buffering is best near the pKa. Phosphate, Tris and acetate buffers are common. After preparation, measure the pH with a calibrated meter; a buffer that looks clear can still be at the wrong pH.",
+        "source": "Young DS. Effects of preanalytical variables on clinical laboratory tests."
+      }
+    ],
+    "definitions": [
+      {
+        "term": "Molarity",
+        "definition": "Moles of solute per litre of solution, abbreviated mol/L or M."
+      },
+      {
+        "term": "Molality",
+        "definition": "Moles of solute per kilogram of solvent, independent of temperature."
+      },
+      {
+        "term": "Normality",
+        "definition": "Equivalents of reactive species per litre of solution."
+      },
+      {
+        "term": "Serial dilution",
+        "definition": "A sequence of dilutions in which each step uses the previous dilution, producing a geometric series of concentrations."
+      },
+      {
+        "term": "Buffer",
+        "definition": "A solution of a weak acid and its conjugate base, or a weak base and its conjugate acid, that resists pH change."
+      },
+      {
+        "term": "Significant figures",
+        "definition": "The digits in a measurement that carry meaning about its precision."
+      }
+    ],
+    "diagrams": [
+      {
+        "title": "Preparing a standard solution",
+        "caption": "Weigh, dissolve, transfer, adjust and make up to the mark; then verify.",
+        "steps": [
+          "Calculate the required mass from molarity, volume and molar mass.",
+          "Weigh the reagent on a calibrated balance and record the batch.",
+          "Dissolve in a beaker with less than the final volume of solvent.",
+          "Transfer quantitatively to a volumetric flask with rinsings.",
+          "Adjust pH if required, then make up to the calibration mark.",
+          "Mix thoroughly, label with concentration, date and preparer, and verify."
+        ],
+        "source": "Original diagram for BMLT Premium Academy."
+      }
+    ],
+    "lab_principle": "A number is only a result when its unit, precision and preparation are all correct.",
+    "reagents": [
+      {
+        "name": "Sodium chloride",
+        "composition": "Analytical grade NaCl, molar mass 58.44 g/mol.",
+        "note": "Used to prepare 0.9% w/v normal saline and molar standards."
+      },
+      {
+        "name": "Potassium dihydrogen phosphate",
+        "composition": "KH2PO4, molar mass 136.09 g/mol.",
+        "note": "Acid component of a phosphate buffer."
+      },
+      {
+        "name": "Disodium hydrogen phosphate",
+        "composition": "Na2HPO4, molar mass 141.96 g/mol.",
+        "note": "Base component of a phosphate buffer."
+      }
+    ],
+    "procedure": [
+      "Calculate the mass or volume of solute needed and record the calculation.",
+      "Weigh the solute on a calibrated analytical balance using a suitable container.",
+      "Dissolve the solute in approximately 80% of the final volume of solvent.",
+      "Transfer the solution to a volumetric flask and rinse the beaker into the flask.",
+      "Adjust the pH with a calibrated meter if the recipe requires it.",
+      "Make up to the calibration mark, stopper and mix by inversion.",
+      "Label the solution with name, concentration, date, preparer and expiry, then verify."
+    ],
+    "formulas": [
+      {
+        "name": "Dilution",
+        "expression": "C1 × V1 = C2 × V2",
+        "note": "Use the same units on both sides; solve for the unknown volume."
+      },
+      {
+        "name": "Molarity",
+        "expression": "M = mass (g) ÷ (molar mass × volume in L)",
+        "note": "Molar mass must match the hydrated or anhydrous form used."
+      },
+      {
+        "name": "Percent w/v",
+        "expression": "% w/v = mass of solute (g) ÷ volume of solution (mL) × 100",
+        "note": "0.9% w/v saline contains 0.9 g per 100 mL."
+      },
+      {
+        "name": "Buffer pH",
+        "expression": "pH = pKa + log([A−] ÷ [HA])",
+        "note": "The buffer works best when the ratio is close to 1."
+      }
+    ],
+    "reference_ranges": [
+      {
+        "parameter": "Plasma glucose",
+        "range": "70–99",
+        "unit": "mg/dL",
+        "note": "Fasting adult; multiply by 0.0555 for mmol/L."
+      },
+      {
+        "parameter": "Serum creatinine",
+        "range": "0.7–1.3",
+        "unit": "mg/dL",
+        "note": "Adult male; multiply by 88.4 for µmol/L."
+      },
+      {
+        "parameter": "Serum calcium",
+        "range": "8.6–10.2",
+        "unit": "mg/dL",
+        "note": "Multiply by 0.25 for mmol/L."
+      }
+    ],
+    "clinical_significance": [
+      "A ten-fold unit error in a drug level or electrolyte can cause harm.",
+      "An incorrectly prepared buffer changes the pH and invalidates an enzymatic assay.",
+      "A dilution error in a susceptibility test changes the reported MIC and antibiotic choice.",
+      "Reporting too many decimals can hide a real trend or imply false precision."
+    ],
+    "common_errors": [
+      "Using the hydrated salt mass when the recipe refers to the anhydrous form.",
+      "Making up to volume before the solute has fully dissolved.",
+      "Confusing mg/dL with mmol/L and reporting the wrong unit.",
+      "Rounding intermediate values and carrying the error into the final result.",
+      "Preparing a buffer without checking the final pH."
+    ],
+    "quality_control": [
+      "Record every calculation and have a second person check critical preparations.",
+      "Use calibrated balances, volumetric flasks and pH meters.",
+      "Label all prepared solutions and respect expiry dates.",
+      "Verify new reagent lots against the current lot before use.",
+      "Investigate any quality-control shift that follows a reagent preparation."
+    ],
+    "revision_notes": [
+      "Glucose mg/dL × 0.0555 = mmol/L; creatinine mg/dL × 88.4 = µmol/L.",
+      "Molarity is per litre of solution; molality is per kilogram of solvent.",
+      "C1V1 = C2V2 for every dilution.",
+      "A buffer is best at pH = pKa ± 1."
+    ],
+    "case_questions": [
+      "A recipe asks for 0.1 M phosphate buffer at pH 7.4, but the pH meter reads 8.1 after preparation. What could have gone wrong and what will you do?",
+      "A glucose result is reported as 5.0 mmol/L but the request form used mg/dL. What is the value in mg/dL and why does the unit matter?"
+    ]
+  },
+  "exam_questions": [
+    {
+      "id": "mlabmath-units-solutions-e01",
+      "question": "Convert 126 mg/dL glucose to mmol/L and 5.5 mmol/L glucose to mg/dL.",
+      "marks": 5,
+      "type": "short",
+      "answer": "126 × 0.0555 = 6.99 mmol/L, approximately 7.0 mmol/L. 5.5 ÷ 0.0555 = 99 mg/dL. Always state the unit and the conversion factor used.",
+      "bloom_level": "apply",
+      "tier": "A",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mlabmath-units-solutions-e02",
+      "question": "Describe how you would prepare 500 mL of 0.9% w/v sodium chloride.",
+      "marks": 10,
+      "type": "long",
+      "answer": "Weigh 4.5 g NaCl, dissolve in about 400 mL purified water, transfer to a 500 mL volumetric flask, rinse, make up to the mark and mix. Label and verify. 0.9 g/100 mL × 5 = 4.5 g.",
+      "bloom_level": "apply",
+      "tier": "A",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mlabmath-units-solutions-e03",
+      "question": "Explain the difference between molarity, molality and normality.",
+      "marks": 10,
+      "type": "long",
+      "answer": "Molarity is moles per litre of solution; molality is moles per kilogram of solvent; normality is equivalents per litre and depends on the reaction. For a monovalent species normality equals molarity, but for divalent species it may be twice molarity.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mlabmath-units-solutions-e04",
+      "question": "Why should intermediate calculations not be rounded?",
+      "marks": 5,
+      "type": "short",
+      "answer": "Each rounding step introduces error that accumulates. Keep full precision during the calculation and round only the final answer to the precision supported by the measurement.",
+      "bloom_level": "evaluate",
+      "tier": "A",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "mlabmath-units-solutions-q01",
+      "stem": "Which is the SI unit for substance concentration?",
+      "options": [
+        "g/dL",
+        "mol/L",
+        "mg%",
+        "IU/L"
+      ],
+      "correct_index": 1,
+      "explanation": "Substance concentration is expressed in moles per litre in the SI system.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "medium",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mlabmath-units-solutions-q02",
+      "stem": "How many grams of NaCl are needed for 250 mL of 0.9% w/v saline?",
+      "options": [
+        "0.225 g",
+        "2.25 g",
+        "9 g",
+        "22.5 g"
+      ],
+      "correct_index": 1,
+      "explanation": "0.9 g per 100 mL × 2.5 = 2.25 g.",
+      "bloom_level": "apply",
+      "tier": "A",
+      "difficulty": "medium",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mlabmath-units-solutions-q03",
+      "stem": "A 1:10 dilution is followed by another 1:10 dilution. What is the final dilution?",
+      "options": [
+        "1:20",
+        "1:100",
+        "1:1000",
+        "1:11"
+      ],
+      "correct_index": 1,
+      "explanation": "The dilution factors multiply: 10 × 10 = 100.",
+      "bloom_level": "apply",
+      "tier": "A",
+      "difficulty": "medium",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mlabmath-units-solutions-q04",
+      "stem": "Which equation describes a buffer?",
+      "options": [
+        "Beer-Lambert",
+        "Henderson-Hasselbalch",
+        "Nernst",
+        "Michaelis-Menten"
+      ],
+      "correct_index": 1,
+      "explanation": "Henderson-Hasselbalch relates pH, pKa and the acid-base ratio.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "medium",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mlabmath-units-solutions-q05",
+      "stem": "A result of 5.1234 mmol/L is reported by a method with two decimal places of precision. What is the best report?",
+      "options": [
+        "5.1234 mmol/L",
+        "5.12 mmol/L",
+        "5 mmol/L",
+        "5.123 mmol/L"
+      ],
+      "correct_index": 1,
+      "explanation": "Report to the precision the method supports, usually two decimals here.",
+      "bloom_level": "evaluate",
+      "tier": "A",
+      "difficulty": "medium",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    }
+  ],
+  "viva": [
+    {
+      "id": "mlabmath-units-solutions-v01",
+      "question": "Why is molality independent of temperature?",
+      "answer": "Molality uses mass of solvent, which does not change with temperature, whereas volume does.",
+      "bloom_level": "understand",
+      "tier": "B"
+    },
+    {
+      "id": "mlabmath-units-solutions-v02",
+      "question": "What is the difference between 0.9% w/v and 0.9% v/v?",
+      "answer": "w/v means grams per 100 mL of solution; v/v means millilitres per 100 mL of solution.",
+      "bloom_level": "understand",
+      "tier": "B"
+    },
+    {
+      "id": "mlabmath-units-solutions-v03",
+      "question": "Why must a volumetric flask be used for a standard solution?",
+      "answer": "Its calibration mark gives a known volume at a stated temperature, so the concentration is accurate.",
+      "bloom_level": "understand",
+      "tier": "B"
+    },
+    {
+      "id": "mlabmath-units-solutions-v04",
+      "question": "How would you check a newly prepared buffer?",
+      "answer": "Measure the pH with a calibrated meter at the working temperature and compare with the specification; check appearance and label.",
+      "bloom_level": "understand",
+      "tier": "B"
+    }
+  ],
+  "practicals": [
+    {
+      "id": "mlabmath-units-solutions-p01",
+      "title": "Prepare normal saline and a serial dilution",
+      "aim": "Prepare 100 mL of 0.9% w/v NaCl and a five-step twofold dilution of a coloured dye.",
+      "principle": "Accurate mass, volume and mixing produce a known concentration; serial dilution produces a geometric series.",
+      "requirements": "Analytical balance, NaCl, purified water, 100 mL volumetric flask, measuring cylinders, dye, tubes, pipettes, labels.",
+      "reagents": [
+        "Sodium chloride 0.9% w/v",
+        "Coloured dye solution",
+        "Purified water"
+      ],
+      "specimen": "Not applicable",
+      "procedure": [
+        "Calculate and weigh 0.9 g NaCl.",
+        "Dissolve and make up to 100 mL in a volumetric flask.",
+        "Label the saline with concentration, date and initials.",
+        "Prepare five tubes containing 1 mL diluent.",
+        "Add 1 mL dye to tube 1, mix, transfer 1 mL to tube 2, and continue.",
+        "Observe the colour series and calculate each dilution factor."
+      ],
+      "observation": "A clear saline solution and a visibly decreasing dye series.",
+      "calculation": "Not applicable",
+      "reference_range": "Not applicable",
+      "interpretation": "The saline should be 0.9% w/v; the dye concentrations should halve at each step (1:2, 1:4, 1:8, 1:16, 1:32).",
+      "precautions": "Use a calibrated balance and volumetric glassware; label everything; do not mouth pipette.",
+      "errors": "Using a measuring cylinder instead of a volumetric flask, incomplete dissolution, and carrying over volume between tubes.",
+      "viva": [
+        "Why is the final volume important?",
+        "How would you make a 1:5 dilution?"
+      ],
+      "safety_note": "Follow the institutional SOP, wear PPE and report any exposure or incident immediately.",
+      "content_status": "complete",
+      "tier": "B"
+    }
+  ],
+  "checklist": [
+    "I can convert common analytes between SI and conventional units.",
+    "I can apply significant-figure and rounding rules.",
+    "I can calculate molarity, molality, normality and percent concentration.",
+    "I can prepare a solution and a serial dilution accurately.",
+    "I can explain and check a buffer using Henderson-Hasselbalch."
+  ],
+  "sources": [
+    "ISO 80000-1. Quantities and units — Part 1: General.",
+    "IFCC. Recommendations on units for reporting clinical laboratory results.",
+    "CLSI EP29. Expression of Measurement Uncertainty in Laboratory Medicine."
+  ],
+  "subject_id": "mlab_mathematics_statistics"
+}

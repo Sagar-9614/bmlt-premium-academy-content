@@ -1,0 +1,409 @@
+{
+  "id": "mrnd-biobanking-trials",
+  "slug": "biobanking-and-clinical-trials",
+  "title": "Biobanking and Clinical Trials",
+  "subtitle": "Preserving specimens, protecting donors and generating evidence that changes care",
+  "tier": "B",
+  "scope_label": "expanded",
+  "order": 3,
+  "estimated_minutes": 100,
+  "content_status": "complete",
+  "version": 1,
+  "objectives": [
+    "Describe the lifecycle of a biobank specimen.",
+    "Explain quality control and fitness-for-purpose in biobanking.",
+    "Outline the ethical and legal requirements for donated specimens.",
+    "Describe the laboratory's role in clinical trials and GCLP.",
+    "Explain biomarker development from discovery to clinical use."
+  ],
+  "bloom": {
+    "remember": [
+      "Describe the lifecycle of a biobank specimen."
+    ],
+    "understand": [
+      "Explain quality control and fitness-for-purpose in biobanking."
+    ],
+    "apply": [
+      "Outline the ethical and legal requirements for donated specimens."
+    ],
+    "analyze": [
+      "Describe the laboratory's role in clinical trials and GCLP."
+    ],
+    "evaluate": [
+      "Explain biomarker development from discovery to clinical use."
+    ],
+    "create": []
+  },
+  "topics": [
+    {
+      "id": "mrnd-biobanking-trials--biobank-lifecycle",
+      "slug": "biobank-lifecycle",
+      "title": "Biobank lifecycle",
+      "tier": "B",
+      "bloom_level": "apply",
+      "summary": "Collection, processing, storage, retrieval and disposal.",
+      "video_id": null
+    },
+    {
+      "id": "mrnd-biobanking-trials--biobank-quality",
+      "slug": "biobank-quality",
+      "title": "Biobank quality",
+      "tier": "B",
+      "bloom_level": "evaluate",
+      "summary": "Pre-analytical variables, aliquoting, temperature and chain of custody.",
+      "video_id": null
+    },
+    {
+      "id": "mrnd-biobanking-trials--ethics-consent",
+      "slug": "ethics-consent",
+      "title": "Ethics and consent",
+      "tier": "B",
+      "bloom_level": "evaluate",
+      "summary": "Informed consent, privacy, governance and benefit sharing.",
+      "video_id": null
+    },
+    {
+      "id": "mrnd-biobanking-trials--clinical-trials",
+      "slug": "clinical-trials",
+      "title": "Clinical trials and GCLP",
+      "tier": "B",
+      "bloom_level": "apply",
+      "summary": "Protocol, randomisation, blinding, endpoints and laboratory accreditation.",
+      "video_id": null
+    }
+  ],
+  "sections": {
+    "theory": [
+      {
+        "heading": "A biobank is a long-term promise",
+        "tier": "B",
+        "bloom_level": "apply",
+        "body": "A biobank collects, processes, stores and distributes biological specimens and associated data for research. The lifecycle begins with consent and collection, continues through processing and storage, and ends with retrieval, analysis or disposal. Every step must be documented: who collected the sample, when, how, at what temperature, with what delay and under which consent. Pre-analytical variables such as ischaemia time, anticoagulant, centrifugation and freeze-thaw cycles can change the molecular profile. Samples should be aliquoted to avoid repeated freeze-thaw, labelled with a unique identifier and stored in a monitored system. A biobank is only as valuable as its metadata and its ability to prove the provenance of each aliquot.",
+        "source": "ISBER Best Practices for Repositories; OECD biobank guidelines."
+      },
+      {
+        "heading": "Quality means fit for the intended research",
+        "tier": "B",
+        "bloom_level": "evaluate",
+        "body": "Biobank quality is not a single specification; it depends on the intended use. A sample suitable for DNA may be unsuitable for labile RNA or phosphoproteins. Quality control includes sample integrity, volume, cell viability, nucleic acid quality and contamination checks. Storage temperature, freezer alarms, liquid nitrogen levels and power backup must be monitored continuously. Chain of custody and access logs protect both the sample and the donor. Proficiency testing and periodic audits verify that procedures are followed. When a sample is depleted or fails QC, the biobank should record the event and inform the researcher. Fit-for-purpose samples with complete metadata are more valuable than large collections of uncertain quality.",
+        "source": "ISBER Best Practices; ISO 20387 Biobanking."
+      },
+      {
+        "heading": "Consent is a process, not a signature",
+        "tier": "B",
+        "bloom_level": "evaluate",
+        "body": "Donors must understand what is being collected, why, how it will be stored, who may use it, what will be returned and how privacy will be protected. Broad consent may be appropriate for future research, but it must be accompanied by governance and the option to withdraw where feasible. Ethics committee approval, data protection law and institutional policy apply. Identifiable data require strong access controls; de-identification reduces risk but does not eliminate it. Benefit sharing, commercial use and return of incidental findings should be addressed in policy. Vulnerable groups need additional safeguards. Trust is the biobank's most valuable asset, and it is lost quickly when donors feel used rather than respected.",
+        "source": "CIOMS International Ethical Guidelines; UNESCO Declaration on Human Genomic Data."
+      },
+      {
+        "heading": "Clinical trials depend on laboratory quality",
+        "tier": "B",
+        "bloom_level": "apply",
+        "body": "The laboratory supports clinical trials through eligibility testing, safety monitoring, endpoint measurement, sample processing and storage. Good Clinical Laboratory Practice (GCLP) combines Good Clinical Practice with ISO 15189 principles: documented protocols, trained staff, validated methods, audit trails, chain of custody and data integrity. Randomisation and blinding protect against bias; the laboratory must not reveal allocation unless the protocol requires it. Endpoint assays need predefined acceptance criteria and quality control. Biomarker development moves from discovery to analytical validation, clinical validation and clinical utility. Many biomarkers fail because early promise is not confirmed in independent, adequately powered studies. The laboratory's role is to generate reliable data, not to manufacture a desired result.",
+        "source": "WHO/TDR Good Clinical Laboratory Practice; ISO 15189; ICH-GCP."
+      }
+    ],
+    "definitions": [
+      {
+        "term": "Biobank",
+        "definition": "A repository of biological specimens and associated data used for research."
+      },
+      {
+        "term": "Metadata",
+        "definition": "Data that describe the specimen, its collection, processing, storage and associated clinical information."
+      },
+      {
+        "term": "Broad consent",
+        "definition": "Consent for future research uses that are not individually specified, within an approved governance framework."
+      },
+      {
+        "term": "Chain of custody",
+        "definition": "A documented record of every person who handled a specimen and every transfer."
+      },
+      {
+        "term": "GCLP",
+        "definition": "Good Clinical Laboratory Practice; quality standards for laboratories supporting clinical trials."
+      },
+      {
+        "term": "Biomarker",
+        "definition": "A biological measurement that indicates a normal process, disease or response to treatment."
+      }
+    ],
+    "diagrams": [
+      {
+        "title": "Biobank specimen lifecycle",
+        "caption": "Every transfer adds a record; the value of the sample depends on the completeness of that record.",
+        "steps": [
+          "Obtain consent and record the donor's preferences.",
+          "Collect and process the specimen under a defined protocol.",
+          "Aliquot, label and store at the specified temperature.",
+          "Monitor storage and record every access.",
+          "Retrieve, ship or analyse with chain of custody.",
+          "Return results, manage remaining material and dispose ethically."
+        ],
+        "source": "Original diagram for BMLT Premium Academy."
+      }
+    ],
+    "lab_principle": "A specimen without provenance is just a tube; a specimen with provenance is evidence.",
+    "reagents": [],
+    "procedure": [
+      "Obtain ethics approval and informed consent.",
+      "Collect and process the specimen according to the research protocol.",
+      "Record pre-analytical variables and clinical metadata.",
+      "Aliquot and label with a unique, traceable identifier.",
+      "Store under monitored conditions and log every access.",
+      "Retrieve and ship with chain of custody and temperature control.",
+      "Review quality, document use and dispose of remaining material ethically."
+    ],
+    "formulas": [
+      {
+        "name": "Sample recovery",
+        "expression": "Recovery = usable aliquots ÷ collected aliquots × 100",
+        "note": "A quality indicator for processing and storage."
+      },
+      {
+        "name": "Freeze-thaw cycles",
+        "expression": "Count each transition below and above the freezing point",
+        "note": "Minimise cycles to preserve labile analytes."
+      }
+    ],
+    "reference_ranges": [],
+    "clinical_significance": [
+      "Poor pre-analytical handling can invalidate a biomarker study.",
+      "Loss of consent records can make valuable samples unusable.",
+      "A temperature excursion can destroy irreplaceable specimens.",
+      "Unblinded laboratory staff can introduce bias into a trial."
+    ],
+    "common_errors": [
+      "Collecting samples without adequate consent or metadata.",
+      "Repeated freeze-thaw of aliquots.",
+      "Storing samples in a freezer without alarms or backup power.",
+      "Failing to document chain of custody.",
+      "Changing an endpoint assay mid-trial without validation."
+    ],
+    "quality_control": [
+      "Monitor storage temperature continuously and test alarms.",
+      "Audit consent, metadata and chain-of-custody records.",
+      "Run periodic quality checks on stored aliquots.",
+      "Train staff in GCLP and protocol compliance.",
+      "Review deviations and corrective actions with the sponsor."
+    ],
+    "revision_notes": [
+      "Biobank value = specimen + metadata + consent + chain of custody.",
+      "Fit-for-purpose quality depends on the intended assay.",
+      "Broad consent requires governance and withdrawal policy.",
+      "GCLP combines GCP with laboratory quality standards."
+    ],
+    "case_questions": [
+      "A freezer fails overnight and the temperature rises to −20°C. What should the biobank do?",
+      "A trial sponsor asks the laboratory to unblind a sample because the clinician is curious. How do you respond?"
+    ]
+  },
+  "exam_questions": [
+    {
+      "id": "mrnd-biobanking-trials-e01",
+      "question": "Describe the lifecycle of a biobank specimen.",
+      "marks": 10,
+      "type": "long",
+      "answer": "Consent, collection, processing, aliquoting, storage, monitoring, retrieval, analysis, return of results and disposal, with documentation at every step.",
+      "bloom_level": "apply",
+      "tier": "B",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mrnd-biobanking-trials-e02",
+      "question": "What are the key ethical issues in biobanking?",
+      "marks": 10,
+      "type": "long",
+      "answer": "Informed consent, privacy and confidentiality, governance of future use, benefit sharing, commercial use, return of incidental findings, withdrawal and protection of vulnerable groups.",
+      "bloom_level": "evaluate",
+      "tier": "B",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mrnd-biobanking-trials-e03",
+      "question": "Explain the laboratory's role in a clinical trial.",
+      "marks": 10,
+      "type": "long",
+      "answer": "Eligibility testing, safety monitoring, endpoint measurement, sample processing and storage, compliance with the protocol, blinding, GCLP, data integrity and audit.",
+      "bloom_level": "apply",
+      "tier": "B",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mrnd-biobanking-trials-e04",
+      "question": "Why do many biomarkers fail after discovery?",
+      "marks": 5,
+      "type": "short",
+      "answer": "Small discovery cohorts, overfitting, lack of independent validation, pre-analytical variability, spectrum bias and insufficient evidence of clinical utility.",
+      "bloom_level": "evaluate",
+      "tier": "B",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "mrnd-biobanking-trials-q01",
+      "stem": "The most important reason to aliquot samples is to:",
+      "options": [
+        "Save space",
+        "Avoid repeated freeze-thaw",
+        "Make them look neat",
+        "Reduce consent requirements"
+      ],
+      "correct_index": 1,
+      "explanation": "Aliquots allow single-use retrieval and preserve analyte stability.",
+      "bloom_level": "apply",
+      "tier": "B",
+      "difficulty": "medium",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mrnd-biobanking-trials-q02",
+      "stem": "Broad consent is:",
+      "options": [
+        "Consent for one specific test",
+        "Consent for future research within a governance framework",
+        "No consent",
+        "Consent by a relative only"
+      ],
+      "correct_index": 1,
+      "explanation": "Broad consent covers future uses under approved governance.",
+      "bloom_level": "understand",
+      "tier": "B",
+      "difficulty": "medium",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mrnd-biobanking-trials-q03",
+      "stem": "GCLP is most closely related to:",
+      "options": [
+        "Good Clinical Practice and ISO 15189",
+        "Accounting standards",
+        "Marketing",
+        "Building codes"
+      ],
+      "correct_index": 0,
+      "explanation": "GCLP combines clinical trial and laboratory quality principles.",
+      "bloom_level": "remember",
+      "tier": "B",
+      "difficulty": "medium",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mrnd-biobanking-trials-q04",
+      "stem": "A chain of custody records:",
+      "options": [
+        "Only the final result",
+        "Every handler and transfer of a specimen",
+        "The price",
+        "The patient's address"
+      ],
+      "correct_index": 1,
+      "explanation": "Chain of custody provides an unbroken trace of possession.",
+      "bloom_level": "remember",
+      "tier": "B",
+      "difficulty": "medium",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mrnd-biobanking-trials-q05",
+      "stem": "Which is a biomarker?",
+      "options": [
+        "A lab instrument",
+        "A measured indicator of disease or treatment response",
+        "A type of consent",
+        "A freezer alarm"
+      ],
+      "correct_index": 1,
+      "explanation": "A biomarker is a biological measurement linked to a process or outcome.",
+      "bloom_level": "understand",
+      "tier": "B",
+      "difficulty": "medium",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    }
+  ],
+  "viva": [
+    {
+      "id": "mrnd-biobanking-trials-v01",
+      "question": "Why is metadata essential in a biobank?",
+      "answer": "It records provenance, handling and clinical context, which are needed to interpret and reproduce research.",
+      "bloom_level": "understand",
+      "tier": "B"
+    },
+    {
+      "id": "mrnd-biobanking-trials-v02",
+      "question": "What is a temperature excursion?",
+      "answer": "A period when storage temperature moves outside the validated range, potentially damaging specimens.",
+      "bloom_level": "understand",
+      "tier": "B"
+    },
+    {
+      "id": "mrnd-biobanking-trials-v03",
+      "question": "Why must trial laboratories remain blinded?",
+      "answer": "Unblinding can bias endpoint assessment and compromise the trial's validity.",
+      "bloom_level": "understand",
+      "tier": "B"
+    },
+    {
+      "id": "mrnd-biobanking-trials-v04",
+      "question": "What is the difference between analytical validation and clinical utility?",
+      "answer": "Analytical validation shows the test measures reliably; clinical utility shows it improves decisions or outcomes.",
+      "bloom_level": "understand",
+      "tier": "B"
+    }
+  ],
+  "practicals": [
+    {
+      "id": "mrnd-biobanking-trials-p01",
+      "title": "Create a biobank sample record",
+      "aim": "Design a minimal but complete record for a donated serum sample used in a biomarker study.",
+      "principle": "Complete records make a sample traceable, interpretable and reusable.",
+      "requirements": "Sample record template, consent form, storage log, chain-of-custody form.",
+      "reagents": [],
+      "specimen": "Not applicable",
+      "procedure": [
+        "Assign a unique sample identifier.",
+        "Record consent status and permitted uses.",
+        "Record collection time, tube type and processing delay.",
+        "Record centrifugation, aliquoting and storage temperature.",
+        "Record freezer, rack, box and position.",
+        "Record every retrieval and freeze-thaw cycle."
+      ],
+      "observation": "A completed record with no missing critical fields.",
+      "calculation": "Not applicable",
+      "reference_range": "Not applicable",
+      "interpretation": "The record should allow another scientist to understand the sample's history without asking questions.",
+      "precautions": "Use de-identified data and store records securely.",
+      "errors": "Missing consent status, vague processing times and no chain of custody.",
+      "viva": [
+        "Which field is most often forgotten?",
+        "How would you handle a consent withdrawal?"
+      ],
+      "safety_note": "Follow the institutional SOP, wear PPE and report any exposure or incident immediately.",
+      "content_status": "complete"
+    }
+  ],
+  "checklist": [
+    "I can describe the biobank specimen lifecycle.",
+    "I can explain fit-for-purpose quality control.",
+    "I can outline the ethical and legal requirements for biobanking.",
+    "I can describe the laboratory's role in clinical trials.",
+    "I can explain biomarker development and its pitfalls."
+  ],
+  "sources": [
+    "ISBER. Best Practices for Repositories.",
+    "ISO 20387. Biotechnology — Biobanking — General requirements for biobanking.",
+    "WHO/TDR. Good Clinical Laboratory Practice."
+  ],
+  "subject_id": "mresearch_development"
+}

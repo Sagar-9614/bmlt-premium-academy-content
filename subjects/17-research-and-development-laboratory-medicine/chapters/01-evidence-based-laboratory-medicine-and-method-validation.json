@@ -1,0 +1,425 @@
+{
+  "id": "mrnd-evidence-validation",
+  "slug": "evidence-based-laboratory-medicine-and-method-validation",
+  "title": "Evidence-Based Laboratory Medicine and Method Validation",
+  "subtitle": "Reading research critically and proving that a method is fit for clinical use",
+  "tier": "A",
+  "scope_label": "expanded",
+  "order": 1,
+  "estimated_minutes": 110,
+  "content_status": "complete",
+  "version": 1,
+  "objectives": [
+    "Appraise the main study designs and sources of bias.",
+    "Interpret sensitivity, specificity, likelihood ratios and predictive values.",
+    "Distinguish analytical validation, clinical validation and verification.",
+    "Plan a method validation study with appropriate acceptance criteria.",
+    "Explain measurement uncertainty and its effect on interpretation."
+  ],
+  "bloom": {
+    "remember": [
+      "Appraise the main study designs and sources of bias."
+    ],
+    "understand": [
+      "Interpret sensitivity, specificity, likelihood ratios and predictive values."
+    ],
+    "apply": [
+      "Distinguish analytical validation, clinical validation and verification."
+    ],
+    "analyze": [
+      "Plan a method validation study with appropriate acceptance criteria."
+    ],
+    "evaluate": [
+      "Explain measurement uncertainty and its effect on interpretation."
+    ],
+    "create": []
+  },
+  "topics": [
+    {
+      "id": "mrnd-evidence-validation--critical-appraisal",
+      "slug": "critical-appraisal",
+      "title": "Critical appraisal",
+      "tier": "A",
+      "bloom_level": "analyze",
+      "summary": "Study design, bias, confounding and levels of evidence.",
+      "video_id": null
+    },
+    {
+      "id": "mrnd-evidence-validation--diagnostic-evidence",
+      "slug": "diagnostic-evidence",
+      "title": "Diagnostic evidence",
+      "tier": "A",
+      "bloom_level": "apply",
+      "summary": "Sensitivity, specificity, likelihood ratios and predictive values.",
+      "video_id": null
+    },
+    {
+      "id": "mrnd-evidence-validation--analytical-validation",
+      "slug": "analytical-validation",
+      "title": "Analytical validation",
+      "tier": "A",
+      "bloom_level": "apply",
+      "summary": "Precision, trueness, linearity, detection limits and interference.",
+      "video_id": null
+    },
+    {
+      "id": "mrnd-evidence-validation--clinical-validation",
+      "slug": "clinical-validation",
+      "title": "Clinical validation and uncertainty",
+      "tier": "A",
+      "bloom_level": "evaluate",
+      "summary": "Clinical performance, verification and measurement uncertainty.",
+      "video_id": null
+    }
+  ],
+  "sections": {
+    "theory": [
+      {
+        "heading": "A result is only as good as the study behind it",
+        "tier": "A",
+        "bloom_level": "analyze",
+        "body": "Evidence-based laboratory medicine applies the principles of critical appraisal to tests and methods. The study design must match the question. A diagnostic accuracy study compares a new test with an accepted reference standard in a clinically relevant population; a cohort study follows patients over time; a randomised trial compares interventions. Bias can enter through patient selection, spectrum bias, verification bias, observer bias and publication bias. Confidence intervals describe the precision of an estimate, and a p-value alone does not prove clinical importance. Guidelines such as STARD for diagnostic studies and CONSORT for trials improve reporting. Before changing practice, ask whether the study population resembles your patients, whether the reference standard is credible and whether the benefit outweighs the harms and costs.",
+        "source": "STARD 2015 reporting guideline; Sackett DL et al. Evidence-Based Medicine."
+      },
+      {
+        "heading": "Diagnostic accuracy is more than a percentage",
+        "tier": "A",
+        "bloom_level": "apply",
+        "body": "Sensitivity and specificity describe the test's intrinsic discrimination, but clinicians need to know what a positive or negative result means for this patient. Likelihood ratios summarise how much a result changes the odds of disease: a positive likelihood ratio above 10 is a strong rule-in signal, and a negative likelihood ratio below 0.1 is a strong rule-out signal. Predictive values depend on prevalence, so a test that performs well in a specialist clinic may perform poorly in a screening programme. Receiver operating characteristic curves show the trade-off between sensitivity and specificity across thresholds, but the choice of threshold should reflect clinical consequences. Decision-curve analysis can show net benefit across different threshold probabilities.",
+        "source": "STARD 2015; Decks JJ. Systematic reviews of diagnostic test accuracy."
+      },
+      {
+        "heading": "Analytical validation asks whether the method measures correctly",
+        "tier": "A",
+        "bloom_level": "apply",
+        "body": "Analytical validation establishes precision, trueness, linearity and measuring interval, limit of detection and quantification, analytical specificity, interference, sample stability and carry-over. Precision is studied with repeated measurements across days, runs and replicates; trueness is assessed against a reference method or certified material; linearity is tested with dilutions across the clinical range. Interference studies examine haemolysis, icterus, lipaemia, drugs and unusual proteins. Carry-over is tested with a high-concentration sample followed by a blank. Acceptance criteria should be predefined and justified by clinical requirements, not chosen after the data are seen. The output is a validation report with raw data, statistics, deviations and a clear conclusion.",
+        "source": "CLSI EP05, EP06, EP07, EP09, EP15 and EP17."
+      },
+      {
+        "heading": "Clinical validation connects the number to a decision",
+        "tier": "A",
+        "bloom_level": "evaluate",
+        "body": "Clinical validation asks whether the test, used in the intended population, improves diagnosis, treatment or outcome. It may involve comparison with a reference standard, a prospective cohort or a clinical trial. Verification is different: it confirms that a method already validated by the manufacturer meets the laboratory's requirements under local conditions. Measurement uncertainty describes the interval around a result within which the true value is expected; it should be estimated from precision and bias data and considered when results lie near a decision limit. A method can be analytically excellent but clinically useless, or analytically modest but clinically valuable. The intended use statement is the anchor for every validation decision.",
+        "source": "ISO 15189; CLSI EP29; FDA guidance on biomarker qualification."
+      }
+    ],
+    "definitions": [
+      {
+        "term": "Reference standard",
+        "definition": "The best available method for determining whether a patient truly has the condition of interest."
+      },
+      {
+        "term": "Spectrum bias",
+        "definition": "Bias that occurs when a study population differs in disease severity or case mix from the intended population."
+      },
+      {
+        "term": "Likelihood ratio",
+        "definition": "The ratio of the probability of a result in diseased people to the probability in non-diseased people."
+      },
+      {
+        "term": "Measurement uncertainty",
+        "definition": "The range of values within which the true result is expected to lie, given the method's performance."
+      },
+      {
+        "term": "Verification",
+        "definition": "Confirmation that a method already validated by the manufacturer meets the laboratory's requirements."
+      },
+      {
+        "term": "Analytical specificity",
+        "definition": "The ability of a method to measure only the intended analyte without interference."
+      }
+    ],
+    "diagrams": [
+      {
+        "title": "Validation pathway",
+        "caption": "Start with the intended use, then establish analytical and clinical performance before routine use.",
+        "steps": [
+          "Define the clinical question and intended use.",
+          "Select the reference method and acceptance criteria.",
+          "Study precision, trueness, linearity and interference.",
+          "Establish detection limits and measuring interval.",
+          "Assess clinical performance in the intended population.",
+          "Document, review and approve the validation report."
+        ],
+        "source": "Original diagram for BMLT Premium Academy."
+      }
+    ],
+    "lab_principle": "Validate for the decision the result will support, not for the convenience of the data you have.",
+    "reagents": [
+      {
+        "name": "Certified reference material",
+        "composition": "Material with an assigned value traceable to a reference standard.",
+        "note": "Use for trueness assessment and calibration verification."
+      },
+      {
+        "name": "Patient samples",
+        "composition": "Leftover samples across the clinical range, de-identified.",
+        "note": "Use for method comparison and interference studies."
+      }
+    ],
+    "procedure": [
+      "Write the intended use and the clinical decision the test will support.",
+      "Define acceptance criteria before collecting data.",
+      "Assemble appropriate samples, controls and reference materials.",
+      "Perform precision, trueness, linearity and interference experiments.",
+      "Analyse the data with difference plots, regression and confidence intervals.",
+      "Compare the findings with the acceptance criteria and document deviations.",
+      "Approve, restrict or reject the method and schedule revalidation."
+    ],
+    "formulas": [
+      {
+        "name": "Positive likelihood ratio",
+        "expression": "LR+ = sensitivity ÷ (1 − specificity)",
+        "note": "Values above 10 strongly support the diagnosis."
+      },
+      {
+        "name": "Negative likelihood ratio",
+        "expression": "LR− = (1 − sensitivity) ÷ specificity",
+        "note": "Values below 0.1 strongly argue against the diagnosis."
+      },
+      {
+        "name": "Measurement uncertainty",
+        "expression": "U = k × √(u_cal² + u_bias² + u_precision²)",
+        "note": "A simplified model; k is the coverage factor."
+      }
+    ],
+    "reference_ranges": [],
+    "clinical_significance": [
+      "A method with a bias near a decision limit can misclassify patients.",
+      "An imprecise troponin assay can miss a small but real rise.",
+      "A validation study in the wrong population can overstate clinical performance.",
+      "Ignoring measurement uncertainty can create false confidence in a borderline result."
+    ],
+    "common_errors": [
+      "Choosing acceptance criteria after seeing the results.",
+      "Using correlation alone to claim method agreement.",
+      "Validating only normal samples and ignoring the clinical range.",
+      "Failing to test haemolysis, icterus and lipaemia.",
+      "Reporting a validation without raw data or a conclusion."
+    ],
+    "quality_control": [
+      "Use predefined, clinically justified acceptance criteria.",
+      "Include samples across the measuring interval and near decision limits.",
+      "Document reagent lots, calibrators and instrument conditions.",
+      "Review validation data independently before approval.",
+      "Revalidate after major changes and at defined intervals."
+    ],
+    "revision_notes": [
+      "STARD for diagnostic accuracy; CONSORT for trials.",
+      "LR+ > 10 rules in; LR− < 0.1 rules out.",
+      "Analytical validation: precision, trueness, linearity, limits, interference.",
+      "Verification confirms manufacturer claims; validation establishes new performance."
+    ],
+    "case_questions": [
+      "A new HbA1c method correlates well with the old method but has a positive bias of 0.8%. Is it acceptable for clinical use?",
+      "A paper reports 99% sensitivity in a tertiary referral centre. Would you apply it to a community screening programme?"
+    ]
+  },
+  "exam_questions": [
+    {
+      "id": "mrnd-evidence-validation-e01",
+      "question": "Distinguish analytical validation, clinical validation and verification.",
+      "marks": 10,
+      "type": "long",
+      "answer": "Analytical validation establishes the method's measurement performance. Clinical validation establishes its value in the intended clinical population. Verification confirms that a manufacturer-validated method meets local requirements.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mrnd-evidence-validation-e02",
+      "question": "List the components of a method validation and the acceptance criteria you would set.",
+      "marks": 10,
+      "type": "long",
+      "answer": "Precision, trueness, linearity, measuring interval, detection limit, interference, stability and carry-over. Criteria should be clinically justified, predefined and documented before the study.",
+      "bloom_level": "apply",
+      "tier": "A",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mrnd-evidence-validation-e03",
+      "question": "Explain how measurement uncertainty affects interpretation near a decision limit.",
+      "marks": 5,
+      "type": "short",
+      "answer": "If the uncertainty interval crosses the decision limit, the result cannot confidently classify the patient. Repeat testing, an alternative method or clinical correlation may be needed.",
+      "bloom_level": "evaluate",
+      "tier": "A",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mrnd-evidence-validation-e04",
+      "question": "Why is a high correlation coefficient not proof of method agreement?",
+      "marks": 5,
+      "type": "short",
+      "answer": "Correlation measures association; methods can correlate strongly while differing by a constant or proportional bias. Difference plots and regression are needed.",
+      "bloom_level": "evaluate",
+      "tier": "A",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "mrnd-evidence-validation-q01",
+      "stem": "Which study design is best for diagnostic accuracy?",
+      "options": [
+        "Case series",
+        "Cross-sectional study with a reference standard",
+        "Expert opinion",
+        "Animal study"
+      ],
+      "correct_index": 1,
+      "explanation": "A cross-sectional study comparing the test with a reference standard in the intended population is the standard design.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "difficulty": "medium",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mrnd-evidence-validation-q02",
+      "stem": "A positive likelihood ratio of 12 means:",
+      "options": [
+        "The test is useless",
+        "A positive result strongly increases the probability of disease",
+        "The test is specific but not sensitive",
+        "The prevalence is 12%"
+      ],
+      "correct_index": 1,
+      "explanation": "Values above 10 provide strong rule-in evidence.",
+      "bloom_level": "apply",
+      "tier": "A",
+      "difficulty": "medium",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mrnd-evidence-validation-q03",
+      "stem": "Which is part of analytical validation?",
+      "options": [
+        "Cost analysis",
+        "Interference testing",
+        "Patient satisfaction",
+        "Staff scheduling"
+      ],
+      "correct_index": 1,
+      "explanation": "Interference is an analytical performance characteristic.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "medium",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mrnd-evidence-validation-q04",
+      "stem": "Verification is performed when:",
+      "options": [
+        "A brand-new method is invented",
+        "A manufacturer-validated method is introduced locally",
+        "A patient requests it",
+        "A result is critical"
+      ],
+      "correct_index": 1,
+      "explanation": "Verification confirms local performance of an already validated method.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "difficulty": "medium",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mrnd-evidence-validation-q05",
+      "stem": "Measurement uncertainty is largest near:",
+      "options": [
+        "The middle of the reference range",
+        "A clinical decision limit",
+        "Zero concentration",
+        "The end of the run"
+      ],
+      "correct_index": 1,
+      "explanation": "Near a decision limit, uncertainty can change the clinical classification, so it matters most there.",
+      "bloom_level": "evaluate",
+      "tier": "A",
+      "difficulty": "medium",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    }
+  ],
+  "viva": [
+    {
+      "id": "mrnd-evidence-validation-v01",
+      "question": "What is spectrum bias?",
+      "answer": "A study population with a different case mix or severity from the intended population, which can overestimate test performance.",
+      "bloom_level": "understand",
+      "tier": "B"
+    },
+    {
+      "id": "mrnd-evidence-validation-v02",
+      "question": "Why are likelihood ratios useful?",
+      "answer": "They show how much a result changes the odds of disease and are less dependent on prevalence than predictive values.",
+      "bloom_level": "understand",
+      "tier": "B"
+    },
+    {
+      "id": "mrnd-evidence-validation-v03",
+      "question": "What is the difference between precision and trueness?",
+      "answer": "Precision is agreement between repeated measurements; trueness is closeness to the true value.",
+      "bloom_level": "understand",
+      "tier": "B"
+    },
+    {
+      "id": "mrnd-evidence-validation-v04",
+      "question": "What is a certified reference material?",
+      "answer": "A material with a value assigned by a recognised procedure and traceable to a reference standard.",
+      "bloom_level": "understand",
+      "tier": "B"
+    }
+  ],
+  "practicals": [
+    {
+      "id": "mrnd-evidence-validation-p01",
+      "title": "Appraise a diagnostic accuracy paper",
+      "aim": "Use a checklist to assess the design, bias and applicability of a published study.",
+      "principle": "Structured appraisal separates a promising result from a trustworthy one.",
+      "requirements": "Paper, STARD checklist, calculator, appraisal worksheet.",
+      "reagents": [],
+      "specimen": "Not applicable",
+      "procedure": [
+        "State the clinical question and the intended population.",
+        "Identify the reference standard and how it was applied.",
+        "Check patient selection and spectrum of disease.",
+        "Calculate sensitivity, specificity and likelihood ratios.",
+        "Assess bias, confidence intervals and applicability.",
+        "Write a recommendation for your laboratory."
+      ],
+      "observation": "A completed appraisal with a clear recommendation.",
+      "calculation": "Not applicable",
+      "reference_range": "Not applicable",
+      "interpretation": "The recommendation should reflect both the quality of the study and its relevance to the local population.",
+      "precautions": "Use the published data only; do not extrapolate beyond the study population without justification.",
+      "errors": "Ignoring verification bias, confusing statistical significance with clinical importance, and omitting applicability.",
+      "viva": [
+        "Would you adopt the test?",
+        "What local validation would you require?"
+      ],
+      "safety_note": "Follow the institutional SOP, wear PPE and report any exposure or incident immediately.",
+      "content_status": "complete"
+    }
+  ],
+  "checklist": [
+    "I can appraise the main study designs and sources of bias.",
+    "I can interpret likelihood ratios and predictive values.",
+    "I can distinguish analytical validation, clinical validation and verification.",
+    "I can plan a validation study with acceptance criteria.",
+    "I can explain measurement uncertainty."
+  ],
+  "sources": [
+    "STARD 2015. Reporting guideline for diagnostic accuracy studies.",
+    "CLSI EP15, EP05, EP06, EP07, EP09 and EP29.",
+    "Sackett DL et al. Evidence-Based Medicine."
+  ],
+  "subject_id": "mresearch_development"
+}

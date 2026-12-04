@@ -1,0 +1,410 @@
+{
+  "id": "mlis-automation-middleware",
+  "slug": "laboratory-automation-and-middleware",
+  "title": "Laboratory Automation and Middleware",
+  "subtitle": "Robots, tracks and rules: designing a workflow that is faster without being riskier",
+  "tier": "A",
+  "scope_label": "expanded",
+  "order": 3,
+  "estimated_minutes": 100,
+  "content_status": "complete",
+  "version": 1,
+  "objectives": [
+    "Describe pre-analytical, analytical and post-analytical automation.",
+    "Explain the components and benefits of total laboratory automation.",
+    "Describe the role of middleware and rules-based result processing.",
+    "Evaluate the risks and failure modes of automated workflows.",
+    "Plan validation, monitoring and downtime for automation."
+  ],
+  "bloom": {
+    "remember": [
+      "Describe pre-analytical, analytical and post-analytical automation."
+    ],
+    "understand": [
+      "Explain the components and benefits of total laboratory automation."
+    ],
+    "apply": [
+      "Describe the role of middleware and rules-based result processing."
+    ],
+    "analyze": [
+      "Evaluate the risks and failure modes of automated workflows."
+    ],
+    "evaluate": [
+      "Plan validation, monitoring and downtime for automation."
+    ],
+    "create": []
+  },
+  "topics": [
+    {
+      "id": "mlis-automation-middleware--automation-stages",
+      "slug": "automation-stages",
+      "title": "Stages of automation",
+      "tier": "A",
+      "bloom_level": "understand",
+      "summary": "Pre-analytical, analytical and post-analytical tasks.",
+      "video_id": null
+    },
+    {
+      "id": "mlis-automation-middleware--total-automation",
+      "slug": "total-automation",
+      "title": "Total laboratory automation",
+      "tier": "A",
+      "bloom_level": "apply",
+      "summary": "Tracks, sorters, centrifuges, decappers and storage.",
+      "video_id": null
+    },
+    {
+      "id": "mlis-automation-middleware--middleware",
+      "slug": "middleware",
+      "title": "Middleware and rules",
+      "tier": "A",
+      "bloom_level": "apply",
+      "summary": "Routing, interpretation, autoverification and quality checks.",
+      "video_id": null
+    },
+    {
+      "id": "mlis-automation-middleware--risks-and-validation",
+      "slug": "risks-and-validation",
+      "title": "Risks and validation",
+      "tier": "A",
+      "bloom_level": "evaluate",
+      "summary": "Failure modes, validation, monitoring and downtime.",
+      "video_id": null
+    }
+  ],
+  "sections": {
+    "theory": [
+      {
+        "heading": "Automate the task, not the accountability",
+        "tier": "A",
+        "bloom_level": "understand",
+        "body": "Automation can be divided into pre-analytical, analytical and post-analytical stages. Pre-analytical automation handles barcode reading, sorting, centrifugation, decapping, aliquoting and transport. Analytical automation includes automated analysers, robotics and connected workcells. Post-analytical automation covers result handling, storage, retrieval and sample archiving. Automation reduces repetitive work, improves consistency and can shorten turnaround time, but it also concentrates risk: a single track failure can stop an entire section. The laboratory must define which tasks are automated, which remain manual and who is accountable when the system behaves unexpectedly. Automation should be introduced because it improves quality or capacity, not because it looks modern.",
+        "source": "CLSI AUTO08 Managing an Automated Clinical Laboratory."
+      },
+      {
+        "heading": "Total laboratory automation connects the pieces",
+        "tier": "A",
+        "bloom_level": "apply",
+        "body": "Total laboratory automation (TLA) links pre-analytical modules, analysers and post-analytical storage with a track system and a control computer. A typical line reads barcodes, checks specimen suitability, centrifuges, decaps, aliquots, routes tubes to the correct analyser, recaps and stores them. Benefits include reduced manual handling, consistent processing and better traceability. Challenges include high capital cost, space, integration complexity, single points of failure and the need for skilled support. The line must be validated as a system, not just as individual instruments. Tube type, cap type, label quality and rack compatibility matter. A laboratory should model its workload and workflow before choosing a configuration, and plan for manual backup when the line is down.",
+        "source": "CLSI AUTO08; manufacturer TLA documentation."
+      },
+      {
+        "heading": "Middleware is where rules live",
+        "tier": "A",
+        "bloom_level": "apply",
+        "body": "Middleware sits between analysers and the LIS. It can route specimens, manage worklists, apply interpretative rules, check quality control, hold results for review and generate alerts. Rules-based systems can, for example, reflex a positive screen to a confirmatory test, add a calculated parameter, flag a delta check or suppress a result when QC has failed. Rules must be written, validated, version-controlled and monitored. A rule that is too aggressive can release a wrong result; a rule that is too conservative creates alert fatigue. Middleware also provides dashboards for turnaround time, error rates and instrument utilisation. The laboratory should own the rules and review them when methods, clinical guidance or instrument performance changes.",
+        "source": "CLSI AUTO10 Autoverification; CLSI AUTO08."
+      },
+      {
+        "heading": "Validate the whole pathway",
+        "tier": "A",
+        "bloom_level": "evaluate",
+        "body": "Automation validation covers specimen integrity, barcode reading, routing accuracy, carry-over, turnaround time, result concordance and failure recovery. Test normal and abnormal specimens, difficult tubes, poor labels, STAT samples and downtime scenarios. Monitor error rates, rerun rates, sample loss and turnaround time after go-live. Define key performance indicators and review them with the vendor and the laboratory team. A failure modes and effects analysis (FMEA) can identify where the line is most vulnerable. Training must include manual operation and recovery, not only routine use. The goal is a resilient workflow: when a module fails, the laboratory should know immediately, switch to a defined backup and reconcile any specimens affected.",
+        "source": "CLSI AUTO08; ISO 15189; FMEA guidance."
+      }
+    ],
+    "definitions": [
+      {
+        "term": "Total laboratory automation",
+        "definition": "An integrated system that connects pre-analytical, analytical and post-analytical processes."
+      },
+      {
+        "term": "Middleware",
+        "definition": "Software between analysers and the LIS that routes, rules, checks and reports data."
+      },
+      {
+        "term": "Autoverification",
+        "definition": "Automated release of results that meet predefined rules."
+      },
+      {
+        "term": "Carry-over",
+        "definition": "Contamination of one specimen by material from a previous specimen."
+      },
+      {
+        "term": "Failure modes and effects analysis",
+        "definition": "A structured method for identifying how a process can fail and how severe the effect would be."
+      },
+      {
+        "term": "Turnaround time",
+        "definition": "The time from order or collection to report availability."
+      }
+    ],
+    "diagrams": [
+      {
+        "title": "Automated laboratory line",
+        "caption": "Specimens move from receipt to storage through modules that each add a check or a process.",
+        "steps": [
+          "Specimen arrives and barcode is read.",
+          "Tube is checked for volume, label and integrity.",
+          "Centrifuge separates serum or plasma.",
+          "Decapper opens the tube and aliquots are made.",
+          "Track routes the tube to the correct analyser.",
+          "Results return through middleware to the LIS.",
+          "Tube is recapped and archived."
+        ],
+        "source": "Original diagram for BMLT Premium Academy."
+      }
+    ],
+    "lab_principle": "Automation amplifies good design and bad design equally; validate the pathway, not only the instrument.",
+    "reagents": [],
+    "procedure": [
+      "Map the current workflow and identify bottlenecks, errors and manual steps.",
+      "Define the automation scope and the required interfaces.",
+      "Configure and validate each module and the integrated line.",
+      "Test normal, abnormal, STAT, poor-label and downtime scenarios.",
+      "Train staff on routine operation, recovery and manual backup.",
+      "Go live in stages with close monitoring.",
+      "Review error rates, turnaround time and user feedback, then optimise."
+    ],
+    "formulas": [
+      {
+        "name": "Throughput",
+        "expression": "Throughput = specimens processed ÷ time",
+        "note": "Measure at the bottleneck, not at the fastest module."
+      },
+      {
+        "name": "Sample loss rate",
+        "expression": "Loss rate = lost specimens ÷ total specimens × 100",
+        "note": "Track as a key automation safety indicator."
+      }
+    ],
+    "reference_ranges": [],
+    "clinical_significance": [
+      "A track failure can delay every specimen on the line.",
+      "A misread barcode can route a specimen to the wrong analyser.",
+      "A middleware rule error can release a result that should have been held.",
+      "Carry-over on an automated line can falsely elevate the next patient's result."
+    ],
+    "common_errors": [
+      "Buying automation without modelling the workflow.",
+      "Validating analysers separately but not the integrated line.",
+      "Writing middleware rules without version control or review.",
+      "Failing to train staff on manual recovery.",
+      "Ignoring poor label quality and tube compatibility."
+    ],
+    "quality_control": [
+      "Monitor barcode read failure, rerun and sample loss rates.",
+      "Review middleware rules and exception rates monthly.",
+      "Test downtime and recovery at defined intervals.",
+      "Perform carry-over and specimen-integrity checks.",
+      "Review turnaround time by priority and section."
+    ],
+    "revision_notes": [
+      "Automation stages: pre-analytical, analytical, post-analytical.",
+      "TLA connects modules with a track and control computer.",
+      "Middleware holds the rules; rules need validation and version control.",
+      "Validate the whole pathway, including failure recovery."
+    ],
+    "case_questions": [
+      "The track stops during the morning peak. Describe your immediate actions and how you will reconcile specimens.",
+      "A middleware rule auto-releases all normal results, but a patient's potassium is 6.5 mmol/L. Why did the rule fail and how will you fix it?"
+    ]
+  },
+  "exam_questions": [
+    {
+      "id": "mlis-automation-middleware-e01",
+      "question": "Describe the three stages of laboratory automation with one example each.",
+      "marks": 10,
+      "type": "long",
+      "answer": "Pre-analytical: barcode reading, sorting, centrifugation and aliquoting. Analytical: automated analysers and workcells. Post-analytical: result handling, storage and retrieval. Each stage has different risks and validation requirements.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mlis-automation-middleware-e02",
+      "question": "What is middleware and what can it do?",
+      "marks": 10,
+      "type": "long",
+      "answer": "Software between analysers and the LIS that routes specimens, applies rules, checks QC, holds or releases results, and provides dashboards. Rules must be validated and monitored.",
+      "bloom_level": "apply",
+      "tier": "A",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mlis-automation-middleware-e03",
+      "question": "List five risks of total laboratory automation.",
+      "marks": 5,
+      "type": "short",
+      "answer": "Single point of failure, barcode misreads, tube/label incompatibility, carry-over, middleware rule errors, sample loss, downtime and staff de-skilling. Mitigate with validation, monitoring and manual backup.",
+      "bloom_level": "evaluate",
+      "tier": "A",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mlis-automation-middleware-e04",
+      "question": "How would you validate an automated line?",
+      "marks": 10,
+      "type": "long",
+      "answer": "Test specimen integrity, barcode reading, routing, analysis, result concordance, carry-over, turnaround time and failure recovery using normal, abnormal, STAT and poor-quality specimens. Document expected and actual results and obtain sign-off.",
+      "bloom_level": "apply",
+      "tier": "A",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "mlis-automation-middleware-q01",
+      "stem": "Which is a pre-analytical automation task?",
+      "options": [
+        "Centrifugation",
+        "Measuring glucose",
+        "Validating a result",
+        "Printing a report"
+      ],
+      "correct_index": 0,
+      "explanation": "Centrifugation happens before analysis.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "medium",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mlis-automation-middleware-q02",
+      "stem": "Middleware sits between:",
+      "options": [
+        "Patient and clinician",
+        "Analysers and the LIS",
+        "Two hospitals only",
+        "The printer and the phone"
+      ],
+      "correct_index": 1,
+      "explanation": "Middleware routes and rules data between analysers and the LIS.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "medium",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mlis-automation-middleware-q03",
+      "stem": "A key risk of TLA is:",
+      "options": [
+        "Too many manual steps",
+        "A single point of failure",
+        "Less traceability",
+        "Slower turnaround always"
+      ],
+      "correct_index": 1,
+      "explanation": "One track or control failure can stop the whole line.",
+      "bloom_level": "evaluate",
+      "tier": "A",
+      "difficulty": "medium",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mlis-automation-middleware-q04",
+      "stem": "Autoverification rules should be:",
+      "options": [
+        "Hidden from staff",
+        "Validated, documented and monitored",
+        "Changed daily without review",
+        "Applied only to critical values"
+      ],
+      "correct_index": 1,
+      "explanation": "Rules are clinical logic and need governance.",
+      "bloom_level": "apply",
+      "tier": "A",
+      "difficulty": "medium",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mlis-automation-middleware-q05",
+      "stem": "Which indicator best detects sample loss?",
+      "options": [
+        "Number of tubes purchased",
+        "Lost specimens ÷ total specimens",
+        "Number of analysers",
+        "Average patient age"
+      ],
+      "correct_index": 1,
+      "explanation": "Sample loss rate directly measures lost specimens.",
+      "bloom_level": "apply",
+      "tier": "A",
+      "difficulty": "medium",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    }
+  ],
+  "viva": [
+    {
+      "id": "mlis-automation-middleware-v01",
+      "question": "What is the difference between automation and middleware?",
+      "answer": "Automation moves or processes specimens; middleware routes and applies rules to data between analysers and the LIS.",
+      "bloom_level": "understand",
+      "tier": "B"
+    },
+    {
+      "id": "mlis-automation-middleware-v02",
+      "question": "Why validate the integrated line?",
+      "answer": "Modules can work individually but fail when connected; the integrated pathway must be proven for routing, timing and recovery.",
+      "bloom_level": "understand",
+      "tier": "B"
+    },
+    {
+      "id": "mlis-automation-middleware-v03",
+      "question": "What is a single point of failure?",
+      "answer": "A component whose failure stops the entire workflow, such as the main track or control computer.",
+      "bloom_level": "understand",
+      "tier": "B"
+    },
+    {
+      "id": "mlis-automation-middleware-v04",
+      "question": "How would you manage alert fatigue from middleware?",
+      "answer": "Tune rules to the clinical risk, review exception rates, prioritise critical alerts and remove redundant warnings.",
+      "bloom_level": "understand",
+      "tier": "B"
+    }
+  ],
+  "practicals": [
+    {
+      "id": "mlis-automation-middleware-p01",
+      "title": "Design a middleware rule for a reflex test",
+      "aim": "Write and test a rule that adds a confirmatory test when a screening result is positive.",
+      "principle": "Rules translate clinical policy into consistent action.",
+      "requirements": "Screening results, rule template, test catalogue, expected outcomes.",
+      "reagents": [],
+      "specimen": "Not applicable",
+      "procedure": [
+        "Define the positive threshold and the confirmatory test.",
+        "Write the rule in plain language and as a logic statement.",
+        "Test positive, negative, borderline and invalid results.",
+        "Check that the rule does not create duplicate orders.",
+        "Document the version and approval.",
+        "Define how exceptions are reviewed."
+      ],
+      "observation": "A rule table and test results for each scenario.",
+      "calculation": "Not applicable",
+      "reference_range": "Not applicable",
+      "interpretation": "The rule should trigger only for eligible positive results and should not duplicate existing orders.",
+      "precautions": "Use de-identified data; involve a clinical lead in approving the rule.",
+      "errors": "Thresholds with no evidence base, missing invalid results and no version control.",
+      "viva": [
+        "What happens if the confirmatory test is unavailable?",
+        "How would you audit the rule?"
+      ],
+      "safety_note": "Follow the institutional SOP, wear PPE and report any exposure or incident immediately.",
+      "content_status": "complete"
+    }
+  ],
+  "checklist": [
+    "I can describe pre-analytical, analytical and post-analytical automation.",
+    "I can explain the components and risks of TLA.",
+    "I can describe middleware and rules-based processing.",
+    "I can plan validation and downtime for automation.",
+    "I can identify key performance indicators for an automated line."
+  ],
+  "sources": [
+    "CLSI AUTO08. Managing an Automated Clinical Laboratory.",
+    "CLSI AUTO10. Autoverification of Clinical Laboratory Test Results.",
+    "ISO 15189. Medical laboratories — Requirements for quality and competence."
+  ],
+  "subject_id": "mlaboratory_informatics"
+}

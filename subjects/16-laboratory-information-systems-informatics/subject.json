@@ -1,0 +1,11 @@
+{
+  "id": "mlaboratory_informatics",
+  "slug": "laboratory-information-systems-informatics",
+  "title": "Laboratory Information Systems and Informatics",
+  "subtitle": "The digital path from order to report, and the rules that keep data safe",
+  "color_hex": "#6D28D9",
+  "icon": "management",
+  "module_number": 16,
+  "order": 16,
+  "content_status": "expanded"
+}

@@ -1,0 +1,425 @@
+{
+  "id": "mmolecular-nucleic-acid-foundations-qa",
+  "slug": "nucleic-acid-foundations-and-molecular-quality-assurance",
+  "title": "Nucleic Acid Foundations and Molecular Quality Assurance",
+  "subtitle": "The biology behind the test and the controls that keep it honest",
+  "tier": "A",
+  "scope_label": "expanded",
+  "order": 4,
+  "estimated_minutes": 105,
+  "content_status": "complete",
+  "version": 1,
+  "objectives": [
+    "Describe the structure and function of DNA and RNA.",
+    "Explain replication, transcription and translation.",
+    "Describe nucleic acid extraction and quality assessment.",
+    "Explain controls, contamination prevention and validation in molecular testing.",
+    "Recognise the limitations of molecular results."
+  ],
+  "bloom": {
+    "remember": [
+      "Describe the structure and function of DNA and RNA."
+    ],
+    "understand": [
+      "Explain replication, transcription and translation."
+    ],
+    "apply": [
+      "Describe nucleic acid extraction and quality assessment."
+    ],
+    "analyze": [
+      "Explain controls, contamination prevention and validation in molecular testing."
+    ],
+    "evaluate": [
+      "Recognise the limitations of molecular results."
+    ],
+    "create": []
+  },
+  "topics": [
+    {
+      "id": "mmolecular-nucleic-acid-foundations-qa--dna-rna-structure",
+      "slug": "dna-rna-structure",
+      "title": "DNA and RNA structure",
+      "tier": "A",
+      "bloom_level": "understand",
+      "summary": "Nucleotides, strands, base pairing and RNA types.",
+      "video_id": null
+    },
+    {
+      "id": "mmolecular-nucleic-acid-foundations-qa--central-dogma",
+      "slug": "central-dogma",
+      "title": "Replication, transcription and translation",
+      "tier": "A",
+      "bloom_level": "understand",
+      "summary": "The flow of genetic information.",
+      "video_id": null
+    },
+    {
+      "id": "mmolecular-nucleic-acid-foundations-qa--extraction-quality",
+      "slug": "extraction-quality",
+      "title": "Extraction and quality",
+      "tier": "A",
+      "bloom_level": "apply",
+      "summary": "Lysis, purification, quantification and inhibitors.",
+      "video_id": null
+    },
+    {
+      "id": "mmolecular-nucleic-acid-foundations-qa--quality-assurance",
+      "slug": "quality-assurance",
+      "title": "Quality assurance",
+      "tier": "A",
+      "bloom_level": "evaluate",
+      "summary": "Controls, contamination, validation and reporting.",
+      "video_id": null
+    }
+  ],
+  "sections": {
+    "theory": [
+      {
+        "heading": "DNA stores information; RNA carries and interprets it",
+        "tier": "A",
+        "bloom_level": "understand",
+        "body": "DNA is a double-stranded helix of nucleotides, each containing a sugar, a phosphate and a base. Adenine pairs with thymine and guanine with cytosine. The sequence encodes genes, regulatory elements and non-coding regions. RNA is usually single-stranded and contains uracil instead of thymine. Messenger RNA carries the code to the ribosome; ribosomal RNA forms the ribosome; transfer RNA delivers amino acids; small regulatory RNAs modulate expression. The structure of nucleic acids explains the methods used to detect them: complementary base pairing enables hybridisation and amplification, while the phosphate backbone gives a negative charge used in electrophoresis. Damage, degradation and chemical modification can all change a result.",
+        "source": "Watson JD, Crick FH. Molecular structure of nucleic acids. Nature 1953."
+      },
+      {
+        "heading": "The central dogma is a cycle of information",
+        "tier": "A",
+        "bloom_level": "understand",
+        "body": "Replication copies DNA before cell division. Transcription synthesises RNA from a DNA template. Translation assembles amino acids into a protein according to the mRNA sequence. Reverse transcription converts RNA into complementary DNA and is used by retroviruses and by RT-PCR. Mutations can change the sequence, the reading frame or the expression of a gene. Some variants are pathogenic, some are benign polymorphisms and some are of uncertain significance. Molecular tests detect sequence changes, copy number, methylation, fusion genes and expression levels. The clinical meaning depends on the gene, the variant, the tissue and the disease. A molecular result is not automatically a diagnosis.",
+        "source": "Watson JD, Crick FH. Molecular structure of nucleic acids. Nature 1953; standard molecular biology texts."
+      },
+      {
+        "heading": "Extraction determines what can be measured",
+        "tier": "A",
+        "bloom_level": "apply",
+        "body": "Nucleic acid extraction lyses cells, releases nucleic acid and removes proteins, lipids and inhibitors. Methods include phenol-chloroform, silica columns, magnetic beads and automated platforms. The choice depends on the sample type, the target and the downstream assay. Quality assessment includes concentration, purity ratios, integrity and the presence of inhibitors. A260/A280 and A260/A230 ratios give a rough purity estimate, but they do not prove amplifiability. Degraded RNA may still amplify a short target but fail a long one. Inhibitors from blood, stool, sputum or formalin-fixed tissue can cause false negatives. A positive internal control is essential to show that the assay worked.",
+        "source": "CLSI MM13 Collection, Transport, Preparation and Storage of Specimens for Molecular Methods."
+      },
+      {
+        "heading": "Controls and contamination control are non-negotiable",
+        "tier": "A",
+        "bloom_level": "evaluate",
+        "body": "Molecular assays are powerful but vulnerable to contamination and inhibition. Separate pre- and post-amplification areas, dedicated pipettes, uracil-N-glycosylase, ultraviolet light and frequent surface cleaning reduce contamination. Controls include a negative extraction control, a no-template control, a positive control and an internal control. The internal control detects inhibition and extraction failure; the negative controls detect contamination. Validation establishes the limit of detection, specificity, reproducibility and interference. Verification confirms the manufacturer's claims locally. Results should be reported with the method, the target, the limit of detection and any limitations. A negative result does not exclude disease if the sample is inadequate or the test is not sensitive enough.",
+        "source": "CLSI MM03, MM05, MM06 and MM19; ISO 15189."
+      }
+    ],
+    "definitions": [
+      {
+        "term": "Nucleotide",
+        "definition": "The basic unit of nucleic acid, composed of a sugar, a phosphate and a base."
+      },
+      {
+        "term": "Transcription",
+        "definition": "The synthesis of RNA from a DNA template."
+      },
+      {
+        "term": "Translation",
+        "definition": "The synthesis of a protein from an mRNA sequence."
+      },
+      {
+        "term": "Reverse transcription",
+        "definition": "The synthesis of complementary DNA from an RNA template."
+      },
+      {
+        "term": "Internal control",
+        "definition": "A nucleic acid target added to or present in the sample to monitor extraction and amplification."
+      },
+      {
+        "term": "Limit of detection",
+        "definition": "The lowest concentration of target that can be detected reliably."
+      }
+    ],
+    "diagrams": [
+      {
+        "title": "Central dogma and molecular testing",
+        "caption": "Information flows from DNA to RNA to protein; molecular tests intercept different steps.",
+        "steps": [
+          "DNA replication copies the genome.",
+          "Transcription produces RNA.",
+          "Translation produces protein.",
+          "Molecular tests detect DNA, RNA or protein.",
+          "Controls confirm extraction and amplification.",
+          "Results are interpreted with clinical context."
+        ],
+        "source": "Original diagram for BMLT Premium Academy."
+      }
+    ],
+    "lab_principle": "A molecular result is only valid if the target was extracted, amplified and controlled correctly.",
+    "reagents": [
+      {
+        "name": "Lysis buffer",
+        "composition": "Buffer with detergent and proteinase K.",
+        "note": "Follow the kit protocol and check expiry."
+      },
+      {
+        "name": "Elution buffer",
+        "composition": "Low-salt buffer for nucleic acid release.",
+        "note": "Store as directed and avoid contamination."
+      },
+      {
+        "name": "Master mix",
+        "composition": "PCR reagents including polymerase, dNTPs and primers.",
+        "note": "Keep cold, avoid freeze-thaw and check lot performance."
+      }
+    ],
+    "procedure": [
+      "Collect the specimen in the correct container and transport it appropriately.",
+      "Extract nucleic acid with a validated method.",
+      "Assess concentration, purity and inhibitors.",
+      "Prepare the reaction with positive, negative and internal controls.",
+      "Amplify and detect according to the validated protocol.",
+      "Interpret the result with controls and clinical context.",
+      "Report with method, limitations and a recommendation if needed."
+    ],
+    "formulas": [
+      {
+        "name": "A260 concentration",
+        "expression": "DNA concentration (ng/µL) = A260 × 50 × dilution factor",
+        "note": "RNA uses a factor of 40."
+      },
+      {
+        "name": "A260/A280",
+        "expression": "Purity ratio",
+        "note": "Around 1.8 for DNA and 2.0 for RNA; not a measure of amplifiability."
+      }
+    ],
+    "reference_ranges": [],
+    "clinical_significance": [
+      "A false-negative molecular result can delay infection control or treatment.",
+      "Contamination can cause a false-positive result and unnecessary treatment.",
+      "An inhibitor can make a sample appear negative.",
+      "A variant of uncertain significance should not be treated as pathogenic without evidence."
+    ],
+    "common_errors": [
+      "Using a negative result without checking the internal control.",
+      "Working in a single area for extraction and amplification.",
+      "Ignoring sample adequacy and inhibitors.",
+      "Failing to validate a new primer or probe lot.",
+      "Reporting a variant without clinical interpretation."
+    ],
+    "quality_control": [
+      "Include negative, positive and internal controls in every run.",
+      "Separate pre- and post-amplification workflows.",
+      "Clean surfaces and equipment regularly.",
+      "Validate and verify each assay and lot.",
+      "Participate in external quality assessment."
+    ],
+    "revision_notes": [
+      "DNA: A-T, G-C, double helix; RNA: A-U, usually single-stranded.",
+      "Replication → DNA; transcription → RNA; translation → protein.",
+      "Extraction quality and inhibitors affect the result.",
+      "Controls and contamination prevention are essential."
+    ],
+    "case_questions": [
+      "A respiratory sample is negative for influenza, but the internal control also fails. How do you interpret the result?",
+      "A molecular assay is positive in the negative control. What should you do?"
+    ]
+  },
+  "exam_questions": [
+    {
+      "id": "mmolecular-nucleic-acid-foundations-qa-e01",
+      "question": "Describe the structure of DNA and RNA.",
+      "marks": 10,
+      "type": "long",
+      "answer": "DNA is a double helix of nucleotides with deoxyribose, phosphate and bases A, T, G, C; A pairs with T and G with C. RNA is usually single-stranded, contains ribose and uracil instead of thymine, and exists as mRNA, rRNA, tRNA and regulatory RNAs.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mmolecular-nucleic-acid-foundations-qa-e02",
+      "question": "Explain replication, transcription and translation.",
+      "marks": 10,
+      "type": "long",
+      "answer": "Replication copies DNA; transcription makes RNA from DNA; translation makes protein from mRNA. Reverse transcription makes DNA from RNA and is used in RT-PCR.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mmolecular-nucleic-acid-foundations-qa-e03",
+      "question": "List the controls used in a molecular assay and their purposes.",
+      "marks": 10,
+      "type": "long",
+      "answer": "Negative extraction control, no-template control, positive control and internal control. They detect contamination, extraction failure, inhibition and assay performance.",
+      "bloom_level": "apply",
+      "tier": "A",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mmolecular-nucleic-acid-foundations-qa-e04",
+      "question": "Why is a negative molecular result not always proof of absence?",
+      "marks": 5,
+      "type": "short",
+      "answer": "The sample may be inadequate, the target may be below the limit of detection, inhibitors may be present, or the variant may not be covered by the assay. The internal control and clinical context are essential.",
+      "bloom_level": "evaluate",
+      "tier": "A",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "mmolecular-nucleic-acid-foundations-qa-q01",
+      "stem": "Which base replaces thymine in RNA?",
+      "options": [
+        "Adenine",
+        "Uracil",
+        "Guanine",
+        "Cytosine"
+      ],
+      "correct_index": 1,
+      "explanation": "RNA contains uracil instead of thymine.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "medium",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mmolecular-nucleic-acid-foundations-qa-q02",
+      "stem": "Transcription produces:",
+      "options": [
+        "DNA",
+        "RNA",
+        "Protein",
+        "Lipid"
+      ],
+      "correct_index": 1,
+      "explanation": "Transcription synthesises RNA from a DNA template.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "medium",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mmolecular-nucleic-acid-foundations-qa-q03",
+      "stem": "A260/A280 mainly assesses:",
+      "options": [
+        "Amplification efficiency",
+        "Purity of nucleic acid",
+        "Contamination",
+        "Fragment size"
+      ],
+      "correct_index": 1,
+      "explanation": "The ratio gives a rough purity estimate, not amplifiability.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "difficulty": "medium",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mmolecular-nucleic-acid-foundations-qa-q04",
+      "stem": "An internal control is used to detect:",
+      "options": [
+        "Contamination only",
+        "Extraction failure and inhibition",
+        "A specific mutation",
+        "The patient's diagnosis"
+      ],
+      "correct_index": 1,
+      "explanation": "The internal control confirms the assay worked in that sample.",
+      "bloom_level": "apply",
+      "tier": "A",
+      "difficulty": "medium",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mmolecular-nucleic-acid-foundations-qa-q05",
+      "stem": "Which practice reduces contamination?",
+      "options": [
+        "Using one area for all steps",
+        "Separating pre- and post-amplification areas",
+        "Reusing tips",
+        "Opening tubes widely"
+      ],
+      "correct_index": 1,
+      "explanation": "Physical separation is a key contamination control.",
+      "bloom_level": "apply",
+      "tier": "A",
+      "difficulty": "medium",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    }
+  ],
+  "viva": [
+    {
+      "id": "mmolecular-nucleic-acid-foundations-qa-v01",
+      "question": "What is the difference between DNA and RNA?",
+      "answer": "DNA is double-stranded, contains deoxyribose and thymine, and stores genetic information; RNA is usually single-stranded, contains ribose and uracil, and carries or regulates information.",
+      "bloom_level": "understand",
+      "tier": "B"
+    },
+    {
+      "id": "mmolecular-nucleic-acid-foundations-qa-v02",
+      "question": "Why is a no-template control included?",
+      "answer": "It detects contamination of the reagents or workspace that could cause a false positive.",
+      "bloom_level": "understand",
+      "tier": "B"
+    },
+    {
+      "id": "mmolecular-nucleic-acid-foundations-qa-v03",
+      "question": "What is an inhibitor and how does it affect a result?",
+      "answer": "A substance that interferes with extraction or amplification and can cause a false negative; the internal control helps detect it.",
+      "bloom_level": "understand",
+      "tier": "B"
+    },
+    {
+      "id": "mmolecular-nucleic-acid-foundations-qa-v04",
+      "question": "What is the limit of detection?",
+      "answer": "The lowest concentration of target that the assay can detect reliably.",
+      "bloom_level": "understand",
+      "tier": "B"
+    }
+  ],
+  "practicals": [
+    {
+      "id": "mmolecular-nucleic-acid-foundations-qa-p01",
+      "title": "Assess nucleic acid quality",
+      "aim": "Interpret concentration, purity and internal control results for three simulated samples.",
+      "principle": "Quality assessment predicts whether a sample can be amplified reliably.",
+      "requirements": "Spectrophotometer results, gel image, internal control data, worksheet.",
+      "reagents": [],
+      "specimen": "Not applicable",
+      "procedure": [
+        "Calculate the concentration from A260.",
+        "Calculate A260/A280 and A260/A230.",
+        "Inspect the gel for degradation.",
+        "Check the internal control result.",
+        "Decide whether each sample is suitable.",
+        "Recommend repeat collection or re-extraction."
+      ],
+      "observation": "A completed assessment for each sample.",
+      "calculation": "Not applicable",
+      "reference_range": "Not applicable",
+      "interpretation": "Samples with low concentration, poor purity or failed internal control should be rejected or re-extracted.",
+      "precautions": "Use simulated data and follow the laboratory's acceptance criteria.",
+      "errors": "Relying only on the ratio and ignoring the internal control.",
+      "viva": [
+        "Which sample is suitable?",
+        "What would you do next?"
+      ],
+      "safety_note": "Follow the institutional SOP, wear PPE and report any exposure or incident immediately.",
+      "content_status": "complete"
+    }
+  ],
+  "checklist": [
+    "I can describe DNA and RNA structure.",
+    "I can explain replication, transcription and translation.",
+    "I can describe extraction and quality assessment.",
+    "I can explain controls and contamination prevention.",
+    "I can recognise the limitations of molecular results."
+  ],
+  "sources": [
+    "CLSI MM13. Collection, Transport, Preparation and Storage of Specimens for Molecular Methods.",
+    "CLSI MM03, MM05, MM06 and MM19.",
+    "Watson JD, Crick FH. Molecular structure of nucleic acids. Nature 1953."
+  ],
+  "subject_id": "mmolecular_diagnostics"
+}
