@@ -39,7 +39,9 @@ folders and must not be edited by hand unless you are doing an emergency repair
 
 ### From the BMLT Admin app (recommended for quick changes)
 
-The owner-only admin app edits chapters and videos visually and bumps the
+The owner-only admin app (1.3.0) edits chapters and videos visually, opens the
+**full JSON of just the selected chapter** to change any field (sections, MCQs,
+exam questions, viva, practicals, checklist, sources), and bumps the
 `content_version`. Publishing creates a short-lived `publish/…` branch with
 `curriculum.json` and `version.json` in one atomic commit. The
 `auto-merge-publish.yml` Action validates both files, merges them into `main`,
