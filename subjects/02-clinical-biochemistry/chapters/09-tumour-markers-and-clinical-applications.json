@@ -1,0 +1,439 @@
+{
+  "id": "mbiochem-tumour-markers",
+  "slug": "tumour-markers-and-clinical-applications",
+  "title": "Tumour Markers and Clinical Applications",
+  "subtitle": "What a tumour marker can and cannot tell you about cancer",
+  "tier": "B",
+  "scope_label": "expanded",
+  "order": 9,
+  "estimated_minutes": 100,
+  "content_status": "complete",
+  "version": 1,
+  "objectives": [
+    "Define a tumour marker and distinguish it from a diagnostic test.",
+    "Describe the clinical uses and limitations of common tumour markers.",
+    "Explain how pre-analytical and analytical factors affect tumour marker results.",
+    "Interpret a tumour marker trend in the context of treatment and disease.",
+    "Describe quality control and reporting requirements for tumour markers."
+  ],
+  "bloom": {
+    "remember": [
+      "Define a tumour marker and distinguish it from a diagnostic test."
+    ],
+    "understand": [
+      "Describe the clinical uses and limitations of common tumour markers."
+    ],
+    "apply": [
+      "Explain how pre-analytical and analytical factors affect tumour marker results."
+    ],
+    "analyze": [
+      "Interpret a tumour marker trend in the context of treatment and disease."
+    ],
+    "evaluate": [
+      "Describe quality control and reporting requirements for tumour markers."
+    ],
+    "create": []
+  },
+  "topics": [
+    {
+      "id": "mbiochem-tumour-markers--tumour-marker-basics",
+      "slug": "tumour-marker-basics",
+      "title": "Tumour marker basics",
+      "tier": "B",
+      "bloom_level": "understand",
+      "summary": "Biology, sensitivity, specificity and intended use.",
+      "video_id": null
+    },
+    {
+      "id": "mbiochem-tumour-markers--common-markers",
+      "slug": "common-markers",
+      "title": "Common tumour markers",
+      "tier": "B",
+      "bloom_level": "apply",
+      "summary": "AFP, CEA, CA-125, CA 19-9, PSA, hCG and others.",
+      "video_id": null
+    },
+    {
+      "id": "mbiochem-tumour-markers--interpretation",
+      "slug": "interpretation",
+      "title": "Interpretation and pitfalls",
+      "tier": "B",
+      "bloom_level": "analyze",
+      "summary": "Trends, false positives, assays and clinical context.",
+      "video_id": null
+    },
+    {
+      "id": "mbiochem-tumour-markers--quality-reporting",
+      "slug": "quality-reporting",
+      "title": "Quality and reporting",
+      "tier": "B",
+      "bloom_level": "evaluate",
+      "summary": "Method validation, interference and communication.",
+      "video_id": null
+    }
+  ],
+  "sections": {
+    "theory": [
+      {
+        "heading": "A marker is a clue, not a diagnosis",
+        "tier": "B",
+        "bloom_level": "understand",
+        "body": "A tumour marker is a substance produced by a tumour or by the body in response to a tumour. It may be measured in blood, urine or tissue. Markers are used for screening in selected populations, diagnosis, prognosis, monitoring treatment, detecting recurrence and localising disease. Most markers are not specific enough to diagnose cancer on their own because they can rise in benign conditions, inflammation, pregnancy or liver disease. A normal marker does not exclude cancer, and an elevated marker does not prove it. The clinical value depends on the marker, the cancer type, the stage and the question being asked. A marker should be interpreted with imaging, histology and the clinical picture, not as a standalone verdict.",
+        "source": "National Academy of Clinical Biochemistry guidelines on tumour markers."
+      },
+      {
+        "heading": "The common markers and their uses",
+        "tier": "B",
+        "bloom_level": "apply",
+        "body": "Alpha-fetoprotein (AFP) is used in hepatocellular carcinoma and germ cell tumours. Carcinoembryonic antigen (CEA) is used mainly in colorectal cancer monitoring, not screening. CA-125 is used in ovarian cancer monitoring and in selected high-risk screening; it rises in endometriosis, menstruation and cirrhosis. CA 19-9 is used in pancreatic and biliary cancer monitoring; it is absent in Lewis-negative people. Prostate-specific antigen (PSA) is used in prostate cancer screening and monitoring, but it also rises in benign prostatic hyperplasia and prostatitis. Human chorionic gonadotrophin (hCG) is used in gestational trophoblastic disease and germ cell tumours. Other markers include calcitonin, thyroglobulin, chromogranin A and lactate dehydrogenase. Each has a specific clinical niche.",
+        "source": "Burtis CA, Bruns DE. Tietz Fundamentals of Clinical Chemistry and Molecular Diagnostics."
+      },
+      {
+        "heading": "Trends matter more than a single value",
+        "tier": "B",
+        "bloom_level": "analyze",
+        "body": "A single tumour marker value is rarely sufficient. A rising trend over time may indicate progression; a falling trend may indicate response. The half-life of the marker determines how quickly it should fall after treatment: AFP and hCG have relatively short half-lives, while PSA falls over weeks. A transient rise can occur after effective treatment because of tumour cell death. Assay changes, different laboratories and different methods can produce a step change that looks like progression. Always compare results from the same method and, where possible, the same laboratory. Interpret the trend with imaging, symptoms and treatment history. A marker that is discordant with the clinical picture should prompt a review, not an automatic change in treatment.",
+        "source": "ASCO and ESMO tumour marker guidance."
+      },
+      {
+        "heading": "Quality control protects the patient from a wrong story",
+        "tier": "B",
+        "bloom_level": "evaluate",
+        "body": "Tumour marker immunoassays are vulnerable to interference from heterophile antibodies, rheumatoid factor, biotin and high-dose hook effects. A result that is implausibly high or discordant should be repeated with dilution or an alternative method. Pre-analytical factors include timing, fasting, haemolysis, lipaemia and sample storage. Reference intervals depend on the method, age, sex and clinical context; they are not universal. Laboratories should participate in external quality assessment, validate lot changes and report the method when trends are compared. Reporting should include the result, units, reference interval, method and a comment when a change in method may affect interpretation. The goal is a result that supports a clinical decision, not a number that creates confusion.",
+        "source": "CLSI and EQA guidance for tumour marker immunoassays."
+      }
+    ],
+    "definitions": [
+      {
+        "term": "Tumour marker",
+        "definition": "A biological substance whose concentration or presence is associated with a tumour."
+      },
+      {
+        "term": "Alpha-fetoprotein",
+        "definition": "A protein produced by the fetal liver and by hepatocellular and germ cell tumours."
+      },
+      {
+        "term": "PSA",
+        "definition": "Prostate-specific antigen, a serine protease produced by the prostate."
+      },
+      {
+        "term": "Hook effect",
+        "definition": "A falsely low result at very high analyte concentrations because the assay's antibodies are saturated."
+      },
+      {
+        "term": "Heterophile antibody",
+        "definition": "An antibody that binds to assay antibodies and can cause false results."
+      },
+      {
+        "term": "Half-life",
+        "definition": "The time required for the concentration of a marker to fall by half."
+      }
+    ],
+    "diagrams": [
+      {
+        "title": "Using a tumour marker",
+        "caption": "The result is one input; the decision also needs the clinical question, imaging and histology.",
+        "steps": [
+          "Define the clinical question: screening, diagnosis, prognosis or monitoring.",
+          "Choose the marker validated for that cancer and purpose.",
+          "Collect the sample under standard conditions.",
+          "Measure with a validated method and compare with the previous result.",
+          "Interpret the trend with imaging and treatment history.",
+          "Act and document; repeat if the result is discordant."
+        ],
+        "source": "Original diagram for BMLT Premium Academy."
+      }
+    ],
+    "lab_principle": "A tumour marker is a trend to be interpreted, not a diagnosis to be announced.",
+    "reagents": [
+      {
+        "name": "Immunoassay reagents",
+        "composition": "Antibody-coated particles or wells with detection conjugate.",
+        "note": "Follow the manufacturer's calibration and storage instructions."
+      },
+      {
+        "name": "Diluent",
+        "composition": "Assay-specific diluent for high samples.",
+        "note": "Use only the diluent validated for the method."
+      }
+    ],
+    "procedure": [
+      "Confirm the clinical question and the appropriate marker.",
+      "Collect the sample at the recommended time and in the correct tube.",
+      "Separate serum or plasma promptly and store as validated.",
+      "Calibrate the assay and run controls before patient samples.",
+      "Measure the sample and check for flags, dilution and interference.",
+      "Compare with previous results and the reference interval.",
+      "Report with method, units and an interpretive comment when needed."
+    ],
+    "formulas": [
+      {
+        "name": "Percent change",
+        "expression": "(current − previous) ÷ previous × 100",
+        "note": "Use serial results from the same method."
+      },
+      {
+        "name": "Doubling time",
+        "expression": "DT = t × log(2) ÷ log(C2 ÷ C1)",
+        "note": "A useful descriptor of tumour growth."
+      }
+    ],
+    "reference_ranges": [
+      {
+        "parameter": "AFP",
+        "range": "<10",
+        "unit": "ng/mL",
+        "note": "Adult; higher in pregnancy and liver disease."
+      },
+      {
+        "parameter": "CEA",
+        "range": "<5",
+        "unit": "ng/mL",
+        "note": "Non-smokers; smoking raises the value."
+      },
+      {
+        "parameter": "PSA",
+        "range": "<4",
+        "unit": "ng/mL",
+        "note": "Age-specific ranges are often used."
+      }
+    ],
+    "clinical_significance": [
+      "A rising PSA after prostatectomy may indicate recurrence.",
+      "A falling hCG after treatment supports response in gestational trophoblastic disease.",
+      "An elevated CA-125 in a premenopausal woman may be due to endometriosis, not cancer.",
+      "A hook effect can falsely lower a very high hCG and delay diagnosis."
+    ],
+    "common_errors": [
+      "Using a tumour marker as a standalone screening test.",
+      "Comparing results from different assays without noting the method change.",
+      "Ignoring heterophile antibody interference.",
+      "Failing to dilute a sample with an implausibly high result.",
+      "Reporting a value without the reference interval or units."
+    ],
+    "quality_control": [
+      "Run controls at clinically relevant concentrations.",
+      "Participate in external quality assessment.",
+      "Validate lot changes and recalibration.",
+      "Investigate discordant or implausible results.",
+      "Report the method and units clearly."
+    ],
+    "revision_notes": [
+      "AFP: liver and germ cell; CEA: colorectal monitoring; CA-125: ovarian; PSA: prostate.",
+      "Markers are mainly for monitoring, not diagnosis.",
+      "Trends and half-life matter more than a single value.",
+      "Interference and assay changes can mimic progression."
+    ],
+    "case_questions": [
+      "A patient with treated colorectal cancer has a CEA that rises from 3 to 8 ng/mL over three months. What is your approach?",
+      "A woman with a suspected molar pregnancy has an hCG that reads low despite a large uterus. What could explain it?"
+    ]
+  },
+  "exam_questions": [
+    {
+      "id": "mbiochem-tumour-markers-e01",
+      "question": "Define a tumour marker and list four clinical uses.",
+      "marks": 10,
+      "type": "long",
+      "answer": "A substance associated with a tumour. Uses include screening in selected populations, diagnosis support, prognosis, monitoring treatment, detecting recurrence and localisation.",
+      "bloom_level": "understand",
+      "tier": "B",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mbiochem-tumour-markers-e02",
+      "question": "Explain why CA-125 is not a good general screening test for ovarian cancer.",
+      "marks": 10,
+      "type": "long",
+      "answer": "It is elevated in many benign conditions and has limited sensitivity in early disease; screening in the general population produces false positives and does not clearly reduce mortality.",
+      "bloom_level": "evaluate",
+      "tier": "B",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mbiochem-tumour-markers-e03",
+      "question": "Describe three causes of a false tumour marker result.",
+      "marks": 5,
+      "type": "short",
+      "answer": "Heterophile antibodies, rheumatoid factor, biotin interference, hook effect, haemolysis, assay change and benign inflammatory conditions. Confirm with dilution or an alternative method.",
+      "bloom_level": "apply",
+      "tier": "B",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mbiochem-tumour-markers-e04",
+      "question": "How should a tumour marker trend be reported?",
+      "marks": 5,
+      "type": "short",
+      "answer": "Use the same method, include units, reference interval, method and previous results, and comment on assay changes or interference when relevant.",
+      "bloom_level": "apply",
+      "tier": "B",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "mbiochem-tumour-markers-q01",
+      "stem": "Which marker is most associated with prostate cancer?",
+      "options": [
+        "CA-125",
+        "PSA",
+        "AFP",
+        "CEA"
+      ],
+      "correct_index": 1,
+      "explanation": "PSA is produced by the prostate and used in prostate cancer monitoring.",
+      "bloom_level": "remember",
+      "tier": "B",
+      "difficulty": "medium",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mbiochem-tumour-markers-q02",
+      "stem": "CA-125 is commonly used in:",
+      "options": [
+        "Colorectal cancer",
+        "Ovarian cancer",
+        "Liver cancer",
+        "Prostate cancer"
+      ],
+      "correct_index": 1,
+      "explanation": "CA-125 is used in ovarian cancer monitoring and selected screening.",
+      "bloom_level": "remember",
+      "tier": "B",
+      "difficulty": "medium",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mbiochem-tumour-markers-q03",
+      "stem": "The hook effect causes:",
+      "options": [
+        "A falsely high result",
+        "A falsely low result at very high concentration",
+        "A false negative pregnancy test only",
+        "Haemolysis"
+      ],
+      "correct_index": 1,
+      "explanation": "Antibody saturation at very high concentrations produces a falsely low result.",
+      "bloom_level": "apply",
+      "tier": "B",
+      "difficulty": "medium",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mbiochem-tumour-markers-q04",
+      "stem": "A tumour marker is most useful for:",
+      "options": [
+        "Diagnosing every cancer",
+        "Monitoring response and recurrence",
+        "Replacing imaging",
+        "Screening all adults"
+      ],
+      "correct_index": 1,
+      "explanation": "Markers are mainly used for monitoring and recurrence detection.",
+      "bloom_level": "understand",
+      "tier": "B",
+      "difficulty": "medium",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mbiochem-tumour-markers-q05",
+      "stem": "Which is a pre-analytical factor for tumour markers?",
+      "options": [
+        "Detector gain",
+        "Sample timing and storage",
+        "Calibration curve",
+        "Antibody lot"
+      ],
+      "correct_index": 1,
+      "explanation": "Timing, tube type and storage are pre-analytical.",
+      "bloom_level": "remember",
+      "tier": "B",
+      "difficulty": "medium",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    }
+  ],
+  "viva": [
+    {
+      "id": "mbiochem-tumour-markers-v01",
+      "question": "Why is a normal tumour marker not a guarantee of remission?",
+      "answer": "Markers lack sensitivity for small-volume disease and not all tumours produce them.",
+      "bloom_level": "understand",
+      "tier": "B"
+    },
+    {
+      "id": "mbiochem-tumour-markers-v02",
+      "question": "What is the hook effect?",
+      "answer": "A falsely low result at extremely high analyte concentrations due to antibody saturation; dilution reveals the true value.",
+      "bloom_level": "understand",
+      "tier": "B"
+    },
+    {
+      "id": "mbiochem-tumour-markers-v03",
+      "question": "Why should the same method be used for serial monitoring?",
+      "answer": "Different assays have different calibration and epitope specificity, so a method change can cause a step change unrelated to disease.",
+      "bloom_level": "understand",
+      "tier": "B"
+    },
+    {
+      "id": "mbiochem-tumour-markers-v04",
+      "question": "Which marker is used for gestational trophoblastic disease?",
+      "answer": "Beta-hCG.",
+      "bloom_level": "understand",
+      "tier": "B"
+    }
+  ],
+  "practicals": [
+    {
+      "id": "mbiochem-tumour-markers-p01",
+      "title": "Interpret a tumour marker series",
+      "aim": "Analyse a six-point PSA or CEA series and decide whether it represents response, progression or assay variation.",
+      "principle": "Serial values, half-life and treatment timing provide the context for interpretation.",
+      "requirements": "Serial results, treatment dates, method information, calculator.",
+      "reagents": [],
+      "specimen": "Not applicable",
+      "procedure": [
+        "Plot the marker against time.",
+        "Mark treatment dates and method changes.",
+        "Calculate the percentage change and doubling time.",
+        "Compare with the expected half-life.",
+        "Identify any discordance with the clinical history.",
+        "Write an interpretation and a recommendation."
+      ],
+      "observation": "A graph and a written interpretation.",
+      "calculation": "Not applicable",
+      "reference_range": "Not applicable",
+      "interpretation": "A sustained rise suggests progression; a fall consistent with half-life suggests response.",
+      "precautions": "Use de-identified data and state the assay method.",
+      "errors": "Ignoring a method change, using a single value, and confusing a transient rise with progression.",
+      "viva": [
+        "What is the doubling time?",
+        "Would you repeat the test or image the patient?"
+      ],
+      "safety_note": "Follow the institutional SOP, wear PPE and report any exposure or incident immediately.",
+      "content_status": "complete"
+    }
+  ],
+  "checklist": [
+    "I can define a tumour marker and its clinical uses.",
+    "I can describe common markers and their cancers.",
+    "I can interpret a marker trend with half-life and treatment context.",
+    "I can recognise interference and assay changes.",
+    "I can report tumour markers with appropriate caveats."
+  ],
+  "sources": [
+    "National Academy of Clinical Biochemistry. Guidelines on tumour markers.",
+    "Burtis CA, Bruns DE. Tietz Fundamentals of Clinical Chemistry and Molecular Diagnostics.",
+    "ASCO and ESMO tumour marker guidance."
+  ],
+  "subject_id": "mclinical_biochemistry"
+}

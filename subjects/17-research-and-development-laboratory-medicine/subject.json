@@ -1,0 +1,11 @@
+{
+  "id": "mresearch_development",
+  "slug": "research-and-development-laboratory-medicine",
+  "title": "Research and Development in Laboratory Medicine",
+  "subtitle": "Evidence, validation, emerging technology and the ethics of discovery",
+  "color_hex": "#0E7490",
+  "icon": "quality",
+  "module_number": 17,
+  "order": 17,
+  "content_status": "expanded"
+}

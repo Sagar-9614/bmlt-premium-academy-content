@@ -1,0 +1,11 @@
+{
+  "id": "mpublic_health_laboratory",
+  "slug": "clinical-laboratory-science-public-health",
+  "title": "Clinical Laboratory Science in Public Health",
+  "subtitle": "Surveillance, outbreaks, emergencies and the health of populations",
+  "color_hex": "#15803D",
+  "icon": "microscope",
+  "module_number": 18,
+  "order": 18,
+  "content_status": "expanded"
+}

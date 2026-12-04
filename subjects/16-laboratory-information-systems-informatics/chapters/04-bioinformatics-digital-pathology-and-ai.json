@@ -1,0 +1,414 @@
+{
+  "id": "mlis-bioinformatics-digital-pathology",
+  "slug": "bioinformatics-digital-pathology-and-ai",
+  "title": "Bioinformatics, Digital Pathology and AI",
+  "subtitle": "From sequence reads and whole-slide images to safe, explainable clinical tools",
+  "tier": "B",
+  "scope_label": "expanded",
+  "order": 4,
+  "estimated_minutes": 100,
+  "content_status": "complete",
+  "version": 1,
+  "objectives": [
+    "Describe the main bioinformatics workflows and databases.",
+    "Explain whole-slide imaging and digital pathology.",
+    "Outline how artificial intelligence is used in laboratory medicine.",
+    "Evaluate the validation, governance and ethical issues of digital tools.",
+    "Recognise the limitations of a computational result."
+  ],
+  "bloom": {
+    "remember": [
+      "Describe the main bioinformatics workflows and databases."
+    ],
+    "understand": [
+      "Explain whole-slide imaging and digital pathology."
+    ],
+    "apply": [
+      "Outline how artificial intelligence is used in laboratory medicine."
+    ],
+    "analyze": [
+      "Evaluate the validation, governance and ethical issues of digital tools."
+    ],
+    "evaluate": [
+      "Recognise the limitations of a computational result."
+    ],
+    "create": []
+  },
+  "topics": [
+    {
+      "id": "mlis-bioinformatics-digital-pathology--bioinformatics",
+      "slug": "bioinformatics",
+      "title": "Bioinformatics",
+      "tier": "B",
+      "bloom_level": "understand",
+      "summary": "Sequence alignment, variant calling and databases.",
+      "video_id": null
+    },
+    {
+      "id": "mlis-bioinformatics-digital-pathology--digital-pathology",
+      "slug": "digital-pathology",
+      "title": "Digital pathology",
+      "tier": "B",
+      "bloom_level": "apply",
+      "summary": "Whole-slide imaging, storage and image analysis.",
+      "video_id": null
+    },
+    {
+      "id": "mlis-bioinformatics-digital-pathology--artificial-intelligence",
+      "slug": "artificial-intelligence",
+      "title": "Artificial intelligence",
+      "tier": "B",
+      "bloom_level": "understand",
+      "summary": "Machine learning, image analysis and clinical decision support.",
+      "video_id": null
+    },
+    {
+      "id": "mlis-bioinformatics-digital-pathology--governance",
+      "slug": "governance",
+      "title": "Validation and governance",
+      "tier": "B",
+      "bloom_level": "evaluate",
+      "summary": "Performance, bias, transparency, privacy and regulation.",
+      "video_id": null
+    }
+  ],
+  "sections": {
+    "theory": [
+      {
+        "heading": "Bioinformatics turns reads into meaning",
+        "tier": "B",
+        "bloom_level": "understand",
+        "body": "A sequencing instrument produces millions of short reads. Bioinformatics aligns them to a reference genome, identifies variants, filters artefacts and annotates the consequences. The pipeline includes quality control of raw reads, trimming, alignment, variant calling, annotation and interpretation. Reference databases such as ClinVar, dbSNP, gnomAD and COSMIC help classify variants, but database entries change over time and must be versioned. A variant is not automatically pathogenic because it appears in a database; classification follows frameworks such as ACMG/AMP and requires clinical context. Pipelines must be validated with known samples, and the laboratory must record the pipeline version, reference genome and database versions used for each report. The final report is a clinical interpretation, not a list of variants.",
+        "source": "Richards S et al. Standards and guidelines for the interpretation of sequence variants. Genet Med 2015."
+      },
+      {
+        "heading": "Digital pathology makes slides computable",
+        "tier": "B",
+        "bloom_level": "apply",
+        "body": "Whole-slide imaging (WSI) scans a glass slide at high resolution and stores it as a digital image. Digital pathology enables remote review, image analysis, teaching and archiving. The workflow includes slide preparation, scanning, quality control, storage, viewing and integration with the LIS. Image quality depends on staining, scanner calibration, focus and compression. Colour consistency across scanners is a major challenge; stain normalisation and calibration slides help. Storage requirements are large, so tiered archiving and compression policies are needed. Regulatory approval and validation are required before WSI is used for primary diagnosis. A digital image is not automatically equivalent to the glass slide; the laboratory must demonstrate concordance.",
+        "source": "Digital Pathology Association guidance; ISO 15189."
+      },
+      {
+        "heading": "AI is a tool with a scope and a failure mode",
+        "tier": "B",
+        "bloom_level": "understand",
+        "body": "Artificial intelligence (AI) and machine learning can classify images, detect cells, flag abnormal results, predict risk and prioritise worklists. In laboratory medicine, common applications include digital pathology image analysis, blood film morphology, urine sediment classification and sepsis prediction. Performance is usually described by sensitivity, specificity and area under the curve, but these metrics depend on the dataset and the prevalence. A model trained on one population or scanner may fail on another. Explainability, drift monitoring, version control and human oversight are essential. AI should augment, not replace, accountable professionals. The laboratory must define the intended use, the population, the input requirements and the action to take when the model is uncertain.",
+        "source": "WHO. Ethics and governance of artificial intelligence for health; FDA guidance on clinical decision support."
+      },
+      {
+        "heading": "Governance determines whether a tool is safe",
+        "tier": "B",
+        "bloom_level": "evaluate",
+        "body": "A digital tool is a medical device or a clinical process, depending on its use, and must be validated for its intended purpose. Validation includes analytical performance, clinical performance, usability, failure modes and integration with the LIS. Privacy and security controls must protect identifiable images and genomic data. Bias can arise from the training data, the reference standard or the workflow, and should be assessed across relevant groups. Transparency requires documentation of the model, its version, its limitations and its updates. Post-market monitoring should track performance drift, adverse events and user feedback. The laboratory should be able to explain to a clinician what the tool does, what it does not do and how its output should be interpreted.",
+        "source": "ISO 15189; ISO 13485; WHO AI ethics guidance."
+      }
+    ],
+    "definitions": [
+      {
+        "term": "Bioinformatics",
+        "definition": "The use of computational methods to store, analyse and interpret biological data."
+      },
+      {
+        "term": "Variant calling",
+        "definition": "The process of identifying differences between sequencing reads and a reference genome."
+      },
+      {
+        "term": "Whole-slide imaging",
+        "definition": "Scanning an entire glass slide at high resolution to produce a digital image."
+      },
+      {
+        "term": "Machine learning",
+        "definition": "A method that learns patterns from data to make predictions or classifications."
+      },
+      {
+        "term": "Model drift",
+        "definition": "A decline in model performance when the data or population changes over time."
+      },
+      {
+        "term": "Explainability",
+        "definition": "The degree to which a human can understand why a model produced a particular output."
+      }
+    ],
+    "diagrams": [
+      {
+        "title": "From sample to genomic report",
+        "caption": "Each step adds a check; the final interpretation depends on the pipeline and the evidence used.",
+        "steps": [
+          "Extract and quantify nucleic acid.",
+          "Prepare the library and sequence.",
+          "Filter and align reads to the reference.",
+          "Call and annotate variants.",
+          "Classify variants using evidence and guidelines.",
+          "Review, report and archive the pipeline versions."
+        ],
+        "source": "Original diagram for BMLT Premium Academy."
+      }
+    ],
+    "lab_principle": "A computational result is only as trustworthy as its input, its pipeline and the evidence used to interpret it.",
+    "reagents": [],
+    "procedure": [
+      "Define the clinical question and the intended use of the digital tool.",
+      "Verify the input requirements, data quality and compatibility.",
+      "Run the validated pipeline or model with version control.",
+      "Check quality metrics and flag results outside the validated range.",
+      "Interpret the output with clinical and laboratory context.",
+      "Document the result, the software version and any limitations.",
+      "Monitor performance and review updates before deployment."
+    ],
+    "formulas": [
+      {
+        "name": "Accuracy",
+        "expression": "(TP + TN) ÷ (TP + TN + FP + FN)",
+        "note": "Useful but can hide poor performance in rare classes."
+      },
+      {
+        "name": "F1 score",
+        "expression": "2 × (precision × recall) ÷ (precision + recall)",
+        "note": "Harmonic mean of precision and recall."
+      },
+      {
+        "name": "AUC",
+        "expression": "Area under the receiver operating characteristic curve",
+        "note": "Discrimination across thresholds; depends on the population."
+      }
+    ],
+    "reference_ranges": [],
+    "clinical_significance": [
+      "A misclassified variant can lead to the wrong treatment or reproductive decision.",
+      "A digital pathology algorithm that fails on a rare morphology can miss a cancer.",
+      "Model drift can silently degrade performance after a scanner or reagent change.",
+      "A privacy breach involving genomic or image data is irreversible."
+    ],
+    "common_errors": [
+      "Treating a database entry as proof of pathogenicity.",
+      "Using a model outside the population or scanner it was validated on.",
+      "Ignoring image quality and stain variation.",
+      "Failing to version the pipeline, reference genome and databases.",
+      "Deploying an update without revalidation."
+    ],
+    "quality_control": [
+      "Validate pipelines and models with representative known samples.",
+      "Record software, reference and database versions for every report.",
+      "Monitor drift, error rates and user feedback.",
+      "Review access controls and data-sharing agreements.",
+      "Revalidate after major updates or workflow changes."
+    ],
+    "revision_notes": [
+      "Bioinformatics: QC, alignment, variant calling, annotation, interpretation.",
+      "WSI enables remote review and image analysis but needs validation.",
+      "AI performance depends on the dataset and the population.",
+      "Governance covers validation, bias, privacy, transparency and monitoring."
+    ],
+    "case_questions": [
+      "A genomic pipeline reports a variant of uncertain significance. How would you interpret it for the clinician?",
+      "A digital pathology AI flags a slide as benign, but the pathologist sees abnormal cells. What should happen?"
+    ]
+  },
+  "exam_questions": [
+    {
+      "id": "mlis-bioinformatics-digital-pathology-e01",
+      "question": "Outline the main steps of a next-generation sequencing bioinformatics pipeline.",
+      "marks": 10,
+      "type": "long",
+      "answer": "Quality control of reads, trimming, alignment to a reference, variant calling, annotation, filtering and clinical interpretation. Record pipeline, reference and database versions.",
+      "bloom_level": "understand",
+      "tier": "B",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mlis-bioinformatics-digital-pathology-e02",
+      "question": "What is whole-slide imaging and what are its main quality issues?",
+      "marks": 5,
+      "type": "short",
+      "answer": "Scanning a whole glass slide into a digital image for review and analysis. Quality issues include focus, staining variation, colour calibration, compression and scanner differences.",
+      "bloom_level": "apply",
+      "tier": "B",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mlis-bioinformatics-digital-pathology-e03",
+      "question": "List four governance requirements for an AI tool in the laboratory.",
+      "marks": 10,
+      "type": "long",
+      "answer": "Intended-use validation, performance monitoring, bias assessment, transparency, privacy and security, version control, human oversight and regulatory compliance.",
+      "bloom_level": "evaluate",
+      "tier": "B",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mlis-bioinformatics-digital-pathology-e04",
+      "question": "Why is a variant of uncertain significance not the same as a pathogenic variant?",
+      "marks": 5,
+      "type": "short",
+      "answer": "The evidence is insufficient to classify it as disease-causing. It should not be used alone to make clinical decisions; interpretation requires family studies, functional data and guideline-based review.",
+      "bloom_level": "evaluate",
+      "tier": "B",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "mlis-bioinformatics-digital-pathology-q01",
+      "stem": "What is the first step in a sequencing bioinformatics pipeline?",
+      "options": [
+        "Variant calling",
+        "Quality control of reads",
+        "Clinical reporting",
+        "Database upload"
+      ],
+      "correct_index": 1,
+      "explanation": "Raw read quality must be checked before alignment and variant calling.",
+      "bloom_level": "remember",
+      "tier": "B",
+      "difficulty": "medium",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mlis-bioinformatics-digital-pathology-q02",
+      "stem": "Whole-slide imaging produces:",
+      "options": [
+        "A paper report",
+        "A digital image of an entire slide",
+        "A blood count",
+        "A gel"
+      ],
+      "correct_index": 1,
+      "explanation": "WSI scans the whole slide at high resolution.",
+      "bloom_level": "remember",
+      "tier": "B",
+      "difficulty": "medium",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mlis-bioinformatics-digital-pathology-q03",
+      "stem": "Model drift means:",
+      "options": [
+        "The model is faster",
+        "Performance changes as data or population changes",
+        "The model is more explainable",
+        "The model needs no validation"
+      ],
+      "correct_index": 1,
+      "explanation": "Drift is a decline or change in performance after deployment.",
+      "bloom_level": "evaluate",
+      "tier": "B",
+      "difficulty": "medium",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mlis-bioinformatics-digital-pathology-q04",
+      "stem": "A variant of uncertain significance should be:",
+      "options": [
+        "Treated as pathogenic",
+        "Interpreted with caution and additional evidence",
+        "Ignored completely",
+        "Reported without context"
+      ],
+      "correct_index": 1,
+      "explanation": "VUS requires caution and further evidence; it is not a diagnosis by itself.",
+      "bloom_level": "evaluate",
+      "tier": "B",
+      "difficulty": "medium",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mlis-bioinformatics-digital-pathology-q05",
+      "stem": "Which is essential before using an AI tool clinically?",
+      "options": [
+        "A colourful dashboard",
+        "Validation for the intended use and population",
+        "A social media account",
+        "Unlimited storage"
+      ],
+      "correct_index": 1,
+      "explanation": "Clinical use requires validation for the intended purpose and population.",
+      "bloom_level": "apply",
+      "tier": "B",
+      "difficulty": "medium",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    }
+  ],
+  "viva": [
+    {
+      "id": "mlis-bioinformatics-digital-pathology-v01",
+      "question": "What is a reference genome?",
+      "answer": "A standard genome sequence used as a coordinate system for aligning reads and calling variants.",
+      "bloom_level": "understand",
+      "tier": "B"
+    },
+    {
+      "id": "mlis-bioinformatics-digital-pathology-v02",
+      "question": "Why is stain normalisation important in digital pathology?",
+      "answer": "It reduces colour variation between slides and scanners so images and algorithms perform consistently.",
+      "bloom_level": "understand",
+      "tier": "B"
+    },
+    {
+      "id": "mlis-bioinformatics-digital-pathology-v03",
+      "question": "What is the difference between a rule-based system and a machine-learning model?",
+      "answer": "A rule-based system follows explicit logic written by experts; a machine-learning model learns patterns from data and may be less transparent.",
+      "bloom_level": "understand",
+      "tier": "B"
+    },
+    {
+      "id": "mlis-bioinformatics-digital-pathology-v04",
+      "question": "What should be documented for a genomic report?",
+      "answer": "The test, pipeline version, reference genome, database versions, variant classification, evidence and limitations.",
+      "bloom_level": "understand",
+      "tier": "B"
+    }
+  ],
+  "practicals": [
+    {
+      "id": "mlis-bioinformatics-digital-pathology-p01",
+      "title": "Evaluate a variant classification",
+      "aim": "Use a public database and a classification framework to assess a sample variant.",
+      "principle": "Variant interpretation combines population, computational, functional and clinical evidence.",
+      "requirements": "Variant report, ClinVar/gnomAD access, ACMG criteria table, worksheet.",
+      "reagents": [],
+      "specimen": "Not applicable",
+      "procedure": [
+        "Identify the gene, transcript and variant.",
+        "Check population frequency and previous reports.",
+        "Assess computational predictions and conservation.",
+        "Look for functional and segregation evidence.",
+        "Apply the ACMG/AMP criteria and assign a class.",
+        "Write a short interpretation with limitations."
+      ],
+      "observation": "A completed evidence table and classification.",
+      "calculation": "Not applicable",
+      "reference_range": "Not applicable",
+      "interpretation": "The classification should follow the criteria and state the evidence used; uncertainty should be explicit.",
+      "precautions": "Use public, de-identified data; do not make a clinical decision from a teaching exercise.",
+      "errors": "Overweighting a single database entry, ignoring transcript choice and failing to state limitations.",
+      "viva": [
+        "Which evidence is strongest?",
+        "What would change the classification?"
+      ],
+      "safety_note": "Follow the institutional SOP, wear PPE and report any exposure or incident immediately.",
+      "content_status": "complete"
+    }
+  ],
+  "checklist": [
+    "I can outline a bioinformatics pipeline.",
+    "I can explain whole-slide imaging and its quality issues.",
+    "I can describe clinical uses of AI in the laboratory.",
+    "I can list validation and governance requirements for digital tools.",
+    "I can explain why a computational result needs human interpretation."
+  ],
+  "sources": [
+    "Richards S et al. Standards and guidelines for the interpretation of sequence variants. Genet Med 2015.",
+    "WHO. Ethics and governance of artificial intelligence for health.",
+    "Digital Pathology Association. Whole-slide imaging guidance."
+  ],
+  "subject_id": "mlaboratory_informatics"
+}

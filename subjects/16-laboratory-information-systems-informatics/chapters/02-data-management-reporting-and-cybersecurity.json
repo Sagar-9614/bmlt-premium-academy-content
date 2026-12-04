@@ -1,0 +1,409 @@
+{
+  "id": "mlis-data-cybersecurity",
+  "slug": "data-management-reporting-and-cybersecurity",
+  "title": "Data Management, Reporting and Cybersecurity",
+  "subtitle": "Valid results, clear reports and data that stay private, intact and available",
+  "tier": "A",
+  "scope_label": "expanded",
+  "order": 2,
+  "estimated_minutes": 100,
+  "content_status": "complete",
+  "version": 1,
+  "objectives": [
+    "Describe data entry, validation and delta checks.",
+    "Explain critical-value reporting and result release rules.",
+    "Outline data storage, retrieval and retention requirements.",
+    "Identify the main cybersecurity threats in a laboratory.",
+    "Apply privacy and access-control principles to laboratory data."
+  ],
+  "bloom": {
+    "remember": [
+      "Describe data entry, validation and delta checks."
+    ],
+    "understand": [
+      "Explain critical-value reporting and result release rules."
+    ],
+    "apply": [
+      "Outline data storage, retrieval and retention requirements."
+    ],
+    "analyze": [
+      "Identify the main cybersecurity threats in a laboratory."
+    ],
+    "evaluate": [
+      "Apply privacy and access-control principles to laboratory data."
+    ],
+    "create": []
+  },
+  "topics": [
+    {
+      "id": "mlis-data-cybersecurity--data-validation",
+      "slug": "data-validation",
+      "title": "Data entry and validation",
+      "tier": "A",
+      "bloom_level": "apply",
+      "summary": "Ranges, flags, delta checks and autoverification.",
+      "video_id": null
+    },
+    {
+      "id": "mlis-data-cybersecurity--reporting",
+      "slug": "reporting",
+      "title": "Results reporting",
+      "tier": "A",
+      "bloom_level": "apply",
+      "summary": "Cumulative reports, critical values and corrected reports.",
+      "video_id": null
+    },
+    {
+      "id": "mlis-data-cybersecurity--storage-retention",
+      "slug": "storage-retention",
+      "title": "Storage and retention",
+      "tier": "A",
+      "bloom_level": "understand",
+      "summary": "Backups, archives and legal retention periods.",
+      "video_id": null
+    },
+    {
+      "id": "mlis-data-cybersecurity--cybersecurity",
+      "slug": "cybersecurity",
+      "title": "Cybersecurity and privacy",
+      "tier": "A",
+      "bloom_level": "evaluate",
+      "summary": "Access control, encryption, phishing, ransomware and incident response.",
+      "video_id": null
+    }
+  ],
+  "sections": {
+    "theory": [
+      {
+        "heading": "Validate before you release",
+        "tier": "A",
+        "bloom_level": "apply",
+        "body": "Data validation checks that a result is plausible before it reaches the clinician. Basic checks include the measuring range, reference range, panic limits, consistency with previous results and consistency among related analytes. A delta check compares the current result with the previous result from the same patient and flags a change larger than expected. Autoverification applies a defined rule set to release results automatically; it must be validated, monitored and limited to results that meet all criteria. Any result outside the rules goes to a scientist for review. Validation is not the same as authorisation: the system can flag a result, but a competent person remains accountable for the release decision, especially for critical or unexpected values.",
+        "source": "CLSI AUTO10 Autoverification of Clinical Laboratory Test Results."
+      },
+      {
+        "heading": "Reports must be clear, complete and traceable",
+        "tier": "A",
+        "bloom_level": "apply",
+        "body": "A laboratory report should identify the patient, specimen, test, result, units, reference interval, method if relevant, collection time, report time and the person or system that authorised it. Cumulative reports show trends but must not mix methods without a note. Critical values must be communicated promptly to a responsible clinician, read back, and documented with the time, recipient and action. Corrected reports must clearly show that they replace a previous result and must not silently overwrite history. Reports should avoid ambiguous abbreviations and should state when a result is preliminary, pending or limited by interference. The report is a clinical communication, not a data dump.",
+        "source": "ISO 15189; CLSI GP47 Management of Critical- and Significant-Risk Results."
+      },
+      {
+        "heading": "Keep the data available and the history intact",
+        "tier": "A",
+        "bloom_level": "understand",
+        "body": "Laboratory data must be stored securely, backed up regularly and retained for the period required by law and institutional policy. A backup is only useful if it can be restored; test restores at planned intervals and record the result. Archive old results in a readable format and ensure that reports remain accessible after a system change. Audit trails must capture who created, changed, verified or deleted a result and when. Time synchronisation across systems is essential for a credible timeline. Storage media have finite lives, and formats become obsolete, so migration is part of long-term preservation. Access to archived data must be controlled and logged, and destruction must be authorised and documented.",
+        "source": "ISO 15189; ISO 27001; institutional records retention policy."
+      },
+      {
+        "heading": "Cybersecurity is patient safety",
+        "tier": "A",
+        "bloom_level": "evaluate",
+        "body": "Laboratory systems hold identities, diagnoses, results and financial data, making them attractive targets. Threats include phishing, malware and ransomware, weak or shared passwords, unpatched software, insecure remote access, USB devices and insider misuse. Controls include unique user accounts, multi-factor authentication where possible, role-based access, encryption in transit and at rest, network segmentation, regular patching, endpoint protection and tested backups. Staff should be trained to recognise phishing and to report suspicious activity. An incident response plan should define who declares an incident, how systems are isolated, how care continues and how patients and regulators are informed. Ransomware is a clinical emergency, not only an IT problem.",
+        "source": "ISO 27001; NIST Cybersecurity Framework; institutional incident response plan."
+      }
+    ],
+    "definitions": [
+      {
+        "term": "Delta check",
+        "definition": "A comparison of a current result with a previous result from the same patient to detect an unexpected change."
+      },
+      {
+        "term": "Autoverification",
+        "definition": "Automated release of results that meet predefined validation rules."
+      },
+      {
+        "term": "Critical value",
+        "definition": "A result that may indicate an immediate threat to life and requires prompt notification."
+      },
+      {
+        "term": "Audit trail",
+        "definition": "A chronological record of who accessed or changed data and when."
+      },
+      {
+        "term": "Ransomware",
+        "definition": "Malicious software that encrypts data and demands payment for restoration."
+      },
+      {
+        "term": "Role-based access",
+        "definition": "Granting permissions according to the user's job and need to know."
+      }
+    ],
+    "diagrams": [
+      {
+        "title": "Result release pathway",
+        "caption": "A result passes through checks before it reaches the patient record; exceptions go to a person.",
+        "steps": [
+          "Analyser produces a result.",
+          "LIS checks range, flags and delta limits.",
+          "Rules either auto-release or hold for review.",
+          "Scientist reviews held results and authorises.",
+          "Critical values are phoned and documented.",
+          "Report is filed in the EHR and the audit trail records the action."
+        ],
+        "source": "Original diagram for BMLT Premium Academy."
+      }
+    ],
+    "lab_principle": "Data are clinical evidence: protect their identity, integrity and availability as carefully as the specimen itself.",
+    "reagents": [],
+    "procedure": [
+      "Enter or receive the result with the correct patient and specimen identifiers.",
+      "Apply range, delta and consistency checks.",
+      "Review flagged results and resolve discrepancies before release.",
+      "Authorise the report and notify critical values with read-back.",
+      "File the report in the EHR and confirm receipt where possible.",
+      "Back up and archive data according to policy.",
+      "Review access logs and security alerts at defined intervals."
+    ],
+    "formulas": [
+      {
+        "name": "Delta check",
+        "expression": "Delta = current result − previous result",
+        "note": "Compare with a percentage or absolute limit appropriate to the analyte."
+      },
+      {
+        "name": "Data availability",
+        "expression": "Availability = uptime ÷ total time × 100",
+        "note": "Use it to monitor system reliability."
+      }
+    ],
+    "reference_ranges": [],
+    "clinical_significance": [
+      "A missed delta check can allow a wrong-patient result to be released.",
+      "An unnoticed critical value can delay treatment of a life-threatening condition.",
+      "A ransomware attack can stop reporting and cancel urgent testing.",
+      "A privacy breach can harm patients and damage trust in the laboratory."
+    ],
+    "common_errors": [
+      "Sharing passwords or leaving a workstation unlocked.",
+      "Releasing a result without reviewing a delta or panic flag.",
+      "Failing to document who received a critical-value call.",
+      "Overwriting a corrected result without preserving the original.",
+      "Keeping backups on the same network as the live system."
+    ],
+    "quality_control": [
+      "Review autoverification rules and exception rates regularly.",
+      "Audit critical-value notification and read-back documentation.",
+      "Test backup restoration and downtime procedures.",
+      "Review user access rights and remove leavers promptly.",
+      "Monitor security alerts and patch systems on a defined schedule."
+    ],
+    "revision_notes": [
+      "Validation checks plausibility; authorisation releases the result.",
+      "Delta checks compare with the patient's previous result.",
+      "Critical values need prompt notification and documented read-back.",
+      "Backups must be tested, encrypted and kept separate."
+    ],
+    "case_questions": [
+      "A potassium result is 6.8 mmol/L on a sample that was collected two hours ago. The previous result was 4.1 mmol/L. What do you do?",
+      "A staff member receives an email asking them to reset their LIS password through a link. What should they do?"
+    ]
+  },
+  "exam_questions": [
+    {
+      "id": "mlis-data-cybersecurity-e01",
+      "question": "Explain delta checks and give two reasons for a false flag.",
+      "marks": 10,
+      "type": "long",
+      "answer": "A delta check compares the current and previous result from the same patient. False flags occur with a genuine rapid change, a wrong-patient specimen, a different method or a transcription error. The flag prompts review, not automatic rejection.",
+      "bloom_level": "apply",
+      "tier": "A",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mlis-data-cybersecurity-e02",
+      "question": "Describe the essential elements of critical-value reporting.",
+      "marks": 5,
+      "type": "short",
+      "answer": "Prompt contact with a responsible clinician, read-back of the result, documentation of time, recipient and action, and a process for escalation if contact fails.",
+      "bloom_level": "apply",
+      "tier": "A",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mlis-data-cybersecurity-e03",
+      "question": "List five cybersecurity controls for a laboratory.",
+      "marks": 10,
+      "type": "long",
+      "answer": "Unique accounts, multi-factor authentication, role-based access, patching, endpoint protection, network segmentation, encryption, tested backups, staff training and incident response.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mlis-data-cybersecurity-e04",
+      "question": "Why must corrected reports preserve the original result?",
+      "marks": 5,
+      "type": "short",
+      "answer": "The original is part of the clinical record and may have influenced treatment. Preserving it supports audit, learning and accountability; the correction should be clearly linked and explained.",
+      "bloom_level": "evaluate",
+      "tier": "A",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "mlis-data-cybersecurity-q01",
+      "stem": "A delta check compares the current result with:",
+      "options": [
+        "The reference range",
+        "The previous result from the same patient",
+        "The control mean",
+        "The analyser calibration"
+      ],
+      "correct_index": 1,
+      "explanation": "Delta checks detect unexpected within-patient change.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "medium",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mlis-data-cybersecurity-q02",
+      "stem": "Which action is required for a critical value?",
+      "options": [
+        "File it silently",
+        "Notify a responsible clinician and document read-back",
+        "Repeat it next week",
+        "Delete it"
+      ],
+      "correct_index": 1,
+      "explanation": "Critical values require prompt communication and documentation.",
+      "bloom_level": "apply",
+      "tier": "A",
+      "difficulty": "medium",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mlis-data-cybersecurity-q03",
+      "stem": "Autoverification should be:",
+      "options": [
+        "Applied to every result without review",
+        "Validated and monitored with defined rules",
+        "Used only for critical values",
+        "Disabled in all laboratories"
+      ],
+      "correct_index": 1,
+      "explanation": "Rules must be validated, monitored and limited to eligible results.",
+      "bloom_level": "evaluate",
+      "tier": "A",
+      "difficulty": "medium",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mlis-data-cybersecurity-q04",
+      "stem": "Which is the strongest protection against ransomware?",
+      "options": [
+        "Paying the ransom",
+        "Tested offline backups and patching",
+        "Sharing admin passwords",
+        "Disabling antivirus"
+      ],
+      "correct_index": 1,
+      "explanation": "Tested backups and patching reduce impact and recovery time.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "medium",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mlis-data-cybersecurity-q05",
+      "stem": "Role-based access means:",
+      "options": [
+        "Everyone can see everything",
+        "Access is granted by job need",
+        "Passwords are shared",
+        "Only managers can log in"
+      ],
+      "correct_index": 1,
+      "explanation": "Users receive the minimum access needed for their role.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "difficulty": "medium",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    }
+  ],
+  "viva": [
+    {
+      "id": "mlis-data-cybersecurity-v01",
+      "question": "What is the difference between validation and authorisation?",
+      "answer": "Validation checks plausibility; authorisation is the accountable decision to release the result.",
+      "bloom_level": "understand",
+      "tier": "B"
+    },
+    {
+      "id": "mlis-data-cybersecurity-v02",
+      "question": "Why is read-back important for critical values?",
+      "answer": "It confirms that the recipient heard and understood the result and reduces communication errors.",
+      "bloom_level": "understand",
+      "tier": "B"
+    },
+    {
+      "id": "mlis-data-cybersecurity-v03",
+      "question": "What must an audit trail capture?",
+      "answer": "Who accessed or changed data, what changed, when and from where, without allowing deletion of the trail.",
+      "bloom_level": "understand",
+      "tier": "B"
+    },
+    {
+      "id": "mlis-data-cybersecurity-v04",
+      "question": "What is the first step after a suspected cyber incident?",
+      "answer": "Follow the incident response plan: isolate affected systems, protect patient care, notify the response team and document actions.",
+      "bloom_level": "understand",
+      "tier": "B"
+    }
+  ],
+  "practicals": [
+    {
+      "id": "mlis-data-cybersecurity-p01",
+      "title": "Design a result-release ruleset",
+      "aim": "Write validation and autoverification rules for a chemistry panel and test them against five scenarios.",
+      "principle": "Explicit rules make release decisions consistent and auditable.",
+      "requirements": "Result scenarios, reference ranges, delta limits, rule template.",
+      "reagents": [],
+      "specimen": "Not applicable",
+      "procedure": [
+        "Choose five analytes and define their ranges and panic limits.",
+        "Add delta-check limits for each analyte.",
+        "Write rules for auto-release, hold and critical notification.",
+        "Test each scenario against the rules.",
+        "Record the expected and actual decision.",
+        "Identify one rule that could cause a false release."
+      ],
+      "observation": "A completed ruleset and a test table.",
+      "calculation": "Not applicable",
+      "reference_range": "Not applicable",
+      "interpretation": "Every critical or inconsistent result should be held for review; normal results may auto-release.",
+      "precautions": "Do not use real patient data; keep the rules specific and documented.",
+      "errors": "Rules that are too broad, missing critical limits and no exception review.",
+      "viva": [
+        "Which rule is most likely to fail at night?",
+        "How would you audit the rules after go-live?"
+      ],
+      "safety_note": "Follow the institutional SOP, wear PPE and report any exposure or incident immediately.",
+      "content_status": "complete"
+    }
+  ],
+  "checklist": [
+    "I can explain data validation and delta checks.",
+    "I can describe critical-value and corrected-report procedures.",
+    "I can outline storage, backup and retention requirements.",
+    "I can identify common cybersecurity threats and controls.",
+    "I can apply privacy and access-control principles."
+  ],
+  "sources": [
+    "CLSI AUTO10. Autoverification of Clinical Laboratory Test Results.",
+    "CLSI GP47. Management of Critical- and Significant-Risk Results.",
+    "ISO 27001. Information security management systems."
+  ],
+  "subject_id": "mlaboratory_informatics"
+}

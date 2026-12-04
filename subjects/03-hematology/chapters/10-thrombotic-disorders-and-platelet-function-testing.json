@@ -1,0 +1,420 @@
+{
+  "id": "mhematology-thrombotic-platelet-function",
+  "slug": "thrombotic-disorders-and-platelet-function-testing",
+  "title": "Thrombotic Disorders and Platelet Function Testing",
+  "subtitle": "When the blood clots too much, and how to measure platelets that do not work",
+  "tier": "B",
+  "scope_label": "expanded",
+  "order": 10,
+  "estimated_minutes": 105,
+  "content_status": "complete",
+  "version": 1,
+  "objectives": [
+    "Describe inherited and acquired thrombophilias.",
+    "Explain the laboratory approach to antiphospholipid syndrome and heparin-induced thrombocytopenia.",
+    "Describe platelet function tests and their clinical uses.",
+    "Interpret thrombophilia and platelet function results in context.",
+    "Outline the principles of anticoagulant monitoring in thrombotic disorders."
+  ],
+  "bloom": {
+    "remember": [
+      "Describe inherited and acquired thrombophilias."
+    ],
+    "understand": [
+      "Explain the laboratory approach to antiphospholipid syndrome and heparin-induced thrombocytopenia."
+    ],
+    "apply": [
+      "Describe platelet function tests and their clinical uses."
+    ],
+    "analyze": [
+      "Interpret thrombophilia and platelet function results in context."
+    ],
+    "evaluate": [
+      "Outline the principles of anticoagulant monitoring in thrombotic disorders."
+    ],
+    "create": []
+  },
+  "topics": [
+    {
+      "id": "mhematology-thrombotic-platelet-function--inherited-thrombophilia",
+      "slug": "inherited-thrombophilia",
+      "title": "Inherited thrombophilia",
+      "tier": "B",
+      "bloom_level": "understand",
+      "summary": "Factor V Leiden, prothrombin mutation, deficiencies and homocysteine.",
+      "video_id": null
+    },
+    {
+      "id": "mhematology-thrombotic-platelet-function--acquired-thrombophilia",
+      "slug": "acquired-thrombophilia",
+      "title": "Acquired thrombophilia",
+      "tier": "B",
+      "bloom_level": "apply",
+      "summary": "Antiphospholipid syndrome, malignancy, pregnancy and HIT.",
+      "video_id": null
+    },
+    {
+      "id": "mhematology-thrombotic-platelet-function--platelet-function-tests",
+      "slug": "platelet-function-tests",
+      "title": "Platelet function tests",
+      "tier": "B",
+      "bloom_level": "apply",
+      "summary": "Aggregometry, PFA-100/200 and thromboelastography.",
+      "video_id": null
+    },
+    {
+      "id": "mhematology-thrombotic-platelet-function--monitoring",
+      "slug": "monitoring",
+      "title": "Monitoring and interpretation",
+      "tier": "B",
+      "bloom_level": "evaluate",
+      "summary": "Anticoagulants, false positives and clinical context.",
+      "video_id": null
+    }
+  ],
+  "sections": {
+    "theory": [
+      {
+        "heading": "Thrombophilia is a tendency, not a diagnosis",
+        "tier": "B",
+        "bloom_level": "understand",
+        "body": "Inherited thrombophilias include factor V Leiden (resistance to activated protein C), the prothrombin G20210A mutation, deficiencies of antithrombin, protein C and protein S, and hyperhomocysteinaemia. They increase the risk of venous thromboembolism, often in combination with acquired risk factors such as surgery, immobility, pregnancy, oral contraceptives or cancer. The absolute risk of a single defect is usually modest, and testing should be selective because a positive result can cause anxiety and may not change management. Testing is most useful in young patients with unprovoked thrombosis, recurrent events, a strong family history or unusual sites. Acute thrombosis, anticoagulation and pregnancy affect many assays, so timing and interpretation matter.",
+        "source": "ISTH guidance on thrombophilia testing; British Society for Haematology."
+      },
+      {
+        "heading": "Acquired thrombophilias are common and important",
+        "tier": "B",
+        "bloom_level": "apply",
+        "body": "Antiphospholipid syndrome (APS) causes arterial or venous thrombosis and pregnancy morbidity in the presence of persistent antiphospholipid antibodies: lupus anticoagulant, anticardiolipin antibodies and anti-beta-2-glycoprotein I antibodies. Tests must be repeated after at least 12 weeks because transient antibodies occur with infection and drugs. Lupus anticoagulant paradoxically prolongs the aPTT in vitro but causes thrombosis in vivo. Heparin-induced thrombocytopenia (HIT) is an immune reaction to heparin-platelet factor 4 complexes that causes a falling platelet count and thrombosis. The 4Ts score guides pretest probability; confirmatory immunoassay and functional assay are used. Management is stopping heparin and starting a non-heparin anticoagulant.",
+        "source": "ISTH guidance on antiphospholipid syndrome and HIT."
+      },
+      {
+        "heading": "Platelet function testing measures what the count cannot",
+        "tier": "B",
+        "bloom_level": "apply",
+        "body": "A normal platelet count does not guarantee normal function. Light transmission aggregometry measures the increase in light transmission as platelets aggregate in response to agonists such as ADP, collagen, arachidonic acid, epinephrine and ristocetin. It is the historical gold standard but is labour-intensive and poorly standardised. The PFA-100/200 closure time measures platelet adhesion and aggregation under high shear in a cartridge; it is a screening test affected by von Willebrand factor, haematocrit and platelet count. Thromboelastography and rotational thromboelastometry assess clot formation, strength and lysis in whole blood, guiding transfusion in surgery and trauma. Each test answers a different question and has different limitations.",
+        "source": "CLSI GP and ISTH platelet function guidance."
+      },
+      {
+        "heading": "Interpret the whole patient, not just the assay",
+        "tier": "B",
+        "bloom_level": "evaluate",
+        "body": "Thrombophilia testing should be performed when the result will change management, not as a routine panel. A positive factor V Leiden in a patient with a provoked event may not alter anticoagulation duration; a negative panel does not prove that a thrombosis is unprovoked. Antiphospholipid antibodies can be transient, and lupus anticoagulant testing is affected by anticoagulants. Platelet function tests can be abnormal in uraemia, myeloproliferative disease, von Willebrand disease and drug exposure. Pre-analytical factors such as tourniquet time, tube type, storage and agonist concentration are critical. The laboratory should report the method, the reference interval and the limitations, and communicate critical results promptly.",
+        "source": "ISTH and CLSI guidance; laboratory quality standards."
+      }
+    ],
+    "definitions": [
+      {
+        "term": "Thrombophilia",
+        "definition": "An inherited or acquired tendency to develop thrombosis."
+      },
+      {
+        "term": "Factor V Leiden",
+        "definition": "A variant of factor V that resists inactivation by activated protein C."
+      },
+      {
+        "term": "Antiphospholipid syndrome",
+        "definition": "A disorder with thrombosis or pregnancy morbidity and persistent antiphospholipid antibodies."
+      },
+      {
+        "term": "Lupus anticoagulant",
+        "definition": "An antibody that prolongs phospholipid-dependent clotting tests but is associated with thrombosis."
+      },
+      {
+        "term": "HIT",
+        "definition": "Heparin-induced thrombocytopenia, an immune reaction causing a falling platelet count and thrombosis."
+      },
+      {
+        "term": "Thromboelastography",
+        "definition": "A whole-blood test that assesses clot formation, strength and lysis over time."
+      }
+    ],
+    "diagrams": [
+      {
+        "title": "Thrombophilia testing pathway",
+        "caption": "Select the patient, choose the tests, avoid confounding and interpret with context.",
+        "steps": [
+          "Assess the clinical indication and family history.",
+          "Check whether the patient is on anticoagulants or pregnant.",
+          "Test for factor V Leiden, prothrombin mutation and deficiencies as indicated.",
+          "Test for antiphospholipid antibodies and repeat after 12 weeks.",
+          "Interpret with the clinical event and risk factors.",
+          "Use the result to inform, not replace, clinical judgement."
+        ],
+        "source": "Original diagram for BMLT Premium Academy."
+      }
+    ],
+    "lab_principle": "A thrombophilia result is a risk factor, not a sentence; the clinical event and context decide what it means.",
+    "reagents": [
+      {
+        "name": "Platelet-poor plasma",
+        "composition": "Citrated plasma for coagulation assays.",
+        "note": "Prepare by double centrifugation and keep cold."
+      },
+      {
+        "name": "Platelet agonists",
+        "composition": "ADP, collagen, arachidonic acid, epinephrine and ristocetin.",
+        "note": "Store and reconstitute according to the manufacturer."
+      }
+    ],
+    "procedure": [
+      "Assess the indication and the timing of testing.",
+      "Collect citrated blood with minimal stasis and correct tube filling.",
+      "Prepare platelet-poor plasma and run the coagulation assays.",
+      "Perform antiphospholipid testing and repeat if positive.",
+      "For platelet function, standardise the sample and agonist concentrations.",
+      "Interpret with the clinical history, drugs and other laboratory findings.",
+      "Report with method, reference interval and limitations."
+    ],
+    "formulas": [
+      {
+        "name": "4Ts score",
+        "expression": "Thrombocytopenia, timing, thrombosis and other causes",
+        "note": "A pretest probability score for HIT."
+      },
+      {
+        "name": "Closure time",
+        "expression": "Time to occlude the aperture in a PFA cartridge",
+        "note": "Prolonged in platelet dysfunction and von Willebrand disease."
+      }
+    ],
+    "reference_ranges": [],
+    "clinical_significance": [
+      "Undiagnosed APS can cause recurrent thrombosis and pregnancy loss.",
+      "HIT can cause life-threatening thrombosis if heparin is continued.",
+      "Platelet function disorders can cause severe bleeding despite a normal count.",
+      "Overdiagnosis of thrombophilia can lead to unnecessary anticoagulation."
+    ],
+    "common_errors": [
+      "Testing thrombophilia during acute thrombosis or anticoagulation without interpretation.",
+      "Diagnosing APS on a single positive antibody test.",
+      "Missing HIT because the platelet count fall is modest.",
+      "Using the PFA-100 as a diagnostic test for a specific platelet disorder.",
+      "Ignoring pre-analytical variables in platelet function testing."
+    ],
+    "quality_control": [
+      "Use validated assays and reference intervals.",
+      "Repeat positive antiphospholipid tests after 12 weeks.",
+      "Participate in external quality assessment for coagulation.",
+      "Standardise platelet function pre-analytical conditions.",
+      "Review HIT and thrombophilia results with clinical teams."
+    ],
+    "revision_notes": [
+      "Factor V Leiden, prothrombin G20210A and deficiencies are inherited thrombophilias.",
+      "APS needs clinical criteria plus persistent antibodies.",
+      "HIT: falling platelets + thrombosis; stop heparin.",
+      "Platelet function tests measure function, not number."
+    ],
+    "case_questions": [
+      "A 30-year-old woman has a provoked deep vein thrombosis after surgery and asks for thrombophilia testing. What do you advise?",
+      "A patient on heparin has a platelet count fall from 250 to 120 × 10⁹/L and a new thrombosis. What is the likely diagnosis and immediate action?"
+    ]
+  },
+  "exam_questions": [
+    {
+      "id": "mhematology-thrombotic-platelet-function-e01",
+      "question": "List four inherited thrombophilias and one limitation of testing.",
+      "marks": 10,
+      "type": "long",
+      "answer": "Factor V Leiden, prothrombin G20210A, antithrombin deficiency and protein C/S deficiency. Testing is limited by acute events, anticoagulation, pregnancy and uncertain clinical utility in many patients.",
+      "bloom_level": "remember",
+      "tier": "B",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mhematology-thrombotic-platelet-function-e02",
+      "question": "Describe the laboratory diagnosis of antiphospholipid syndrome.",
+      "marks": 10,
+      "type": "long",
+      "answer": "Persistent lupus anticoagulant, anticardiolipin or anti-beta-2-glycoprotein I antibodies plus clinical criteria. Repeat after at least 12 weeks and interpret with anticoagulant use.",
+      "bloom_level": "apply",
+      "tier": "B",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mhematology-thrombotic-platelet-function-e03",
+      "question": "Compare light transmission aggregometry and PFA-100.",
+      "marks": 10,
+      "type": "long",
+      "answer": "Aggregometry measures platelet aggregation in response to agonists and is the gold standard but labour-intensive. PFA-100 measures closure time under high shear and is a screening test affected by von Willebrand factor, haematocrit and platelet count.",
+      "bloom_level": "analyze",
+      "tier": "B",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mhematology-thrombotic-platelet-function-e04",
+      "question": "Why is HIT dangerous and how is it managed?",
+      "marks": 5,
+      "type": "short",
+      "answer": "It causes a falling platelet count and thrombosis; continuing heparin can be catastrophic. Stop heparin and start a non-heparin anticoagulant while confirming the diagnosis.",
+      "bloom_level": "evaluate",
+      "tier": "B",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "mhematology-thrombotic-platelet-function-q01",
+      "stem": "Which inherited thrombophilia is caused by resistance to activated protein C?",
+      "options": [
+        "Prothrombin G20210A",
+        "Factor V Leiden",
+        "Antithrombin deficiency",
+        "Protein S deficiency"
+      ],
+      "correct_index": 1,
+      "explanation": "Factor V Leiden resists inactivation by activated protein C.",
+      "bloom_level": "remember",
+      "tier": "B",
+      "difficulty": "medium",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mhematology-thrombotic-platelet-function-q02",
+      "stem": "Antiphospholipid antibodies should be repeated after at least:",
+      "options": [
+        "1 week",
+        "4 weeks",
+        "12 weeks",
+        "1 year"
+      ],
+      "correct_index": 2,
+      "explanation": "Persistence is required for the diagnosis; repeat after at least 12 weeks.",
+      "bloom_level": "remember",
+      "tier": "B",
+      "difficulty": "medium",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mhematology-thrombotic-platelet-function-q03",
+      "stem": "HIT is caused by antibodies against:",
+      "options": [
+        "Heparin alone",
+        "Heparin-platelet factor 4 complexes",
+        "Platelet glycoprotein IIb/IIIa",
+        "Von Willebrand factor"
+      ],
+      "correct_index": 1,
+      "explanation": "The immune complex activates platelets and causes thrombosis.",
+      "bloom_level": "understand",
+      "tier": "B",
+      "difficulty": "medium",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mhematology-thrombotic-platelet-function-q04",
+      "stem": "PFA-100 measures:",
+      "options": [
+        "Platelet count",
+        "Closure time under high shear",
+        "Clot lysis",
+        "Factor VIII activity"
+      ],
+      "correct_index": 1,
+      "explanation": "The cartridge measures the time to occlude an aperture.",
+      "bloom_level": "remember",
+      "tier": "B",
+      "difficulty": "medium",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mhematology-thrombotic-platelet-function-q05",
+      "stem": "Which test assesses whole-blood clot strength and lysis?",
+      "options": [
+        "Aggregometry",
+        "Thromboelastography",
+        "PT",
+        "aPTT"
+      ],
+      "correct_index": 1,
+      "explanation": "TEG/ROTEM provides a global picture of clot formation and lysis.",
+      "bloom_level": "understand",
+      "tier": "B",
+      "difficulty": "medium",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    }
+  ],
+  "viva": [
+    {
+      "id": "mhematology-thrombotic-platelet-function-v01",
+      "question": "Why is thrombophilia testing not routine after every thrombosis?",
+      "answer": "The result often does not change management, and false positives or anxiety can cause harm. It should be selective and clinically justified.",
+      "bloom_level": "understand",
+      "tier": "B"
+    },
+    {
+      "id": "mhematology-thrombotic-platelet-function-v02",
+      "question": "Why does lupus anticoagulant prolong the aPTT but cause thrombosis?",
+      "answer": "It interferes with phospholipid-dependent clotting in vitro, but in vivo it activates platelets and endothelium and promotes thrombosis.",
+      "bloom_level": "understand",
+      "tier": "B"
+    },
+    {
+      "id": "mhematology-thrombotic-platelet-function-v03",
+      "question": "What is the 4Ts score?",
+      "answer": "A pretest probability score for HIT based on thrombocytopenia, timing, thrombosis and other causes.",
+      "bloom_level": "understand",
+      "tier": "B"
+    },
+    {
+      "id": "mhematology-thrombotic-platelet-function-v04",
+      "question": "Why is a normal platelet count not enough?",
+      "answer": "Platelets can be present but functionally defective, as in Glanzmann thrombasthenia or drug-induced dysfunction.",
+      "bloom_level": "understand",
+      "tier": "B"
+    }
+  ],
+  "practicals": [
+    {
+      "id": "mhematology-thrombotic-platelet-function-p01",
+      "title": "Interpret thrombophilia and platelet function results",
+      "aim": "Assess a case with recurrent thrombosis and a prolonged bleeding time, and recommend further testing.",
+      "principle": "Combining clinical history, coagulation and platelet function tests narrows the diagnosis.",
+      "requirements": "Case history, PT/aPTT, mixing study, antiphospholipid results, aggregometry, worksheet.",
+      "reagents": [],
+      "specimen": "Not applicable",
+      "procedure": [
+        "Review the clinical event and risk factors.",
+        "Check the PT, aPTT and mixing study.",
+        "Review antiphospholipid antibody results.",
+        "Interpret the aggregometry pattern.",
+        "Consider acquired and inherited causes.",
+        "Recommend confirmatory testing and management."
+      ],
+      "observation": "A completed interpretation with a differential diagnosis.",
+      "calculation": "Not applicable",
+      "reference_range": "Not applicable",
+      "interpretation": "The final interpretation should distinguish a thrombotic tendency from a platelet function defect and identify the next test.",
+      "precautions": "Use de-identified data and follow the local coagulation protocol.",
+      "errors": "Overdiagnosing APS on one test and ignoring drug effects.",
+      "viva": [
+        "Which diagnosis is most likely?",
+        "What would you test next?"
+      ],
+      "safety_note": "Follow the institutional SOP, wear PPE and report any exposure or incident immediately.",
+      "content_status": "complete"
+    }
+  ],
+  "checklist": [
+    "I can describe inherited and acquired thrombophilias.",
+    "I can explain the laboratory approach to APS and HIT.",
+    "I can describe platelet function tests.",
+    "I can interpret results with pre-analytical and clinical context.",
+    "I can outline anticoagulant monitoring principles."
+  ],
+  "sources": [
+    "ISTH guidance on thrombophilia testing and antiphospholipid syndrome.",
+    "British Society for Haematology guidelines.",
+    "CLSI platelet function testing guidance."
+  ],
+  "subject_id": "mhematology"
+}

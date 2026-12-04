@@ -1,0 +1,435 @@
+{
+  "id": "mbasictech-spectrophotometry-chromatography",
+  "slug": "spectrophotometry-and-chromatography",
+  "title": "Spectrophotometry and Chromatography",
+  "subtitle": "Measuring light absorption and separating mixtures by how they travel",
+  "tier": "A",
+  "scope_label": "expanded",
+  "order": 2,
+  "estimated_minutes": 110,
+  "content_status": "complete",
+  "version": 1,
+  "objectives": [
+    "State the Beer-Lambert law and its limitations.",
+    "Describe the components and use of a UV-visible spectrophotometer.",
+    "Compare atomic absorption, emission and flame photometry.",
+    "Explain the principles of thin-layer, gas and high-performance liquid chromatography.",
+    "Interpret a calibration curve and a chromatogram."
+  ],
+  "bloom": {
+    "remember": [
+      "State the Beer-Lambert law and its limitations."
+    ],
+    "understand": [
+      "Describe the components and use of a UV-visible spectrophotometer."
+    ],
+    "apply": [
+      "Compare atomic absorption, emission and flame photometry."
+    ],
+    "analyze": [
+      "Explain the principles of thin-layer, gas and high-performance liquid chromatography."
+    ],
+    "evaluate": [
+      "Interpret a calibration curve and a chromatogram."
+    ],
+    "create": []
+  },
+  "topics": [
+    {
+      "id": "mbasictech-spectrophotometry-chromatography--beer-lambert",
+      "slug": "beer-lambert",
+      "title": "Beer-Lambert law",
+      "tier": "A",
+      "bloom_level": "apply",
+      "summary": "Absorbance, concentration, path length and molar absorptivity.",
+      "video_id": null
+    },
+    {
+      "id": "mbasictech-spectrophotometry-chromatography--spectrophotometry",
+      "slug": "spectrophotometry",
+      "title": "Spectrophotometry",
+      "tier": "A",
+      "bloom_level": "understand",
+      "summary": "Light sources, monochromators, cuvettes and detectors.",
+      "video_id": null
+    },
+    {
+      "id": "mbasictech-spectrophotometry-chromatography--atomic-methods",
+      "slug": "atomic-methods",
+      "title": "Atomic absorption and emission",
+      "tier": "A",
+      "bloom_level": "understand",
+      "summary": "Measuring elements by their absorption or emission of light.",
+      "video_id": null
+    },
+    {
+      "id": "mbasictech-spectrophotometry-chromatography--chromatography",
+      "slug": "chromatography",
+      "title": "Chromatography",
+      "tier": "A",
+      "bloom_level": "understand",
+      "summary": "TLC, GC and HPLC and the meaning of a chromatogram.",
+      "video_id": null
+    }
+  ],
+  "sections": {
+    "theory": [
+      {
+        "heading": "Absorbance is proportional to concentration, within limits",
+        "tier": "A",
+        "bloom_level": "apply",
+        "body": "The Beer-Lambert law states that absorbance is proportional to the concentration of the absorbing species and the path length: A = ε × c × l, where ε is the molar absorptivity. A spectrophotometer measures the light transmitted through a sample relative to a blank and converts it to absorbance. The relationship is linear only over a limited range. At high absorbance, stray light and incomplete monochromacy cause negative deviation; at very low concentrations, noise dominates. The blank must match the sample matrix, and the cuvette must be clean, scratch-free and correctly oriented. A calibration curve should be prepared with at least five standards across the clinical range, and the correlation alone does not prove linearity; inspect the residuals and the recovery.",
+        "source": "Beer A. Determination of the absorption of red light in coloured liquids. Annalen der Physik 1852; CLSI EP06."
+      },
+      {
+        "heading": "Inside the spectrophotometer",
+        "tier": "A",
+        "bloom_level": "understand",
+        "body": "A UV-visible spectrophotometer contains a light source, a monochromator, a sample compartment, a detector and a readout. Deuterium lamps cover the UV range and tungsten-halogen lamps cover the visible range. The monochromator selects a narrow band of wavelengths; the slit width affects both light intensity and spectral resolution. Cuvettes must be transparent at the working wavelength: quartz for UV, glass or polystyrene for visible light. The detector converts light intensity into an electrical signal. Before use, the instrument should warm up, be zeroed against a blank and have its wavelength accuracy and photometric accuracy checked. A dirty cuvette, bubbles, fingerprints or a mismatched blank can produce a large error that looks like a real result.",
+        "source": "ISO 15189; manufacturer instrument manuals."
+      },
+      {
+        "heading": "Atoms also absorb and emit light",
+        "tier": "A",
+        "bloom_level": "understand",
+        "body": "Atomic absorption spectroscopy (AAS) measures the absorption of light by ground-state atoms produced in a flame or graphite furnace. It is highly specific for an element and is used for calcium, magnesium, lead, copper and other trace metals. Flame emission photometry measures light emitted by excited atoms; it is widely used for sodium and potassium because those elements emit strongly in a flame. Inductively coupled plasma mass spectrometry (ICP-MS) offers multi-element analysis at very low concentrations. Matrix effects, ionisation interference and spectral overlap must be controlled with appropriate standards and modifiers. For all atomic methods, contamination from collection tubes, anticoagulants and water is a major source of error.",
+        "source": "Burtis CA, Bruns DE. Tietz Fundamentals of Clinical Chemistry and Molecular Diagnostics."
+      },
+      {
+        "heading": "Chromatography separates before detection",
+        "tier": "A",
+        "bloom_level": "understand",
+        "body": "Chromatography distributes components between a stationary phase and a mobile phase. Thin-layer chromatography (TLC) uses a coated plate and a solvent front; it is simple and useful for screening. Gas chromatography (GC) vaporises the sample and carries it through a column with an inert gas; it is suited to volatile compounds such as drugs, alcohols and fatty acids. High-performance liquid chromatography (HPLC) pumps a liquid mobile phase through a packed column under pressure; it is widely used for therapeutic drug monitoring, vitamins, hormones and haemoglobin variants. A chromatogram plots detector response against time. Retention time, peak area, peak shape and resolution identify and quantify components. Carry-over, column degradation and sample preparation are common sources of error.",
+        "source": "CLSI and clinical chromatography guidance."
+      }
+    ],
+    "definitions": [
+      {
+        "term": "Absorbance",
+        "definition": "The logarithm of the ratio of incident to transmitted light intensity."
+      },
+      {
+        "term": "Molar absorptivity",
+        "definition": "A constant describing how strongly a substance absorbs light at a given wavelength."
+      },
+      {
+        "term": "Blank",
+        "definition": "A solution containing everything except the analyte, used to zero the instrument."
+      },
+      {
+        "term": "Stationary phase",
+        "definition": "The solid or liquid phase that retards components in chromatography."
+      },
+      {
+        "term": "Retention time",
+        "definition": "The time between injection and detection of a component in a chromatogram."
+      },
+      {
+        "term": "Carry-over",
+        "definition": "Contamination of one sample by material from a previous sample."
+      }
+    ],
+    "diagrams": [
+      {
+        "title": "Spectrophotometer and chromatograph",
+        "caption": "Both instruments convert a physical property into a signal, but chromatography adds a separation step.",
+        "steps": [
+          "Light source emits a broad spectrum.",
+          "Monochromator selects the wavelength.",
+          "Sample absorbs light; detector measures transmitted intensity.",
+          "Absorbance is calculated and compared with a calibration curve.",
+          "In chromatography, the sample is injected onto a column.",
+          "Components separate by differential affinity and are detected over time."
+        ],
+        "source": "Original diagram for BMLT Premium Academy."
+      }
+    ],
+    "lab_principle": "An absorbance or a peak is only as good as the blank, the calibration and the separation that produced it.",
+    "reagents": [
+      {
+        "name": "Standard solutions",
+        "composition": "Analyte of known concentration in a matching matrix.",
+        "note": "Prepare fresh, store correctly and use at least five concentrations."
+      },
+      {
+        "name": "Mobile phase",
+        "composition": "HPLC-grade solvent mixture, filtered and degassed.",
+        "note": "Use only HPLC-grade solvents and filter to protect the column."
+      },
+      {
+        "name": "Cuvette cleaning solution",
+        "composition": "Lens-safe detergent or ethanol.",
+        "note": "Rinse with distilled water and dry before use."
+      }
+    ],
+    "procedure": [
+      "Switch on the instrument and allow it to warm up and stabilise.",
+      "Select the wavelength and zero the instrument with a matched blank.",
+      "Prepare standards and samples in the same matrix.",
+      "Measure absorbance or inject the sample onto the column.",
+      "Construct a calibration curve and check linearity and residuals.",
+      "Calculate the concentration and check against QC material.",
+      "Clean the cuvettes or flush the column and record the run."
+    ],
+    "formulas": [
+      {
+        "name": "Beer-Lambert",
+        "expression": "A = ε × c × l",
+        "note": "Absorbance is dimensionless; c is concentration and l is path length."
+      },
+      {
+        "name": "Concentration from absorbance",
+        "expression": "c = A ÷ (ε × l)",
+        "note": "Use the slope of the calibration curve in practice."
+      },
+      {
+        "name": "Retention factor",
+        "expression": "Rf = distance travelled by solute ÷ distance travelled by solvent",
+        "note": "Used in TLC."
+      },
+      {
+        "name": "Resolution",
+        "expression": "Rs = 2(t2 − t1) ÷ (w1 + w2)",
+        "note": "A resolution of at least 1.5 is usually desired."
+      }
+    ],
+    "reference_ranges": [],
+    "clinical_significance": [
+      "A non-linear calibration curve causes systematic error at high concentrations.",
+      "A contaminated cuvette can falsely raise absorbance and mimic disease.",
+      "HPLC carry-over can falsely elevate a drug level in the next patient.",
+      "A shifted retention time may indicate column degradation or a wrong mobile phase."
+    ],
+    "common_errors": [
+      "Using a blank that does not match the sample matrix.",
+      "Reading outside the linear range of the assay.",
+      "Using a glass cuvette for UV measurements.",
+      "Injecting unfiltered or degassed-incompletely mobile phase.",
+      "Identifying a peak by retention time alone without a standard or detector confirmation."
+    ],
+    "quality_control": [
+      "Calibrate with at least five standards and verify with independent QC.",
+      "Check wavelength and photometric accuracy at defined intervals.",
+      "Inspect cuvettes for scratches, bubbles and fingerprints.",
+      "Run a blank and a carry-over check with each batch.",
+      "Record column lot, mobile phase lot and system suitability results."
+    ],
+    "revision_notes": [
+      "A = εcl; linearity is limited at high absorbance.",
+      "Quartz cuvettes for UV; glass for visible.",
+      "AAS measures absorption by atoms; flame photometry measures emission.",
+      "Chromatography separates by differential affinity; retention time is not identity by itself."
+    ],
+    "case_questions": [
+      "A glucose calibration curve is linear to 15 mmol/L, but patient samples above 20 mmol/L read falsely low. What is the likely cause and what will you do?",
+      "An HPLC peak for a drug appears 0.3 minutes earlier than usual. List three possible causes."
+    ]
+  },
+  "exam_questions": [
+    {
+      "id": "mbasictech-spectrophotometry-chromatography-e01",
+      "question": "State the Beer-Lambert law and explain two reasons it may fail.",
+      "marks": 10,
+      "type": "long",
+      "answer": "A = εcl. It may fail at high absorbance because of stray light and polychromatic radiation, and at low concentrations because of noise. Matrix effects and incorrect blanks also cause deviation.",
+      "bloom_level": "apply",
+      "tier": "A",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mbasictech-spectrophotometry-chromatography-e02",
+      "question": "Compare atomic absorption and flame emission photometry.",
+      "marks": 10,
+      "type": "long",
+      "answer": "AAS measures absorption by ground-state atoms, usually in a flame or furnace; it is element-specific and sensitive. Flame emission measures light emitted by excited atoms and is commonly used for sodium and potassium. Both require careful standardisation and contamination control.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mbasictech-spectrophotometry-chromatography-e03",
+      "question": "Explain the difference between GC and HPLC.",
+      "marks": 10,
+      "type": "long",
+      "answer": "GC uses a gas mobile phase and a heated column, suitable for volatile and thermally stable compounds. HPLC uses a liquid mobile phase pumped through a column, suitable for non-volatile and thermally labile compounds. Detection and sample preparation differ accordingly.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mbasictech-spectrophotometry-chromatography-e04",
+      "question": "What is carry-over and how do you detect it?",
+      "marks": 5,
+      "type": "short",
+      "answer": "Carry-over is contamination of a sample by residue from a previous sample. It is detected by injecting a blank after a high-concentration sample and measuring the residual signal; it should be below the validated limit.",
+      "bloom_level": "evaluate",
+      "tier": "A",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "mbasictech-spectrophotometry-chromatography-q01",
+      "stem": "Absorbance is directly proportional to:",
+      "options": [
+        "Path length and concentration",
+        "Wavelength only",
+        "Temperature only",
+        "Cuvette width only"
+      ],
+      "correct_index": 0,
+      "explanation": "A = εcl; both path length and concentration affect absorbance.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "medium",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mbasictech-spectrophotometry-chromatography-q02",
+      "stem": "Which cuvette is suitable for UV measurements?",
+      "options": [
+        "Glass",
+        "Quartz",
+        "Polystyrene",
+        "Any plastic"
+      ],
+      "correct_index": 1,
+      "explanation": "Quartz transmits UV light; ordinary glass and plastic absorb it.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "medium",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mbasictech-spectrophotometry-chromatography-q03",
+      "stem": "Flame photometry is commonly used to measure:",
+      "options": [
+        "Sodium and potassium",
+        "Glucose",
+        "Creatinine",
+        "Haemoglobin"
+      ],
+      "correct_index": 0,
+      "explanation": "Sodium and potassium emit strongly in a flame and are measured by emission photometry.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "medium",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mbasictech-spectrophotometry-chromatography-q04",
+      "stem": "In HPLC, retention time is:",
+      "options": [
+        "The time from injection to detection",
+        "The column length",
+        "The flow rate",
+        "The peak height"
+      ],
+      "correct_index": 0,
+      "explanation": "Retention time is the elapsed time between injection and detection of a component.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "medium",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mbasictech-spectrophotometry-chromatography-q05",
+      "stem": "A calibration curve bends at high concentration. This is most likely due to:",
+      "options": [
+        "Too few samples",
+        "Stray light or detector saturation",
+        "A dirty cuvette only",
+        "Wrong units"
+      ],
+      "correct_index": 1,
+      "explanation": "Non-linearity at high absorbance commonly reflects stray light or detector saturation.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "difficulty": "medium",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    }
+  ],
+  "viva": [
+    {
+      "id": "mbasictech-spectrophotometry-chromatography-v01",
+      "question": "Why is a blank needed?",
+      "answer": "It compensates for absorbance from the solvent, reagents and cuvette so the reading reflects the analyte.",
+      "bloom_level": "understand",
+      "tier": "B"
+    },
+    {
+      "id": "mbasictech-spectrophotometry-chromatography-v02",
+      "question": "Why must standards and samples be in a similar matrix?",
+      "answer": "Matrix components can affect absorbance, ionisation or extraction, so matching the matrix reduces bias.",
+      "bloom_level": "understand",
+      "tier": "B"
+    },
+    {
+      "id": "mbasictech-spectrophotometry-chromatography-v03",
+      "question": "What does a tailing peak suggest in HPLC?",
+      "answer": "It may indicate column degradation, secondary interactions, extra-column volume or a poorly chosen mobile phase.",
+      "bloom_level": "understand",
+      "tier": "B"
+    },
+    {
+      "id": "mbasictech-spectrophotometry-chromatography-v04",
+      "question": "How would you confirm a chromatographic peak?",
+      "answer": "Compare retention time with a certified standard, check the UV spectrum or use a mass spectrometer detector.",
+      "bloom_level": "understand",
+      "tier": "B"
+    }
+  ],
+  "practicals": [
+    {
+      "id": "mbasictech-spectrophotometry-chromatography-p01",
+      "title": "Construct a Beer-Lambert calibration curve",
+      "aim": "Prepare a dilution series of a coloured standard and plot absorbance against concentration.",
+      "principle": "Absorbance is proportional to concentration within the linear range.",
+      "requirements": "Spectrophotometer, cuvettes, standard solution, pipettes, tubes, graph paper or spreadsheet.",
+      "reagents": [],
+      "specimen": "Not applicable",
+      "procedure": [
+        "Prepare five standards across the expected range.",
+        "Zero the instrument with a blank at the chosen wavelength.",
+        "Measure each standard in a clean cuvette.",
+        "Plot absorbance on the y-axis against concentration on the x-axis.",
+        "Fit a line and inspect the residuals.",
+        "Measure an unknown and calculate its concentration from the line."
+      ],
+      "observation": "A linear calibration curve with a correlation coefficient close to 1.0.",
+      "calculation": "Not applicable",
+      "reference_range": "Not applicable",
+      "interpretation": "The unknown concentration is calculated from the regression equation; the result must lie within the calibrated range.",
+      "precautions": "Use matched cuvettes, avoid bubbles and do not read above the linear range.",
+      "errors": "Fingerprints on the cuvette, using the wrong blank, and extrapolating beyond the standards.",
+      "viva": [
+        "Why is correlation not enough to prove linearity?",
+        "What would you do if a sample reads above the top standard?"
+      ],
+      "safety_note": "Follow the institutional SOP, wear PPE and report any exposure or incident immediately.",
+      "content_status": "complete"
+    }
+  ],
+  "checklist": [
+    "I can state and apply the Beer-Lambert law.",
+    "I can describe the components of a spectrophotometer.",
+    "I can compare AAS, flame emission and ICP-MS.",
+    "I can explain TLC, GC and HPLC.",
+    "I can interpret a calibration curve and a chromatogram."
+  ],
+  "sources": [
+    "CLSI EP06. Evaluation of Linearity of Quantitative Measurement Procedures.",
+    "Burtis CA, Bruns DE. Tietz Fundamentals of Clinical Chemistry and Molecular Diagnostics.",
+    "Beer A. Determination of the absorption of red light in coloured liquids. Annalen der Physik 1852."
+  ],
+  "subject_id": "mbasic_laboratory_techniques"
+}
