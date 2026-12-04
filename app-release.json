@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "versionCode": 7,
-  "versionName": "2.4.1",
-  "apkUrl": "https://github.com/Sagar-9614/bmlt-premium-academy-content/releases/download/v2.4.1/bmlt-premium-academy-2.4.1.apk",
-  "sha256": "7f0915d05b79f2766a4e040a89dc60a4a652c229934fda730ef7299b68b160e4",
-  "sizeBytes": 22062493,
-  "publishedAt": "2026-12-03T13:04:25Z",
-  "notes": "Student app 2.4.1 (versionCode 7).\n\nWhat's new\n- Google sign-in failures are now explained correctly. When \"Continue with Google\" cannot start, the app says whether the phone has no Google account or this build's signing fingerprint is not registered in Firebase, opens Android's account settings in one tap, and shows the exact SHA-1 with a Copy button so the owner can register it.\n- Email and password sign-in is unchanged and works without a Google account.\n- In-app updates, offline content and everything else are unchanged: all 12 subjects, 83 chapters and 170 videos remain available offline, and the bundled curriculum is the permanent fallback.\n\nInstall\n- Upgrades 2.4.0 and 2.3.0 in place (same signing certificate).\n- Users on 2.4.0 or newer can also install this release from the in-app update card.\n- Android may ask once to allow installs from BMLT Premium Academy.\n- The owner admin APK is not part of this release and is never published here.\n\nSHA-256\n7f0915d05b79f2766a4e040a89dc60a4a652c229934fda730ef7299b68b160e4"
+  "versionCode": 8,
+  "versionName": "2.4.2",
+  "apkUrl": "https://github.com/Sagar-9614/bmlt-premium-academy-content/releases/download/v2.4.2/bmlt-premium-academy-2.4.2.apk",
+  "sha256": "9002eac2228d52eeb3e1bb2df3d9e8c8e853ed2ca322e0386d4de78a66d0f357",
+  "sizeBytes": 22158357,
+  "publishedAt": "2026-12-04T05:07:16Z",
+  "notes": "BMLT Premium Academy 2.4.2 (versionCode 8)\n==========================================\n\nThis build bakes content version 2026.12.10 into the APK, so a fresh install\nworks fully offline with the newest pack. The previous APK already receives the\nsame content automatically on launch.\n\nWHAT CHANGED\n- Curriculum source is now split into one folder per subject and one file per\n  chapter (83 chapter files). Editing one lesson on GitHub updates every\n  installed app without a new APK.\n- The owner admin app can open the full JSON of the selected chapter and edit\n  any field (sections, MCQs, exam questions, viva, practicals, checklist,\n  sources) without touching the whole 1.4 MB curriculum.\n- Version history / restore is available in the admin app.\n- Both APKs now use a fixed project signing key, so future builds install\n  directly over this one.\n\nNOTHING WAS REMOVED\n- 12 subjects, 83 chapters, 170 verified videos, 136 MCQs, 105 exam questions,\n  180 viva questions and 3 mock exam blueprints.\n- Notes, bookmarks, flashcards, progress and exam history are kept.\n\nHOW TO UPDATE\nOpen the app -> Home or Settings -> App updates -> Update.\nThe APK is checked against its published SHA-256 before Android's installer\nopens.\n\nSHA-256 is listed in SHA256SUMS.txt and in the GitHub release."
 }
