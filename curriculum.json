@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "content_version": "2026.12.10",
+  "content_version": "2026.12.11",
   "published_at": "2026-12-04",
   "default_language": "English",
   "medical_disclaimer": "Educational content only. Reference ranges vary by laboratory, method, age, sex and population. Practical procedures must be performed under supervision and according to the institution's SOPs.",
@@ -135,6 +135,17 @@
       "icon": "instrument",
       "module_number": 12,
       "order": 12,
+      "content_status": "expanded"
+    },
+    {
+      "id": "mintroduction_mls",
+      "slug": "introduction-medical-laboratory-science",
+      "title": "Introduction to Medical Laboratory Science",
+      "subtitle": "The laboratory's place in care, safety and the specimen journey",
+      "color_hex": "#0F766E",
+      "icon": "microscope",
+      "module_number": 13,
+      "order": 13,
       "content_status": "expanded"
     }
   ],
@@ -21263,6 +21274,1317 @@
         "World Health Organization. Point-of-Care Testing: Landscape and Guidance."
       ],
       "subject_id": "madvanced_instrumentation"
+    },
+    {
+      "id": "mintro-what-is-mls",
+      "slug": "what-is-medical-laboratory-science",
+      "title": "What is Medical Laboratory Science?",
+      "subtitle": "The discipline, the people and the test journey from request to report",
+      "tier": "A",
+      "scope_label": "expanded",
+      "order": 1,
+      "estimated_minutes": 90,
+      "content_status": "complete",
+      "version": 1,
+      "objectives": [
+        "Define medical laboratory science and describe its role in diagnosis, treatment and prevention.",
+        "Distinguish clinical pathology from anatomic pathology and name the major laboratory disciplines.",
+        "Describe the pre-analytical, analytical and post-analytical phases of a laboratory test.",
+        "Explain the professional and ethical responsibilities of a laboratory professional.",
+        "Recognise the quality systems and accreditation standards that govern a modern laboratory."
+      ],
+      "bloom": {
+        "remember": [
+          "Define medical laboratory science and describe its role in diagnosis, treatment and prevention."
+        ],
+        "understand": [
+          "Distinguish clinical pathology from anatomic pathology and name the major laboratory disciplines."
+        ],
+        "apply": [
+          "Describe the pre-analytical, analytical and post-analytical phases of a laboratory test."
+        ],
+        "analyze": [
+          "Explain the professional and ethical responsibilities of a laboratory professional."
+        ],
+        "evaluate": [
+          "Recognise the quality systems and accreditation standards that govern a modern laboratory."
+        ],
+        "create": []
+      },
+      "topics": [
+        {
+          "id": "mintro-what-is-mls--the-laboratory-in-healthcare",
+          "slug": "the-laboratory-in-healthcare",
+          "title": "The laboratory in healthcare",
+          "tier": "A",
+          "bloom_level": "remember",
+          "summary": "How laboratory results influence clinical decisions and public health.",
+          "video_id": null
+        },
+        {
+          "id": "mintro-what-is-mls--disciplines-and-careers",
+          "slug": "disciplines-and-careers",
+          "title": "Disciplines and careers",
+          "tier": "A",
+          "bloom_level": "understand",
+          "summary": "Clinical chemistry, haematology, microbiology, immunology, transfusion, molecular and more.",
+          "video_id": null
+        },
+        {
+          "id": "mintro-what-is-mls--the-test-journey",
+          "slug": "the-test-journey",
+          "title": "The test journey",
+          "tier": "A",
+          "bloom_level": "understand",
+          "summary": "Pre-analytical, analytical and post-analytical phases and where errors occur.",
+          "video_id": null
+        },
+        {
+          "id": "mintro-what-is-mls--professionalism-and-ethics",
+          "slug": "professionalism-and-ethics",
+          "title": "Professionalism and ethics",
+          "tier": "A",
+          "bloom_level": "apply",
+          "summary": "Confidentiality, competence, consent and honest reporting.",
+          "video_id": null
+        },
+        {
+          "id": "mintro-what-is-mls--quality-and-accreditation",
+          "slug": "quality-and-accreditation",
+          "title": "Quality and accreditation",
+          "tier": "A",
+          "bloom_level": "evaluate",
+          "summary": "ISO 15189, external quality assessment and continuous improvement.",
+          "video_id": null
+        }
+      ],
+      "sections": {
+        "theory": [
+          {
+            "heading": "Why the laboratory matters",
+            "tier": "A",
+            "bloom_level": "understand",
+            "body": "Modern clinical decisions depend on laboratory information. A complete blood count can reveal anaemia or infection, a troponin result can confirm myocardial injury, and a culture can identify the organism that guides antibiotic choice. Laboratory professionals produce this information by analysing blood, urine, tissue, stool, sputum and other specimens. The work is not limited to running instruments: it includes selecting the right test, protecting specimen integrity, recognising implausible results, interpreting findings with clinical context and communicating critical values quickly. Public health laboratories extend the same skills to outbreak investigation, screening programmes and environmental monitoring. Approximately two-thirds to three-quarters of clinical decisions are influenced by laboratory data, so a small technical error can affect a large number of patients.",
+            "source": "World Health Organization. Laboratory quality management system handbook."
+          },
+          {
+            "heading": "Clinical and anatomic pathology",
+            "tier": "A",
+            "bloom_level": "understand",
+            "body": "Laboratory medicine is usually divided into clinical pathology (laboratory medicine) and anatomic pathology. Clinical pathology examines fluids and cells for biochemical, haematological, immunological and microbiological information. Anatomic pathology examines tissues and cells for structural disease, including histopathology, cytology and autopsy. Both depend on the same quality cycle: a valid request, a correctly collected and identified specimen, an appropriate analytical method, careful review and a clear report. Many hospitals organise the laboratory into sections such as clinical chemistry, haematology, blood transfusion, microbiology, immunology and molecular diagnostics. The boundaries overlap, and a patient may need results from several sections before a diagnosis is complete.",
+            "source": "Burtis CA, Bruns DE. Tietz Fundamentals of Clinical Chemistry and Molecular Diagnostics."
+          },
+          {
+            "heading": "The three phases of a test",
+            "tier": "A",
+            "bloom_level": "apply",
+            "body": "Every result passes through three phases. Pre-analytical activities happen before measurement: patient preparation, request entry, specimen collection, labelling, transport and storage. Analytical activities are the measurement itself, including calibration, quality control and instrument maintenance. Post-analytical activities include result verification, interpretation, reporting, critical-value notification and record retention. Most laboratory errors occur before the sample reaches the analyser, which is why patient identification and collection technique deserve as much attention as the instrument. A result is only as trustworthy as the weakest step in this chain.",
+            "source": "Clinical and Laboratory Standards Institute. Quality management system guidance."
+          },
+          {
+            "heading": "Professional identity and ethics",
+            "tier": "A",
+            "bloom_level": "evaluate",
+            "body": "A laboratory professional combines technical skill with judgement and integrity. Competence includes safe practice, accurate documentation, recognition of limitations and willingness to ask for help. Ethical duties include protecting confidentiality, using specimens only for the intended purpose, obtaining consent where required, avoiding conflicts of interest and reporting results honestly, even when they are unexpected. Fabricating or altering a result is never acceptable. When a mistake occurs, the priority is patient safety: report it through the incident system, notify the responsible clinician when necessary and participate in the investigation without blaming individuals.",
+            "source": "International Federation of Biomedical Laboratory Science. Code of ethics."
+          }
+        ],
+        "definitions": [
+          {
+            "term": "Medical laboratory science",
+            "definition": "The health profession concerned with the collection, processing, analysis and interpretation of biological specimens to support diagnosis, treatment, monitoring and prevention of disease."
+          },
+          {
+            "term": "Clinical pathology",
+            "definition": "The branch of laboratory medicine that examines body fluids and cells using chemistry, haematology, microbiology, immunology and molecular methods."
+          },
+          {
+            "term": "Anatomic pathology",
+            "definition": "The branch that examines the structure of tissues and cells, including histopathology, cytology and autopsy."
+          },
+          {
+            "term": "Pre-analytical phase",
+            "definition": "All steps before measurement, such as patient preparation, collection, labelling, transport and storage."
+          },
+          {
+            "term": "Critical value",
+            "definition": "A result that may indicate an immediate threat to life and requires prompt notification of the responsible clinician."
+          },
+          {
+            "term": "External quality assessment",
+            "definition": "A programme in which an external body sends unknown samples and compares a laboratory's results with peer laboratories."
+          }
+        ],
+        "diagrams": [
+          {
+            "title": "The laboratory test cycle",
+            "caption": "A result moves through three phases; most preventable errors occur in the first.",
+            "steps": [
+              "Clinician requests the correct test and the laboratory verifies the request.",
+              "Patient is prepared, identified and sampled using the approved technique.",
+              "Specimen is labelled at the bedside, transported and accessioned.",
+              "Analyser or manual method measures the analyte with calibrated quality control.",
+              "Scientist verifies the result, compares it with previous results and authorises the report.",
+              "Critical results are phoned to the clinical team and the action is documented."
+            ],
+            "source": "Original diagram for BMLT Premium Academy."
+          }
+        ],
+        "lab_principle": "A laboratory result is a chain of custody from the patient to the report. Each handover must preserve identity, integrity and traceability.",
+        "reagents": [
+          {
+            "name": "Not applicable",
+            "composition": "This chapter is conceptual.",
+            "note": "Reagents are introduced in the analytical chapters."
+          }
+        ],
+        "procedure": [
+          "Receive a test request and confirm that the patient identifiers and clinical details are complete.",
+          "Check preparation requirements, contraindications and any special collection instructions.",
+          "Collect the specimen using the approved device and technique for that test.",
+          "Label the specimen in the presence of the patient and record the collection time.",
+          "Transport the specimen under the specified conditions and accession it into the laboratory information system.",
+          "Perform the analysis with documented quality control and review the result before release.",
+          "Report the result, notify critical values and retain the records according to policy."
+        ],
+        "formulas": [
+          {
+            "name": "Turnaround time (TAT)",
+            "expression": "TAT = report time − collection time",
+            "note": "Report the median and the 90th percentile, not only the average."
+          },
+          {
+            "name": "Specimen rejection rate",
+            "expression": "Rejection rate = rejected specimens ÷ total specimens × 100",
+            "note": "Use it as a pre-analytical quality indicator."
+          }
+        ],
+        "reference_ranges": [],
+        "clinical_significance": [
+          "A delayed critical result can delay treatment of life-threatening hypoglycaemia, hyperkalaemia or severe anaemia.",
+          "A mislabelled specimen can lead to a wrong blood group or a wrong patient result; both are serious patient-safety events.",
+          "Poor collection technique causes haemolysis, which falsely raises potassium, lactate dehydrogenase and aspartate aminotransferase.",
+          "Accredited quality systems reduce variability and make results comparable between laboratories."
+        ],
+        "common_errors": [
+          "Accepting an unlabelled or incorrectly labelled specimen.",
+          "Reporting a result without checking quality control or the analyser flags.",
+          "Releasing a critical value without documenting who was informed and when.",
+          "Using an expired reagent or an uncalibrated instrument.",
+          "Discussing patient results with unauthorised people."
+        ],
+        "quality_control": [
+          "Follow the laboratory quality manual and the current standard operating procedure for every test.",
+          "Run and record internal quality control before analysing patient samples.",
+          "Review external quality assessment reports and investigate unacceptable performance.",
+          "Audit pre-analytical indicators such as labelling errors and rejection rates.",
+          "Maintain competence records, incident reports and corrective-action logs."
+        ],
+        "revision_notes": [
+          "Clinical pathology = fluids and cells; anatomic pathology = tissue structure.",
+          "Pre-analytical errors are the largest single source of laboratory error.",
+          "Critical values must be communicated and documented, not merely entered into the computer.",
+          "Accreditation is evidence that a quality system works; it is not a one-time certificate."
+        ],
+        "case_questions": [
+          "A ward sends a blood sample with the patient's name written in pencil and no collection time. What should the laboratory do and why?",
+          "A chemistry analyser prints a potassium of 7.2 mmol/L on a sample that looks haemolysed. Describe your next steps before reporting the result."
+        ]
+      },
+      "exam_questions": [
+        {
+          "id": "mintro-what-is-mls-e01",
+          "question": "Define medical laboratory science and list four major laboratory disciplines.",
+          "marks": 5,
+          "type": "short",
+          "answer": "Medical laboratory science is the health profession that collects, processes, analyses and interprets biological specimens to support diagnosis, treatment and prevention. Major disciplines include clinical chemistry, haematology, microbiology, immunology and serology, blood transfusion, histopathology, cytology and molecular diagnostics. Any four correctly named disciplines with a brief role are acceptable.",
+          "bloom_level": "remember",
+          "tier": "A",
+          "source_type": "practice_question",
+          "source_reference": "Original study material written for BMLT Premium Academy."
+        },
+        {
+          "id": "mintro-what-is-mls-e02",
+          "question": "Explain the pre-analytical, analytical and post-analytical phases and give two examples of errors in each phase.",
+          "marks": 10,
+          "type": "long",
+          "answer": "Pre-analytical: patient preparation, collection, labelling, transport. Errors include wrong tube, delayed transport and unlabelled specimen. Analytical: measurement, calibration and quality control. Errors include expired reagent, drift and instrument failure. Post-analytical: verification, reporting and critical-value notification. Errors include transcription mistakes, failure to phone a critical result and reporting to the wrong patient record.",
+          "bloom_level": "understand",
+          "tier": "A",
+          "source_type": "practice_question",
+          "source_reference": "Original study material written for BMLT Premium Academy."
+        },
+        {
+          "id": "mintro-what-is-mls-e03",
+          "question": "Why is patient confidentiality an essential part of laboratory professionalism?",
+          "marks": 5,
+          "type": "short",
+          "answer": "Laboratory data are sensitive personal health information. Unauthorised disclosure can cause stigma, discrimination and loss of trust. Professionals should share results only with authorised members of the care team, use secure systems and follow data-protection law and institutional policy.",
+          "bloom_level": "evaluate",
+          "tier": "A",
+          "source_type": "practice_question",
+          "source_reference": "Original study material written for BMLT Premium Academy."
+        },
+        {
+          "id": "mintro-what-is-mls-e04",
+          "question": "Describe how accreditation and external quality assessment improve patient care.",
+          "marks": 10,
+          "type": "long",
+          "answer": "Accreditation requires documented processes, competent staff, validated methods, equipment management, quality control and continual improvement. External quality assessment compares results with peer laboratories and exposes systematic bias. Together they reduce error, improve comparability and give confidence to clinicians and patients.",
+          "bloom_level": "evaluate",
+          "tier": "A",
+          "source_type": "practice_question",
+          "source_reference": "Original study material written for BMLT Premium Academy."
+        }
+      ],
+      "mcqs": [
+        {
+          "id": "mintro-what-is-mls-q01",
+          "stem": "Which phase of the laboratory cycle includes specimen labelling and transport?",
+          "options": [
+            "Analytical",
+            "Post-analytical",
+            "Pre-analytical",
+            "Interpretive"
+          ],
+          "correct_index": 2,
+          "explanation": "Labelling and transport happen before measurement, so they belong to the pre-analytical phase.",
+          "bloom_level": "remember",
+          "tier": "A",
+          "difficulty": "medium",
+          "source_type": "practice_question",
+          "source_reference": "Original study material written for BMLT Premium Academy."
+        },
+        {
+          "id": "mintro-what-is-mls-q02",
+          "stem": "Which discipline is most directly concerned with blood groups and cross-matching?",
+          "options": [
+            "Clinical chemistry",
+            "Blood transfusion",
+            "Histopathology",
+            "Cytology"
+          ],
+          "correct_index": 1,
+          "explanation": "Blood transfusion science covers grouping, antibody screening, cross-matching and component therapy.",
+          "bloom_level": "remember",
+          "tier": "A",
+          "difficulty": "medium",
+          "source_type": "practice_question",
+          "source_reference": "Original study material written for BMLT Premium Academy."
+        },
+        {
+          "id": "mintro-what-is-mls-q03",
+          "stem": "A critical potassium result is verified at 2 a.m. What is the most appropriate action?",
+          "options": [
+            "File it until the morning round",
+            "Phone the responsible clinician and document the notification",
+            "Repeat it only if the patient asks",
+            "Delete it because the patient is asleep"
+          ],
+          "correct_index": 1,
+          "explanation": "Critical values require prompt notification and a documented read-back, regardless of the hour.",
+          "bloom_level": "apply",
+          "tier": "A",
+          "difficulty": "medium",
+          "source_type": "practice_question",
+          "source_reference": "Original study material written for BMLT Premium Academy."
+        },
+        {
+          "id": "mintro-what-is-mls-q04",
+          "stem": "Most preventable laboratory errors occur in which phase?",
+          "options": [
+            "Pre-analytical",
+            "Analytical",
+            "Post-analytical",
+            "All phases equally"
+          ],
+          "correct_index": 0,
+          "explanation": "Studies consistently show that the majority of errors occur before analysis, especially in collection and labelling.",
+          "bloom_level": "understand",
+          "tier": "A",
+          "difficulty": "medium",
+          "source_type": "practice_question",
+          "source_reference": "Original study material written for BMLT Premium Academy."
+        },
+        {
+          "id": "mintro-what-is-mls-q05",
+          "stem": "Which statement best describes the purpose of an external quality assessment scheme?",
+          "options": [
+            "It replaces internal quality control",
+            "It compares a laboratory's performance with peer laboratories",
+            "It certifies individual staff members",
+            "It measures only turnaround time"
+          ],
+          "correct_index": 1,
+          "explanation": "EQA/proficiency testing uses unknown samples to detect systematic bias and compare performance with peers.",
+          "bloom_level": "understand",
+          "tier": "A",
+          "difficulty": "medium",
+          "source_type": "practice_question",
+          "source_reference": "Original study material written for BMLT Premium Academy."
+        }
+      ],
+      "viva": [
+        {
+          "id": "mintro-what-is-mls-v01",
+          "question": "What is the difference between serum and plasma?",
+          "answer": "Plasma is the liquid part of anticoagulated blood; serum is the liquid that remains after blood has clotted and fibrinogen has been consumed.",
+          "bloom_level": "understand",
+          "tier": "B"
+        },
+        {
+          "id": "mintro-what-is-mls-v02",
+          "question": "Why must a specimen be labelled at the bedside?",
+          "answer": "To link the sample to the correct patient at the moment of collection and prevent misidentification.",
+          "bloom_level": "understand",
+          "tier": "B"
+        },
+        {
+          "id": "mintro-what-is-mls-v03",
+          "question": "Name three quality indicators for a clinical laboratory.",
+          "answer": "Specimen rejection rate, turnaround time, internal quality control performance, EQA performance and incident rate.",
+          "bloom_level": "understand",
+          "tier": "B"
+        },
+        {
+          "id": "mintro-what-is-mls-v04",
+          "question": "What would you do if you realised you had reported a result on the wrong patient?",
+          "answer": "Inform the supervisor immediately, document the incident, notify the clinician, correct the report and participate in the root-cause review.",
+          "bloom_level": "understand",
+          "tier": "B"
+        }
+      ],
+      "practicals": [
+        {
+          "id": "mintro-what-is-mls-p01",
+          "title": "Map a laboratory test journey",
+          "aim": "Trace one routine test from request to report and identify patient-safety controls at each step.",
+          "principle": "Process mapping makes handovers, risks and controls visible.",
+          "requirements": "A test request form, specimen tube, laboratory information system screenshot (de-identified), worksheet.",
+          "reagents": [],
+          "specimen": "Not applicable",
+          "procedure": [
+            "Choose a common test such as fasting glucose or a full blood count.",
+            "Draw the workflow from clinician request to report acknowledgement.",
+            "Mark every handover and every check of patient identity.",
+            "Identify two possible failure points and the control that prevents them.",
+            "Present the map and discuss one improvement."
+          ],
+          "observation": "A complete map with labelled handovers, controls and failure points.",
+          "calculation": "Not applicable",
+          "reference_range": "Not applicable",
+          "interpretation": "The map should show at least four handovers and a control for identity, specimen integrity and result verification.",
+          "precautions": "Use de-identified information only; never copy patient identifiers into teaching notes.",
+          "errors": "Missing handovers, controls described as people rather than actions, and no improvement suggestion.",
+          "viva": [
+            "Which step is most vulnerable to misidentification?",
+            "Which control is easiest to bypass under pressure?"
+          ],
+          "safety_note": "Follow the institutional SOP, wear PPE and report any exposure immediately.",
+          "content_status": "complete"
+        }
+      ],
+      "checklist": [
+        "I can define medical laboratory science and name its major disciplines.",
+        "I can describe the three phases of a laboratory test.",
+        "I can give examples of pre-analytical, analytical and post-analytical errors.",
+        "I can explain why confidentiality and honest reporting matter.",
+        "I can describe the purpose of accreditation and external quality assessment."
+      ],
+      "sources": [
+        "World Health Organization. Laboratory Quality Management System Handbook.",
+        "Clinical and Laboratory Standards Institute. Quality Management System guidance.",
+        "International Federation of Biomedical Laboratory Science. Code of Ethics."
+      ],
+      "subject_id": "mintroduction_mls"
+    },
+    {
+      "id": "mintro-laboratory-safety",
+      "slug": "laboratory-safety-and-biosecurity",
+      "title": "Laboratory Safety and Biosecurity",
+      "subtitle": "Hierarchy of controls, biological spills, chemicals, fire and secure practice",
+      "tier": "A",
+      "scope_label": "expanded",
+      "order": 2,
+      "estimated_minutes": 100,
+      "content_status": "complete",
+      "version": 1,
+      "objectives": [
+        "Apply the hierarchy of controls to common laboratory hazards.",
+        "Select and use personal protective equipment correctly.",
+        "Describe the safe management of a biological spill and sharps injury.",
+        "Explain biosafety levels and the principles of laboratory biosecurity.",
+        "Identify chemical, fire, electrical, radiation and ergonomic hazards."
+      ],
+      "bloom": {
+        "remember": [
+          "Apply the hierarchy of controls to common laboratory hazards."
+        ],
+        "understand": [
+          "Select and use personal protective equipment correctly."
+        ],
+        "apply": [
+          "Describe the safe management of a biological spill and sharps injury."
+        ],
+        "analyze": [
+          "Explain biosafety levels and the principles of laboratory biosecurity."
+        ],
+        "evaluate": [
+          "Identify chemical, fire, electrical, radiation and ergonomic hazards."
+        ],
+        "create": []
+      },
+      "topics": [
+        {
+          "id": "mintro-laboratory-safety--hierarchy-of-controls",
+          "slug": "hierarchy-of-controls",
+          "title": "Hierarchy of controls",
+          "tier": "A",
+          "bloom_level": "understand",
+          "summary": "Elimination, substitution, engineering, administrative controls and PPE.",
+          "video_id": null
+        },
+        {
+          "id": "mintro-laboratory-safety--biological-hazards",
+          "slug": "biological-hazards",
+          "title": "Biological hazards",
+          "tier": "A",
+          "bloom_level": "apply",
+          "summary": "Transmission routes, biosafety levels, spills, waste and sharps.",
+          "video_id": null
+        },
+        {
+          "id": "mintro-laboratory-safety--chemical-and-physical-hazards",
+          "slug": "chemical-and-physical-hazards",
+          "title": "Chemical and physical hazards",
+          "tier": "A",
+          "bloom_level": "apply",
+          "summary": "SDS, ventilation, fire triangle, electrical safety and radiation.",
+          "video_id": null
+        },
+        {
+          "id": "mintro-laboratory-safety--biosecurity-and-waste",
+          "slug": "biosecurity-and-waste",
+          "title": "Biosecurity and waste",
+          "tier": "A",
+          "bloom_level": "understand",
+          "summary": "Secure storage, inventory, inactivation and compliant waste streams.",
+          "video_id": null
+        },
+        {
+          "id": "mintro-laboratory-safety--incident-response",
+          "slug": "incident-response",
+          "title": "Incident response",
+          "tier": "A",
+          "bloom_level": "evaluate",
+          "summary": "Exposure reporting, post-exposure prophylaxis and root-cause review.",
+          "video_id": null
+        }
+      ],
+      "sections": {
+        "theory": [
+          {
+            "heading": "Controls work from the top down",
+            "tier": "A",
+            "bloom_level": "apply",
+            "body": "The hierarchy of controls ranks risk-reduction measures by reliability. Elimination removes the hazard; substitution replaces it with something safer; engineering controls such as fume hoods, biosafety cabinets and sharps containers isolate the hazard; administrative controls such as SOPs, training and signage change how people work; personal protective equipment is the last line of defence. PPE is essential but it protects only the person wearing it and only while it is worn correctly. A laboratory that relies on gloves while ignoring unsafe sharps handling has not controlled the risk. Risk assessment should consider the task, the agent, the concentration, the route of exposure and the people involved, including cleaners, porters and pregnant or immunocompromised staff.",
+            "source": "World Health Organization. Laboratory biosafety manual, 4th ed."
+          },
+          {
+            "heading": "Biological hazards and biosafety levels",
+            "tier": "A",
+            "bloom_level": "understand",
+            "body": "Biological hazards include bacteria, viruses, fungi, parasites and prions. Transmission can occur by inoculation, inhalation, ingestion or contact with mucous membranes. Biosafety levels (BSL-1 to BSL-4) combine practices, equipment and facility design according to the risk group of the agent. BSL-1 work uses basic precautions; BSL-2 adds restricted access, biological safety cabinets for aerosol-generating work and autoclave access; BSL-3 and BSL-4 add engineering and facility controls for dangerous pathogens. Standard precautions apply to every specimen because infection status is often unknown. Hand hygiene, sharps avoidance, spill kits, pest control and safe waste disposal are everyday controls. Vaccination, health surveillance and a written exposure protocol support the worker.",
+            "source": "WHO Laboratory biosafety manual; CDC Biosafety in Microbiological and Biomedical Laboratories."
+          },
+          {
+            "heading": "Chemicals, fire and electricity",
+            "tier": "A",
+            "bloom_level": "apply",
+            "body": "Chemical hazards are managed through inventories, safety data sheets (SDS), labelling, segregation and suitable ventilation. Corrosives, oxidisers, flammables, toxics and compressed gases each need specific storage. The fire triangle requires fuel, oxygen and an ignition source; removing one prevents combustion. Laboratories need the correct extinguisher type, an evacuation route and a clear alarm procedure. Electrical equipment must be inspected, earthed and kept away from water. Radiation sources require shielding, dosimetry, training and a radiation safety officer. Repetitive pipetting, poor posture and long periods at a microscope cause musculoskeletal injury, so workstation adjustment and breaks are part of safety, not comfort.",
+            "source": "Occupational Safety and Health Administration. Laboratory safety guidance."
+          },
+          {
+            "heading": "Biosecurity is not the same as biosafety",
+            "tier": "A",
+            "bloom_level": "understand",
+            "body": "Biosafety protects people and the environment from accidental exposure; biosecurity protects biological materials from loss, theft, misuse or intentional release. Biosecurity includes access control, inventory and accountability for select agents, secure storage, background checks where required, visitor escorts, transport rules and incident reporting. Waste must be segregated at the point of generation: sharps into puncture-resistant containers, infectious waste into labelled bags, chemical waste into compatible containers and confidential paper into secure recycling. Never overfill a sharps container, never recap a needle by hand and never place infectious waste in general refuse.",
+            "source": "WHO. Responsible life sciences research and biosecurity guidance."
+          }
+        ],
+        "definitions": [
+          {
+            "term": "Biohazard",
+            "definition": "A biological agent or material that can cause infection, allergy or toxicity in people, animals or the environment."
+          },
+          {
+            "term": "Biosafety level",
+            "definition": "A combination of practices, equipment and facility design appropriate to the risk group of the agent being handled."
+          },
+          {
+            "term": "Safety data sheet",
+            "definition": "A structured document describing a chemical's hazards, handling, first aid, storage and disposal."
+          },
+          {
+            "term": "Sharps container",
+            "definition": "A rigid, puncture-resistant, leak-proof container used for needles, blades and other sharp waste."
+          },
+          {
+            "term": "Biosecurity",
+            "definition": "Measures that prevent unauthorised access, loss, theft or misuse of biological materials."
+          },
+          {
+            "term": "Post-exposure prophylaxis",
+            "definition": "Treatment started after a potential exposure to reduce the risk of infection, such as HIV PEP or hepatitis B immunoglobulin."
+          }
+        ],
+        "diagrams": [
+          {
+            "title": "Biological spill response",
+            "caption": "Stop, secure, decontaminate and report. The exact sequence follows the spill size and agent.",
+            "steps": [
+              "Stop work and warn others; allow aerosols to settle for at least 30 minutes for a large spill.",
+              "Put on appropriate PPE and cover the spill with absorbent material.",
+              "Pour freshly prepared disinfectant around the edge and then over the spill; allow contact time.",
+              "Pick up broken glass with forceps or a scoop, never with gloved hands.",
+              "Clean the area, place waste in the infectious-waste stream and disinfect reusable items.",
+              "Wash hands, report the incident and document the response."
+            ],
+            "source": "Original diagram for BMLT Premium Academy, based on WHO spill guidance."
+          }
+        ],
+        "lab_principle": "Safety is a design property of the task, not a personal habit. Engineer the hazard out first, then train, then protect.",
+        "reagents": [
+          {
+            "name": "Sodium hypochlorite 0.5%",
+            "composition": "Freshly diluted household bleach; prepare daily.",
+            "note": "Use for blood and body-fluid spills after removing visible material; check compatibility."
+          },
+          {
+            "name": "70% ethanol",
+            "composition": "Ethanol 70% v/v with water.",
+            "note": "Surface disinfection and clean benches; allow contact time and keep away from ignition."
+          },
+          {
+            "name": "Absorbent granules",
+            "composition": "Inert absorbent for liquid spills.",
+            "note": "Cover the spill before adding disinfectant to reduce splashing."
+          }
+        ],
+        "procedure": [
+          "Assess the spill: agent, volume, location, ventilation and whether sharps are involved.",
+          "Evacuate non-essential people and place a warning sign.",
+          "Wear gloves, eye protection, a gown and a mask if aerosols are possible.",
+          "Cover with absorbent, apply disinfectant from the edge inward and allow the required contact time.",
+          "Remove broken glass with forceps and place all waste in the correct biohazard container.",
+          "Clean and disinfect the area, then remove PPE and perform hand hygiene.",
+          "Report the incident, record the exposure and seek medical advice if there was contact."
+        ],
+        "formulas": [
+          {
+            "name": "Bleach dilution",
+            "expression": "C1 × V1 = C2 × V2",
+            "note": "Example: to make 1 L of 0.5% from 5% stock, take 100 mL stock and add 900 mL water."
+          },
+          {
+            "name": "Exposure dose",
+            "expression": "Dose = concentration × duration × route factor",
+            "note": "A conceptual reminder that higher concentration and longer contact increase risk."
+          }
+        ],
+        "reference_ranges": [],
+        "clinical_significance": [
+          "A needlestick injury can transmit hepatitis B, hepatitis C and HIV; immediate washing, reporting and risk assessment are time-critical.",
+          "Inhaled tubercule bacilli or aerosolised fungi can cause laboratory-acquired infection.",
+          "Chemical splashes to the eye require immediate irrigation and ophthalmology review.",
+          "Poor waste segregation exposes cleaners and the public to infectious material."
+        ],
+        "common_errors": [
+          "Recapping needles by hand or bending them before disposal.",
+          "Using an expired or incorrectly diluted disinfectant.",
+          "Eating, drinking or applying cosmetics in the laboratory.",
+          "Storing flammables near an ignition source or oxidiser.",
+          "Not reporting a spill or sharps injury because of fear of blame."
+        ],
+        "quality_control": [
+          "Keep a current chemical inventory and SDS for every reagent.",
+          "Check spill kits, eyewash stations and fire extinguishers at defined intervals.",
+          "Audit sharps container filling and waste segregation monthly.",
+          "Review incident reports at safety meetings and track corrective actions.",
+          "Provide documented training and re-training for all staff, including cleaners and porters."
+        ],
+        "revision_notes": [
+          "Hierarchy: eliminate, substitute, engineer, administer, then PPE.",
+          "BSL-2 is the usual level for routine clinical laboratories; aerosol-generating work needs a biological safety cabinet.",
+          "Biosecurity protects the material; biosafety protects the worker.",
+          "A spill kit is useless if staff cannot find it or do not know how to use it."
+        ],
+        "case_questions": [
+          "A tube of blood breaks on the bench and splashes the worker's forearm. Describe the immediate first aid, spill response and reporting steps.",
+          "You notice a sharps container filled above the line and a needle protruding from the lid. What do you do?"
+        ]
+      },
+      "exam_questions": [
+        {
+          "id": "mintro-laboratory-safety-e01",
+          "question": "List the hierarchy of controls and give one laboratory example of each level.",
+          "marks": 10,
+          "type": "long",
+          "answer": "Elimination: stop using a hazardous method. Substitution: use a less toxic fixative. Engineering: fume hood, biological safety cabinet, sharps container. Administrative: SOP, training, signage, access control. PPE: gloves, gown, eye protection, mask. PPE is the last line of defence, not the first.",
+          "bloom_level": "apply",
+          "tier": "A",
+          "source_type": "practice_question",
+          "source_reference": "Original study material written for BMLT Premium Academy."
+        },
+        {
+          "id": "mintro-laboratory-safety-e02",
+          "question": "Describe the safe management of a blood spill on a laboratory bench.",
+          "marks": 10,
+          "type": "long",
+          "answer": "Warn others, allow aerosols to settle, wear PPE, cover with absorbent, apply 0.5% hypochlorite from the edge inward, allow contact time, remove glass with forceps, clean and disinfect, discard waste as infectious, wash hands and report the incident.",
+          "bloom_level": "apply",
+          "tier": "A",
+          "source_type": "practice_question",
+          "source_reference": "Original study material written for BMLT Premium Academy."
+        },
+        {
+          "id": "mintro-laboratory-safety-e03",
+          "question": "What is the difference between biosafety and biosecurity?",
+          "marks": 5,
+          "type": "short",
+          "answer": "Biosafety protects people and the environment from accidental exposure to biological agents. Biosecurity protects biological materials from unauthorised access, loss, theft or intentional misuse.",
+          "bloom_level": "understand",
+          "tier": "A",
+          "source_type": "practice_question",
+          "source_reference": "Original study material written for BMLT Premium Academy."
+        },
+        {
+          "id": "mintro-laboratory-safety-e04",
+          "question": "Why is PPE considered the last line of defence?",
+          "marks": 5,
+          "type": "short",
+          "answer": "PPE depends on correct selection, fit, donning, doffing and compliance. It can fail or be contaminated during removal. Engineering and administrative controls reduce the hazard for everyone and are more reliable.",
+          "bloom_level": "evaluate",
+          "tier": "A",
+          "source_type": "practice_question",
+          "source_reference": "Original study material written for BMLT Premium Academy."
+        }
+      ],
+      "mcqs": [
+        {
+          "id": "mintro-laboratory-safety-q01",
+          "stem": "Which control is highest in the hierarchy of controls?",
+          "options": [
+            "PPE",
+            "Elimination",
+            "Training",
+            "Signage"
+          ],
+          "correct_index": 1,
+          "explanation": "Elimination removes the hazard entirely and is the most reliable control.",
+          "bloom_level": "remember",
+          "tier": "A",
+          "difficulty": "medium",
+          "source_type": "practice_question",
+          "source_reference": "Original study material written for BMLT Premium Academy."
+        },
+        {
+          "id": "mintro-laboratory-safety-q02",
+          "stem": "Which disinfectant is commonly used for a blood spill on a bench?",
+          "options": [
+            "70% ethanol",
+            "Freshly prepared 0.5% sodium hypochlorite",
+            "Distilled water",
+            "Mineral oil"
+          ],
+          "correct_index": 1,
+          "explanation": "Hypochlorite 0.5% is recommended for blood and body-fluid spills; ethanol is flammable and less effective in the presence of organic matter.",
+          "bloom_level": "apply",
+          "tier": "A",
+          "difficulty": "medium",
+          "source_type": "practice_question",
+          "source_reference": "Original study material written for BMLT Premium Academy."
+        },
+        {
+          "id": "mintro-laboratory-safety-q03",
+          "stem": "What should you do first after a needlestick injury?",
+          "options": [
+            "Ignore it if there is no bleeding",
+            "Wash the wound with soap and water and report immediately",
+            "Suck the wound",
+            "Apply bleach directly to the wound"
+          ],
+          "correct_index": 1,
+          "explanation": "Wash with soap and water, encourage bleeding if appropriate, report immediately and seek post-exposure assessment. Do not apply caustic agents.",
+          "bloom_level": "apply",
+          "tier": "A",
+          "difficulty": "medium",
+          "source_type": "practice_question",
+          "source_reference": "Original study material written for BMLT Premium Academy."
+        },
+        {
+          "id": "mintro-laboratory-safety-q04",
+          "stem": "BSL-2 differs from BSL-1 mainly by adding:",
+          "options": [
+            "No precautions",
+            "Restricted access, biological safety cabinet for aerosols and autoclave access",
+            "A sealed positive-pressure suit",
+            "Only a fire extinguisher"
+          ],
+          "correct_index": 1,
+          "explanation": "BSL-2 adds access control, aerosol containment and decontamination capability for moderate-risk agents.",
+          "bloom_level": "understand",
+          "tier": "A",
+          "difficulty": "medium",
+          "source_type": "practice_question",
+          "source_reference": "Original study material written for BMLT Premium Academy."
+        },
+        {
+          "id": "mintro-laboratory-safety-q05",
+          "stem": "Which item belongs in a sharps container?",
+          "options": [
+            "Used gloves",
+            "Blood-soaked gauze",
+            "Needle",
+            "Paper towel"
+          ],
+          "correct_index": 2,
+          "explanation": "Needles and other sharps go into a rigid puncture-resistant container. Soft waste goes into the infectious-waste bag.",
+          "bloom_level": "remember",
+          "tier": "A",
+          "difficulty": "medium",
+          "source_type": "practice_question",
+          "source_reference": "Original study material written for BMLT Premium Academy."
+        }
+      ],
+      "viva": [
+        {
+          "id": "mintro-laboratory-safety-v01",
+          "question": "Why should you not recap a needle?",
+          "answer": "Recapping causes most needlestick injuries; the needle should be dropped directly into a sharps container.",
+          "bloom_level": "understand",
+          "tier": "B"
+        },
+        {
+          "id": "mintro-laboratory-safety-v02",
+          "question": "What is the first action after a chemical splash in the eye?",
+          "answer": "Irrigate immediately with clean water or saline for at least 15 minutes, remove contact lenses if present, and seek medical review.",
+          "bloom_level": "understand",
+          "tier": "B"
+        },
+        {
+          "id": "mintro-laboratory-safety-v03",
+          "question": "What is the difference between decontamination and disinfection?",
+          "answer": "Decontamination removes or destroys contaminants so an item is safe to handle; disinfection reduces viable microorganisms but may not destroy spores.",
+          "bloom_level": "understand",
+          "tier": "B"
+        },
+        {
+          "id": "mintro-laboratory-safety-v04",
+          "question": "Name two engineering controls in a microbiology laboratory.",
+          "answer": "Biological safety cabinet, autoclave, fume hood, sharps container, eyewash station.",
+          "bloom_level": "understand",
+          "tier": "B"
+        }
+      ],
+      "practicals": [
+        {
+          "id": "mintro-laboratory-safety-p01",
+          "title": "Biological spill drill",
+          "aim": "Demonstrate the correct response to a simulated blood spill.",
+          "principle": "A rehearsed sequence reduces exposure and panic during a real spill.",
+          "requirements": "Spill kit, 0.5% hypochlorite, absorbent, forceps, biohazard bag, PPE, warning sign.",
+          "reagents": [],
+          "specimen": "Not applicable",
+          "procedure": [
+            "Assess the simulated spill and clear the area.",
+            "Don PPE and cover the spill with absorbent.",
+            "Apply disinfectant from the edge inward and wait the stated contact time.",
+            "Remove glass with forceps and place waste in the biohazard bag.",
+            "Clean, disinfect, doff PPE and wash hands.",
+            "Complete an incident report and debrief the drill."
+          ],
+          "observation": "Correct sequence, correct PPE, no simulated contamination of skin or clothing.",
+          "calculation": "Not applicable",
+          "reference_range": "Not applicable",
+          "interpretation": "The drill is satisfactory when all critical steps are performed in order and the report is complete.",
+          "precautions": "Use a harmless simulated spill; never practise with real infectious material.",
+          "errors": "Skipping contact time, picking up glass with gloved hands, removing PPE before disinfection.",
+          "viva": [
+            "Which step prevents aerosol exposure?",
+            "How would you manage a spill inside a centrifuge?"
+          ],
+          "safety_note": "Follow the institutional SOP, wear PPE and report any exposure immediately.",
+          "content_status": "complete"
+        }
+      ],
+      "checklist": [
+        "I can apply the hierarchy of controls to a laboratory task.",
+        "I can don and doff PPE in the correct order.",
+        "I can describe a blood spill response from start to report.",
+        "I can explain the difference between biosafety and biosecurity.",
+        "I can name the correct waste stream for sharps, infectious waste and chemicals."
+      ],
+      "sources": [
+        "World Health Organization. Laboratory Biosafety Manual, 4th edition.",
+        "CDC. Biosafety in Microbiological and Biomedical Laboratories, 6th edition.",
+        "OSHA. Laboratory Safety Guidance."
+      ],
+      "subject_id": "mintroduction_mls"
+    },
+    {
+      "id": "mintro-specimen-collection",
+      "slug": "specimen-collection-and-patient-preparation",
+      "title": "Specimen Collection and Patient Preparation",
+      "subtitle": "Identity, timing, containers, order of draw and the rejection criteria",
+      "tier": "A",
+      "scope_label": "expanded",
+      "order": 3,
+      "estimated_minutes": 110,
+      "content_status": "complete",
+      "version": 1,
+      "objectives": [
+        "Verify patient identity and obtain valid consent before collection.",
+        "Explain preparation requirements for common laboratory tests.",
+        "Select the correct container, anticoagulant and order of draw.",
+        "Describe transport, storage and specimen acceptance criteria.",
+        "Recognise and correct common collection errors."
+      ],
+      "bloom": {
+        "remember": [
+          "Verify patient identity and obtain valid consent before collection."
+        ],
+        "understand": [
+          "Explain preparation requirements for common laboratory tests."
+        ],
+        "apply": [
+          "Select the correct container, anticoagulant and order of draw."
+        ],
+        "analyze": [
+          "Describe transport, storage and specimen acceptance criteria."
+        ],
+        "evaluate": [
+          "Recognise and correct common collection errors."
+        ],
+        "create": []
+      },
+      "topics": [
+        {
+          "id": "mintro-specimen-collection--patient-identification-and-consent",
+          "slug": "patient-identification-and-consent",
+          "title": "Patient identification and consent",
+          "tier": "A",
+          "bloom_level": "apply",
+          "summary": "Two identifiers, wristband checks, consent and patient communication.",
+          "video_id": null
+        },
+        {
+          "id": "mintro-specimen-collection--preparation-and-timing",
+          "slug": "preparation-and-timing",
+          "title": "Preparation and timing",
+          "tier": "A",
+          "bloom_level": "understand",
+          "summary": "Fasting, diurnal variation, medication effects and collection timing.",
+          "video_id": null
+        },
+        {
+          "id": "mintro-specimen-collection--containers-and-order-of-draw",
+          "slug": "containers-and-order-of-draw",
+          "title": "Containers and order of draw",
+          "tier": "A",
+          "bloom_level": "apply",
+          "summary": "Additives, tube colours, contamination and the recommended sequence.",
+          "video_id": null
+        },
+        {
+          "id": "mintro-specimen-collection--transport-and-storage",
+          "slug": "transport-and-storage",
+          "title": "Transport and storage",
+          "tier": "A",
+          "bloom_level": "understand",
+          "summary": "Temperature, time limits, light protection and stability.",
+          "video_id": null
+        },
+        {
+          "id": "mintro-specimen-collection--rejection-and-documentation",
+          "slug": "rejection-and-documentation",
+          "title": "Rejection and documentation",
+          "tier": "A",
+          "bloom_level": "evaluate",
+          "summary": "Acceptance criteria, rejection communication and incident recording.",
+          "video_id": null
+        }
+      ],
+      "sections": {
+        "theory": [
+          {
+            "heading": "Identity is the first test",
+            "tier": "A",
+            "bloom_level": "apply",
+            "body": "Every specimen must be linked to the right patient. Use at least two independent identifiers, such as full name and date of birth or hospital number; never rely on bed number alone. Ask the patient to state their name and check the wristband. For outpatients, confirm the request form and the patient's own statement. Label the tube at the bedside, immediately after collection, in the patient's presence. Pre-labelling tubes is prohibited because it invites a mislabelled sample. Consent may be implied for routine venipuncture but must be explicit for some procedures; explain the test, the sensation, the risks and what to do if bleeding continues. Respect refusal and document it.",
+            "source": "WHO. WHO guidelines on drawing blood: best practices in phlebotomy."
+          },
+          {
+            "heading": "Preparation changes the result",
+            "tier": "A",
+            "bloom_level": "understand",
+            "body": "Many analytes vary with food, time, posture, exercise and drugs. Fasting glucose and lipids usually require 8–12 hours of fasting, with water allowed. Cortisol and iron have diurnal rhythms; some drugs must be timed or withheld under medical supervision. A patient who has just climbed stairs may have a transiently higher potassium or creatine kinase. Tourniquet time longer than one minute can raise potassium and lactate. Collection timing should be recorded so that results can be interpreted correctly. For urine tests, a first-morning sample is concentrated and preferred for many purposes; a midstream clean-catch sample reduces contamination. For blood cultures, collect before antibiotics whenever possible and use the correct number of bottles.",
+            "source": "CLSI. Procedures for the Collection of Diagnostic Blood Specimens by Venipuncture."
+          },
+          {
+            "heading": "Containers, additives and order of draw",
+            "tier": "A",
+            "bloom_level": "apply",
+            "body": "The tube must match the test. Serum tubes contain no anticoagulant and allow clotting; plasma tubes contain EDTA, citrate, heparin or another anticoagulant. EDTA binds calcium and is used for haematology; citrate is used for coagulation; heparin is used for some chemistry and osmotic fragility; fluoride-oxalate inhibits glycolysis for glucose. The order of draw prevents additive carry-over: blood culture bottles, then coagulation citrate, then serum tubes, then heparin, then EDTA, then fluoride-oxalate. Fill citrate tubes to the marked line because the anticoagulant-to-blood ratio is critical. Mix gently by inversion; never shake. Use the smallest needle appropriate to the vein and avoid prolonged tourniquet time.",
+            "source": "CLSI GP41 and GP48; WHO phlebotomy guidelines."
+          },
+          {
+            "heading": "Transport, storage and rejection",
+            "tier": "A",
+            "bloom_level": "evaluate",
+            "body": "Specimen stability depends on the analyte, the container and the temperature. Deliver promptly; refrigerate only tests that are validated for refrigeration. Protect bilirubin, vitamins and light-sensitive drugs from light. Do not freeze whole blood. Accept a specimen only if it is correctly labelled, adequate in volume, collected in the right tube, within the stability limit and free from visible contamination or haemolysis that would invalidate the test. Document every rejection, tell the clinical team promptly and request a repeat. A rejected sample is a quality signal, not a clerical inconvenience.",
+            "source": "WHO Laboratory Quality Management System Handbook."
+          }
+        ],
+        "definitions": [
+          {
+            "term": "Phlebotomy",
+            "definition": "The collection of blood from a vein, usually by venipuncture, for laboratory analysis or donation."
+          },
+          {
+            "term": "Anticoagulant",
+            "definition": "A substance that prevents blood clotting, such as EDTA, citrate or heparin."
+          },
+          {
+            "term": "Serum",
+            "definition": "The liquid remaining after blood has clotted; it lacks fibrinogen and some clotting factors."
+          },
+          {
+            "term": "Plasma",
+            "definition": "The liquid part of anticoagulated blood that still contains fibrinogen and clotting factors."
+          },
+          {
+            "term": "Order of draw",
+            "definition": "The recommended sequence of tubes during collection to prevent additive contamination."
+          },
+          {
+            "term": "Haemolysis",
+            "definition": "Breakdown of red blood cells with release of haemoglobin and intracellular constituents into the plasma or serum."
+          }
+        ],
+        "diagrams": [
+          {
+            "title": "Recommended order of draw",
+            "caption": "Follow the institutional SOP; the principle is to avoid additive carry-over.",
+            "steps": [
+              "Blood culture bottles (sterile technique first).",
+              "Coagulation tube (light blue, sodium citrate).",
+              "Serum tube with or without clot activator/gel (red, gold, tiger top).",
+              "Heparin tube (green).",
+              "EDTA tube (lavender/purple).",
+              "Fluoride-oxalate tube (grey)."
+            ],
+            "source": "Original diagram for BMLT Premium Academy, based on CLSI GP41."
+          }
+        ],
+        "lab_principle": "Collect the right specimen, in the right tube, at the right time, with the right identity, and keep it stable until analysis.",
+        "reagents": [
+          {
+            "name": "EDTA (K2/K3)",
+            "composition": "Dipotassium or tripotassium ethylenediaminetetraacetic acid.",
+            "note": "Chelates calcium; used for full blood count and blood film. Fill to the line and mix gently."
+          },
+          {
+            "name": "Sodium citrate 3.2%",
+            "composition": "Buffered sodium citrate solution.",
+            "note": "Used for coagulation tests; the 9:1 blood-to-anticoagulant ratio is critical."
+          },
+          {
+            "name": "Fluoride-oxalate",
+            "composition": "Sodium fluoride with potassium oxalate.",
+            "note": "Inhibits glycolysis for glucose measurement; not suitable for many other chemistry tests."
+          }
+        ],
+        "procedure": [
+          "Identify the patient with two independent identifiers and check the request.",
+          "Explain the procedure, obtain consent and position the patient comfortably.",
+          "Select the vein, apply the tourniquet for less than one minute and prepare the site.",
+          "Perform venipuncture with a suitable needle and collect the required tubes in order of draw.",
+          "Release the tourniquet, withdraw the needle, apply pressure and dress the site.",
+          "Label each tube at the bedside, mix gently and record the collection time.",
+          "Transport under the specified conditions and accession the specimen."
+        ],
+        "formulas": [
+          {
+            "name": "Fasting glucose conversion",
+            "expression": "mg/dL = mmol/L × 18",
+            "note": "Use the laboratory's reference interval; conversion is not a substitute for method-specific ranges."
+          },
+          {
+            "name": "Citrate tube ratio",
+            "expression": "Blood volume ≈ 9 × citrate volume",
+            "note": "Underfilling a citrate tube prolongs clotting times falsely."
+          }
+        ],
+        "reference_ranges": [
+          {
+            "parameter": "Fasting plasma glucose",
+            "range": "70–99",
+            "unit": "mg/dL",
+            "note": "Adults; interpretation depends on the clinical context and local guideline."
+          },
+          {
+            "parameter": "Potassium",
+            "range": "3.5–5.1",
+            "unit": "mmol/L",
+            "note": "Serum or plasma; haemolysis and prolonged tourniquet time raise the result."
+          },
+          {
+            "parameter": "Haemoglobin (adult male)",
+            "range": "13.0–17.0",
+            "unit": "g/dL",
+            "note": "Reference intervals vary with age, sex, altitude and method."
+          }
+        ],
+        "clinical_significance": [
+          "A mislabelled sample can result in a wrong blood transfusion or a wrong diagnosis.",
+          "Prolonged tourniquet time falsely raises potassium, lactate and protein.",
+          "Underfilled citrate tubes falsely prolong prothrombin time and APTT.",
+          "Delayed glucose separation causes falsely low glucose because cells continue to metabolise it.",
+          "Haemolysis falsely raises potassium, LDH and AST and interferes with many colorimetric assays."
+        ],
+        "common_errors": [
+          "Pre-labelling tubes before seeing the patient.",
+          "Collecting an EDTA tube before a citrate tube and contaminating the coagulation sample.",
+          "Shaking tubes instead of gentle inversion.",
+          "Leaving the tourniquet on for several minutes.",
+          "Sending a urine sample in an unlabelled container or without the collection time."
+        ],
+        "quality_control": [
+          "Audit labelling errors and rejection rates every month.",
+          "Check tube order of draw during observed collections.",
+          "Record collection time and transport time for time-sensitive tests.",
+          "Verify that refrigerated and frozen storage is monitored with a data logger.",
+          "Review critical-value and rejection communication for closed-loop documentation."
+        ],
+        "revision_notes": [
+          "Two identifiers, label at the bedside, never pre-label.",
+          "Citrate = coagulation; EDTA = haematology; heparin = some chemistry; fluoride = glucose.",
+          "Haemolysis is the most common reason a chemistry result is misleading.",
+          "A rejected specimen must be communicated, not silently discarded."
+        ],
+        "case_questions": [
+          "A patient's fasting glucose is 3.1 mmol/L but the sample was collected 4 hours ago in a tube without fluoride. How would you interpret and act?",
+          "A citrate tube is only half filled. What result is likely and what should the laboratory do?"
+        ]
+      },
+      "exam_questions": [
+        {
+          "id": "mintro-specimen-collection-e01",
+          "question": "Describe the steps of a safe venipuncture from patient identification to labelling.",
+          "marks": 10,
+          "type": "long",
+          "answer": "Identify with two identifiers, explain and consent, prepare equipment, select vein, apply tourniquet briefly, disinfect, puncture, collect in order of draw, release tourniquet, withdraw, apply pressure, label at bedside, mix, transport and document.",
+          "bloom_level": "apply",
+          "tier": "A",
+          "source_type": "practice_question",
+          "source_reference": "Original study material written for BMLT Premium Academy."
+        },
+        {
+          "id": "mintro-specimen-collection-e02",
+          "question": "Why is the order of draw important? Give an example of contamination.",
+          "marks": 5,
+          "type": "short",
+          "answer": "Additive from one tube can carry over into the next and alter results. For example, EDTA contamination of a citrate tube chelates calcium and falsely prolongs clotting times; potassium EDTA can falsely raise potassium.",
+          "bloom_level": "understand",
+          "tier": "A",
+          "source_type": "practice_question",
+          "source_reference": "Original study material written for BMLT Premium Academy."
+        },
+        {
+          "id": "mintro-specimen-collection-e03",
+          "question": "List five specimen rejection criteria and explain what to do when a specimen is rejected.",
+          "marks": 10,
+          "type": "long",
+          "answer": "Wrong patient/label, wrong tube, insufficient volume, exceeded stability, visible contamination or haemolysis that invalidates the test. Document the rejection, inform the clinical team promptly, request a repeat and record the incident for quality review.",
+          "bloom_level": "evaluate",
+          "tier": "A",
+          "source_type": "practice_question",
+          "source_reference": "Original study material written for BMLT Premium Academy."
+        },
+        {
+          "id": "mintro-specimen-collection-e04",
+          "question": "How does patient preparation affect laboratory results? Give two examples.",
+          "marks": 5,
+          "type": "short",
+          "answer": "Fasting status affects glucose and lipids; posture and exercise affect potassium and creatine kinase; diurnal timing affects cortisol; drugs can interfere. Standardised preparation makes results comparable and interpretable.",
+          "bloom_level": "understand",
+          "tier": "A",
+          "source_type": "practice_question",
+          "source_reference": "Original study material written for BMLT Premium Academy."
+        }
+      ],
+      "mcqs": [
+        {
+          "id": "mintro-specimen-collection-q01",
+          "stem": "Which tube is used for coagulation tests?",
+          "options": [
+            "Lavender EDTA",
+            "Light blue sodium citrate",
+            "Grey fluoride-oxalate",
+            "Green heparin"
+          ],
+          "correct_index": 1,
+          "explanation": "Citrate binds calcium reversibly and preserves clotting factors for PT and APTT.",
+          "bloom_level": "remember",
+          "tier": "A",
+          "difficulty": "medium",
+          "source_type": "practice_question",
+          "source_reference": "Original study material written for BMLT Premium Academy."
+        },
+        {
+          "id": "mintro-specimen-collection-q02",
+          "stem": "Why should tubes be labelled at the bedside?",
+          "options": [
+            "To save time later",
+            "To link the specimen to the patient at the moment of collection",
+            "To avoid using a computer",
+            "To keep the label warm"
+          ],
+          "correct_index": 1,
+          "explanation": "Bedside labelling is the strongest defence against misidentification.",
+          "bloom_level": "apply",
+          "tier": "A",
+          "difficulty": "medium",
+          "source_type": "practice_question",
+          "source_reference": "Original study material written for BMLT Premium Academy."
+        },
+        {
+          "id": "mintro-specimen-collection-q03",
+          "stem": "A prolonged tourniquet time is most likely to falsely raise which analyte?",
+          "options": [
+            "Sodium",
+            "Potassium",
+            "Chloride",
+            "Bicarbonate"
+          ],
+          "correct_index": 1,
+          "explanation": "Venous stasis and cellular leakage increase potassium; it also raises lactate and protein.",
+          "bloom_level": "apply",
+          "tier": "A",
+          "difficulty": "medium",
+          "source_type": "practice_question",
+          "source_reference": "Original study material written for BMLT Premium Academy."
+        },
+        {
+          "id": "mintro-specimen-collection-q04",
+          "stem": "Which specimen is preferred for a fasting glucose test?",
+          "options": [
+            "Serum or fluoride-oxalate plasma collected after 8–12 hours fasting",
+            "Random urine",
+            "Whole blood in EDTA left at room temperature",
+            "Serum collected after a meal"
+          ],
+          "correct_index": 0,
+          "explanation": "Fasting serum or fluoride-oxalate plasma prevents glycolysis and reflects the fasting state.",
+          "bloom_level": "understand",
+          "tier": "A",
+          "difficulty": "medium",
+          "source_type": "practice_question",
+          "source_reference": "Original study material written for BMLT Premium Academy."
+        },
+        {
+          "id": "mintro-specimen-collection-q05",
+          "stem": "What is the correct action for an unlabelled specimen received in the laboratory?",
+          "options": [
+            "Label it from the request form",
+            "Reject it and request a repeat",
+            "Analyse it and label later",
+            "Store it indefinitely"
+          ],
+          "correct_index": 1,
+          "explanation": "The laboratory cannot verify identity after collection; the specimen must be rejected and recollected.",
+          "bloom_level": "evaluate",
+          "tier": "A",
+          "difficulty": "medium",
+          "source_type": "practice_question",
+          "source_reference": "Original study material written for BMLT Premium Academy."
+        }
+      ],
+      "viva": [
+        {
+          "id": "mintro-specimen-collection-v01",
+          "question": "Why is EDTA used for haematology?",
+          "answer": "EDTA chelates calcium and prevents clotting while preserving cell morphology for counting and blood films.",
+          "bloom_level": "understand",
+          "tier": "B"
+        },
+        {
+          "id": "mintro-specimen-collection-v02",
+          "question": "What happens if a citrate tube is underfilled?",
+          "answer": "The anticoagulant-to-blood ratio increases, calcium is over-chelated and clotting times are falsely prolonged.",
+          "bloom_level": "understand",
+          "tier": "B"
+        },
+        {
+          "id": "mintro-specimen-collection-v03",
+          "question": "How would you collect blood from a patient with difficult veins?",
+          "answer": "Use warmth, gravity and a suitable needle, consider a butterfly with a experienced colleague, limit attempts and avoid blind probing; document the procedure.",
+          "bloom_level": "understand",
+          "tier": "B"
+        },
+        {
+          "id": "mintro-specimen-collection-v04",
+          "question": "Why is a first-morning urine sample useful?",
+          "answer": "It is concentrated, acidic and less affected by recent fluid intake, making it suitable for microscopy, protein and culture.",
+          "bloom_level": "understand",
+          "tier": "B"
+        }
+      ],
+      "practicals": [
+        {
+          "id": "mintro-specimen-collection-p01",
+          "title": "Venipuncture on a training arm",
+          "aim": "Perform a simulated venipuncture with correct identification, order of draw and labelling.",
+          "principle": "Repeated deliberate practice builds safe technique before contact with patients.",
+          "requirements": "Training arm, vacutainer holder, needles, tubes, tourniquet, alcohol swabs, gauze, sharps container, labels.",
+          "reagents": [],
+          "specimen": "Not applicable",
+          "procedure": [
+            "Introduce yourself and check two identifiers on the simulated request.",
+            "Explain the procedure and obtain consent.",
+            "Apply the tourniquet, select a vein and clean the site.",
+            "Perform the puncture and collect tubes in the correct order.",
+            "Release the tourniquet, withdraw, apply pressure and label at the bedside.",
+            "Dispose of the needle immediately and document the procedure."
+          ],
+          "observation": "Correct sequence, minimal simulated pain, no needle recapping and accurate labelling.",
+          "calculation": "Not applicable",
+          "reference_range": "Not applicable",
+          "interpretation": "The attempt passes when all safety-critical steps are correct; technique improves with supervised repetition.",
+          "precautions": "Use the training arm only; never practise on a person without supervision and consent.",
+          "errors": "Tourniquet left on, wrong order of draw, unlabelled tube, needle recapping.",
+          "viva": [
+            "Which step prevents additive contamination?",
+            "How would you modify the procedure for a paediatric patient?"
+          ],
+          "safety_note": "Follow the institutional SOP, wear PPE and report any exposure immediately.",
+          "content_status": "complete"
+        }
+      ],
+      "checklist": [
+        "I can verify identity using two independent identifiers.",
+        "I can explain fasting and timing requirements for common tests.",
+        "I can select the correct tube for chemistry, haematology, coagulation and glucose.",
+        "I can list the order of draw and explain why it matters.",
+        "I can apply specimen acceptance and rejection criteria."
+      ],
+      "sources": [
+        "WHO. WHO Guidelines on Drawing Blood: Best Practices in Phlebotomy.",
+        "Clinical and Laboratory Standards Institute. GP41 Collection of Diagnostic Venous Blood Specimens.",
+        "Clinical and Laboratory Standards Institute. GP48 Essential Indicators of Blood Collection Quality."
+      ],
+      "subject_id": "mintroduction_mls"
     }
   ],
   "videos": [
