@@ -8,6 +8,10 @@ The curriculum is **not** one huge file any more. Each subject has its own
 folder and each chapter is one small JSON file, so any lesson can be edited on
 its own from a phone or a computer.
 
+**Current content:** 18 subjects, 112 chapters and 170 verified videos
+(content version `2026.12.14`). The reference-app coverage map is in
+[`docs/REFERENCE-COVERAGE.md`](docs/REFERENCE-COVERAGE.md).
+
 ## Folder layout
 
 ```
@@ -22,7 +26,7 @@ subjects/
       ...
   02-clinical-biochemistry/
   ...
-  12-advanced-instrumentation/
+  18-clinical-laboratory-science-public-health/
 curriculum.json                                 generated: the pack students download
 version.json                                    generated: version, URL, SHA-256, size
 app-release.json                                student APK manifest for the in-app updater
@@ -39,14 +43,20 @@ folders and must not be edited by hand unless you are doing an emergency repair
 
 ### From the BMLT Admin app (recommended for quick changes)
 
-The owner-only admin app (1.3.0) edits chapters and videos visually, opens the
-**full JSON of just the selected chapter** to change any field (sections, MCQs,
-exam questions, viva, practicals, checklist, sources), and bumps the
-`content_version`. Publishing creates a short-lived `publish/…` branch with
-`curriculum.json` and `version.json` in one atomic commit. The
-`auto-merge-publish.yml` Action validates both files, merges them into `main`,
-splits the new curriculum into the per-subject files, proves the result is
-byte-identical, and deletes the branch. No computer is needed.
+The owner-only admin app (1.4.0) has a student-app-style interface with
+**Content**, **Videos**, **Notes**, **History** and **More** screens. It can
+edit any chapter or subject, replace any video link, open the full JSON of just
+the selected chapter (sections, MCQs, exam questions, viva, practicals,
+checklist, sources), and keep rich local notes. The notes stay on the owner's
+phone and are not published.
+
+Publishing now sends **only the JSON files that changed** to a short-lived
+`publish/…` branch. The `auto-merge-publish.yml` Action validates the branch,
+assembles `curriculum.json`, bumps the version, merges everything into `main`,
+and rebuilds the split files. If a change adds, removes, renames or moves
+chapters or subjects, the admin falls back to publishing the full
+`curriculum.json` and `version.json`, so the same safety checks apply. No
+computer is needed.
 
 ### Directly on GitHub (one chapter, one subject or one video)
 
