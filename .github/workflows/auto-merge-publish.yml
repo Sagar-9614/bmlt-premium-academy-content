@@ -33,9 +33,8 @@ jobs:
         run: |
           set -euo pipefail
           git fetch origin "$BRANCH"
-          git show "origin/$BRANCH:curriculum.json" > /tmp/curriculum.json
-          git show "origin/$BRANCH:version.json" > /tmp/version.json
-          python3 - <<'PY'
+
+          cat > /tmp/validate_full.py <<'PY'
           import hashlib, json
           from pathlib import Path
 
@@ -58,8 +57,34 @@ jobs:
           assert str(manifest.get("downloadUrl", "")).endswith(
               "/main/curriculum.json"
           ), "version.json downloadUrl is not the main branch"
-          print("Validated content", version)
+          print("Validated full curriculum", version)
           PY
+
+          if git cat-file -e "origin/$BRANCH:curriculum.json" 2>/dev/null; then
+            # Full-curriculum publish (older admin builds, restores, raw edits).
+            git show "origin/$BRANCH:curriculum.json" > /tmp/curriculum.json
+            git show "origin/$BRANCH:version.json" > /tmp/version.json
+            python3 /tmp/validate_full.py
+          else
+            # Per-file publish from admin 1.4.0+: only split content may be
+            # changed. The merge step below assembles and validates it.
+            changed="$(git diff --name-only origin/main "origin/$BRANCH")"
+            echo "Files changed by $BRANCH:"
+            echo "$changed"
+            if [[ -z "$changed" ]]; then
+              echo "Publish branch contains no changes." >&2
+              exit 1
+            fi
+            if grep -vE '^(subjects/|_meta\.json)' <<<"$changed" | grep -q .; then
+              echo "Publish branch contains files outside subjects/ and _meta.json." >&2
+              exit 1
+            fi
+            if ! grep -qE '^(subjects/|_meta\.json)' <<<"$changed"; then
+              echo "Publish branch has no content changes." >&2
+              exit 1
+            fi
+            echo "Validated split-file publish."
+          fi
 
       - name: Merge and regenerate split files
         env:
