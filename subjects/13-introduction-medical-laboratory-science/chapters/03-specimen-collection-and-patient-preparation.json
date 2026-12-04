@@ -1,0 +1,454 @@
+{
+  "id": "mintro-specimen-collection",
+  "slug": "specimen-collection-and-patient-preparation",
+  "title": "Specimen Collection and Patient Preparation",
+  "subtitle": "Identity, timing, containers, order of draw and the rejection criteria",
+  "tier": "A",
+  "scope_label": "expanded",
+  "order": 3,
+  "estimated_minutes": 110,
+  "content_status": "complete",
+  "version": 1,
+  "objectives": [
+    "Verify patient identity and obtain valid consent before collection.",
+    "Explain preparation requirements for common laboratory tests.",
+    "Select the correct container, anticoagulant and order of draw.",
+    "Describe transport, storage and specimen acceptance criteria.",
+    "Recognise and correct common collection errors."
+  ],
+  "bloom": {
+    "remember": [
+      "Verify patient identity and obtain valid consent before collection."
+    ],
+    "understand": [
+      "Explain preparation requirements for common laboratory tests."
+    ],
+    "apply": [
+      "Select the correct container, anticoagulant and order of draw."
+    ],
+    "analyze": [
+      "Describe transport, storage and specimen acceptance criteria."
+    ],
+    "evaluate": [
+      "Recognise and correct common collection errors."
+    ],
+    "create": []
+  },
+  "topics": [
+    {
+      "id": "mintro-specimen-collection--patient-identification-and-consent",
+      "slug": "patient-identification-and-consent",
+      "title": "Patient identification and consent",
+      "tier": "A",
+      "bloom_level": "apply",
+      "summary": "Two identifiers, wristband checks, consent and patient communication.",
+      "video_id": null
+    },
+    {
+      "id": "mintro-specimen-collection--preparation-and-timing",
+      "slug": "preparation-and-timing",
+      "title": "Preparation and timing",
+      "tier": "A",
+      "bloom_level": "understand",
+      "summary": "Fasting, diurnal variation, medication effects and collection timing.",
+      "video_id": null
+    },
+    {
+      "id": "mintro-specimen-collection--containers-and-order-of-draw",
+      "slug": "containers-and-order-of-draw",
+      "title": "Containers and order of draw",
+      "tier": "A",
+      "bloom_level": "apply",
+      "summary": "Additives, tube colours, contamination and the recommended sequence.",
+      "video_id": null
+    },
+    {
+      "id": "mintro-specimen-collection--transport-and-storage",
+      "slug": "transport-and-storage",
+      "title": "Transport and storage",
+      "tier": "A",
+      "bloom_level": "understand",
+      "summary": "Temperature, time limits, light protection and stability.",
+      "video_id": null
+    },
+    {
+      "id": "mintro-specimen-collection--rejection-and-documentation",
+      "slug": "rejection-and-documentation",
+      "title": "Rejection and documentation",
+      "tier": "A",
+      "bloom_level": "evaluate",
+      "summary": "Acceptance criteria, rejection communication and incident recording.",
+      "video_id": null
+    }
+  ],
+  "sections": {
+    "theory": [
+      {
+        "heading": "Identity is the first test",
+        "tier": "A",
+        "bloom_level": "apply",
+        "body": "Every specimen must be linked to the right patient. Use at least two independent identifiers, such as full name and date of birth or hospital number; never rely on bed number alone. Ask the patient to state their name and check the wristband. For outpatients, confirm the request form and the patient's own statement. Label the tube at the bedside, immediately after collection, in the patient's presence. Pre-labelling tubes is prohibited because it invites a mislabelled sample. Consent may be implied for routine venipuncture but must be explicit for some procedures; explain the test, the sensation, the risks and what to do if bleeding continues. Respect refusal and document it.",
+        "source": "WHO. WHO guidelines on drawing blood: best practices in phlebotomy."
+      },
+      {
+        "heading": "Preparation changes the result",
+        "tier": "A",
+        "bloom_level": "understand",
+        "body": "Many analytes vary with food, time, posture, exercise and drugs. Fasting glucose and lipids usually require 8–12 hours of fasting, with water allowed. Cortisol and iron have diurnal rhythms; some drugs must be timed or withheld under medical supervision. A patient who has just climbed stairs may have a transiently higher potassium or creatine kinase. Tourniquet time longer than one minute can raise potassium and lactate. Collection timing should be recorded so that results can be interpreted correctly. For urine tests, a first-morning sample is concentrated and preferred for many purposes; a midstream clean-catch sample reduces contamination. For blood cultures, collect before antibiotics whenever possible and use the correct number of bottles.",
+        "source": "CLSI. Procedures for the Collection of Diagnostic Blood Specimens by Venipuncture."
+      },
+      {
+        "heading": "Containers, additives and order of draw",
+        "tier": "A",
+        "bloom_level": "apply",
+        "body": "The tube must match the test. Serum tubes contain no anticoagulant and allow clotting; plasma tubes contain EDTA, citrate, heparin or another anticoagulant. EDTA binds calcium and is used for haematology; citrate is used for coagulation; heparin is used for some chemistry and osmotic fragility; fluoride-oxalate inhibits glycolysis for glucose. The order of draw prevents additive carry-over: blood culture bottles, then coagulation citrate, then serum tubes, then heparin, then EDTA, then fluoride-oxalate. Fill citrate tubes to the marked line because the anticoagulant-to-blood ratio is critical. Mix gently by inversion; never shake. Use the smallest needle appropriate to the vein and avoid prolonged tourniquet time.",
+        "source": "CLSI GP41 and GP48; WHO phlebotomy guidelines."
+      },
+      {
+        "heading": "Transport, storage and rejection",
+        "tier": "A",
+        "bloom_level": "evaluate",
+        "body": "Specimen stability depends on the analyte, the container and the temperature. Deliver promptly; refrigerate only tests that are validated for refrigeration. Protect bilirubin, vitamins and light-sensitive drugs from light. Do not freeze whole blood. Accept a specimen only if it is correctly labelled, adequate in volume, collected in the right tube, within the stability limit and free from visible contamination or haemolysis that would invalidate the test. Document every rejection, tell the clinical team promptly and request a repeat. A rejected sample is a quality signal, not a clerical inconvenience.",
+        "source": "WHO Laboratory Quality Management System Handbook."
+      }
+    ],
+    "definitions": [
+      {
+        "term": "Phlebotomy",
+        "definition": "The collection of blood from a vein, usually by venipuncture, for laboratory analysis or donation."
+      },
+      {
+        "term": "Anticoagulant",
+        "definition": "A substance that prevents blood clotting, such as EDTA, citrate or heparin."
+      },
+      {
+        "term": "Serum",
+        "definition": "The liquid remaining after blood has clotted; it lacks fibrinogen and some clotting factors."
+      },
+      {
+        "term": "Plasma",
+        "definition": "The liquid part of anticoagulated blood that still contains fibrinogen and clotting factors."
+      },
+      {
+        "term": "Order of draw",
+        "definition": "The recommended sequence of tubes during collection to prevent additive contamination."
+      },
+      {
+        "term": "Haemolysis",
+        "definition": "Breakdown of red blood cells with release of haemoglobin and intracellular constituents into the plasma or serum."
+      }
+    ],
+    "diagrams": [
+      {
+        "title": "Recommended order of draw",
+        "caption": "Follow the institutional SOP; the principle is to avoid additive carry-over.",
+        "steps": [
+          "Blood culture bottles (sterile technique first).",
+          "Coagulation tube (light blue, sodium citrate).",
+          "Serum tube with or without clot activator/gel (red, gold, tiger top).",
+          "Heparin tube (green).",
+          "EDTA tube (lavender/purple).",
+          "Fluoride-oxalate tube (grey)."
+        ],
+        "source": "Original diagram for BMLT Premium Academy, based on CLSI GP41."
+      }
+    ],
+    "lab_principle": "Collect the right specimen, in the right tube, at the right time, with the right identity, and keep it stable until analysis.",
+    "reagents": [
+      {
+        "name": "EDTA (K2/K3)",
+        "composition": "Dipotassium or tripotassium ethylenediaminetetraacetic acid.",
+        "note": "Chelates calcium; used for full blood count and blood film. Fill to the line and mix gently."
+      },
+      {
+        "name": "Sodium citrate 3.2%",
+        "composition": "Buffered sodium citrate solution.",
+        "note": "Used for coagulation tests; the 9:1 blood-to-anticoagulant ratio is critical."
+      },
+      {
+        "name": "Fluoride-oxalate",
+        "composition": "Sodium fluoride with potassium oxalate.",
+        "note": "Inhibits glycolysis for glucose measurement; not suitable for many other chemistry tests."
+      }
+    ],
+    "procedure": [
+      "Identify the patient with two independent identifiers and check the request.",
+      "Explain the procedure, obtain consent and position the patient comfortably.",
+      "Select the vein, apply the tourniquet for less than one minute and prepare the site.",
+      "Perform venipuncture with a suitable needle and collect the required tubes in order of draw.",
+      "Release the tourniquet, withdraw the needle, apply pressure and dress the site.",
+      "Label each tube at the bedside, mix gently and record the collection time.",
+      "Transport under the specified conditions and accession the specimen."
+    ],
+    "formulas": [
+      {
+        "name": "Fasting glucose conversion",
+        "expression": "mg/dL = mmol/L × 18",
+        "note": "Use the laboratory's reference interval; conversion is not a substitute for method-specific ranges."
+      },
+      {
+        "name": "Citrate tube ratio",
+        "expression": "Blood volume ≈ 9 × citrate volume",
+        "note": "Underfilling a citrate tube prolongs clotting times falsely."
+      }
+    ],
+    "reference_ranges": [
+      {
+        "parameter": "Fasting plasma glucose",
+        "range": "70–99",
+        "unit": "mg/dL",
+        "note": "Adults; interpretation depends on the clinical context and local guideline."
+      },
+      {
+        "parameter": "Potassium",
+        "range": "3.5–5.1",
+        "unit": "mmol/L",
+        "note": "Serum or plasma; haemolysis and prolonged tourniquet time raise the result."
+      },
+      {
+        "parameter": "Haemoglobin (adult male)",
+        "range": "13.0–17.0",
+        "unit": "g/dL",
+        "note": "Reference intervals vary with age, sex, altitude and method."
+      }
+    ],
+    "clinical_significance": [
+      "A mislabelled sample can result in a wrong blood transfusion or a wrong diagnosis.",
+      "Prolonged tourniquet time falsely raises potassium, lactate and protein.",
+      "Underfilled citrate tubes falsely prolong prothrombin time and APTT.",
+      "Delayed glucose separation causes falsely low glucose because cells continue to metabolise it.",
+      "Haemolysis falsely raises potassium, LDH and AST and interferes with many colorimetric assays."
+    ],
+    "common_errors": [
+      "Pre-labelling tubes before seeing the patient.",
+      "Collecting an EDTA tube before a citrate tube and contaminating the coagulation sample.",
+      "Shaking tubes instead of gentle inversion.",
+      "Leaving the tourniquet on for several minutes.",
+      "Sending a urine sample in an unlabelled container or without the collection time."
+    ],
+    "quality_control": [
+      "Audit labelling errors and rejection rates every month.",
+      "Check tube order of draw during observed collections.",
+      "Record collection time and transport time for time-sensitive tests.",
+      "Verify that refrigerated and frozen storage is monitored with a data logger.",
+      "Review critical-value and rejection communication for closed-loop documentation."
+    ],
+    "revision_notes": [
+      "Two identifiers, label at the bedside, never pre-label.",
+      "Citrate = coagulation; EDTA = haematology; heparin = some chemistry; fluoride = glucose.",
+      "Haemolysis is the most common reason a chemistry result is misleading.",
+      "A rejected specimen must be communicated, not silently discarded."
+    ],
+    "case_questions": [
+      "A patient's fasting glucose is 3.1 mmol/L but the sample was collected 4 hours ago in a tube without fluoride. How would you interpret and act?",
+      "A citrate tube is only half filled. What result is likely and what should the laboratory do?"
+    ]
+  },
+  "exam_questions": [
+    {
+      "id": "mintro-specimen-collection-e01",
+      "question": "Describe the steps of a safe venipuncture from patient identification to labelling.",
+      "marks": 10,
+      "type": "long",
+      "answer": "Identify with two identifiers, explain and consent, prepare equipment, select vein, apply tourniquet briefly, disinfect, puncture, collect in order of draw, release tourniquet, withdraw, apply pressure, label at bedside, mix, transport and document.",
+      "bloom_level": "apply",
+      "tier": "A",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mintro-specimen-collection-e02",
+      "question": "Why is the order of draw important? Give an example of contamination.",
+      "marks": 5,
+      "type": "short",
+      "answer": "Additive from one tube can carry over into the next and alter results. For example, EDTA contamination of a citrate tube chelates calcium and falsely prolongs clotting times; potassium EDTA can falsely raise potassium.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mintro-specimen-collection-e03",
+      "question": "List five specimen rejection criteria and explain what to do when a specimen is rejected.",
+      "marks": 10,
+      "type": "long",
+      "answer": "Wrong patient/label, wrong tube, insufficient volume, exceeded stability, visible contamination or haemolysis that invalidates the test. Document the rejection, inform the clinical team promptly, request a repeat and record the incident for quality review.",
+      "bloom_level": "evaluate",
+      "tier": "A",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mintro-specimen-collection-e04",
+      "question": "How does patient preparation affect laboratory results? Give two examples.",
+      "marks": 5,
+      "type": "short",
+      "answer": "Fasting status affects glucose and lipids; posture and exercise affect potassium and creatine kinase; diurnal timing affects cortisol; drugs can interfere. Standardised preparation makes results comparable and interpretable.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "mintro-specimen-collection-q01",
+      "stem": "Which tube is used for coagulation tests?",
+      "options": [
+        "Lavender EDTA",
+        "Light blue sodium citrate",
+        "Grey fluoride-oxalate",
+        "Green heparin"
+      ],
+      "correct_index": 1,
+      "explanation": "Citrate binds calcium reversibly and preserves clotting factors for PT and APTT.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "medium",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mintro-specimen-collection-q02",
+      "stem": "Why should tubes be labelled at the bedside?",
+      "options": [
+        "To save time later",
+        "To link the specimen to the patient at the moment of collection",
+        "To avoid using a computer",
+        "To keep the label warm"
+      ],
+      "correct_index": 1,
+      "explanation": "Bedside labelling is the strongest defence against misidentification.",
+      "bloom_level": "apply",
+      "tier": "A",
+      "difficulty": "medium",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mintro-specimen-collection-q03",
+      "stem": "A prolonged tourniquet time is most likely to falsely raise which analyte?",
+      "options": [
+        "Sodium",
+        "Potassium",
+        "Chloride",
+        "Bicarbonate"
+      ],
+      "correct_index": 1,
+      "explanation": "Venous stasis and cellular leakage increase potassium; it also raises lactate and protein.",
+      "bloom_level": "apply",
+      "tier": "A",
+      "difficulty": "medium",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mintro-specimen-collection-q04",
+      "stem": "Which specimen is preferred for a fasting glucose test?",
+      "options": [
+        "Serum or fluoride-oxalate plasma collected after 8–12 hours fasting",
+        "Random urine",
+        "Whole blood in EDTA left at room temperature",
+        "Serum collected after a meal"
+      ],
+      "correct_index": 0,
+      "explanation": "Fasting serum or fluoride-oxalate plasma prevents glycolysis and reflects the fasting state.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "difficulty": "medium",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mintro-specimen-collection-q05",
+      "stem": "What is the correct action for an unlabelled specimen received in the laboratory?",
+      "options": [
+        "Label it from the request form",
+        "Reject it and request a repeat",
+        "Analyse it and label later",
+        "Store it indefinitely"
+      ],
+      "correct_index": 1,
+      "explanation": "The laboratory cannot verify identity after collection; the specimen must be rejected and recollected.",
+      "bloom_level": "evaluate",
+      "tier": "A",
+      "difficulty": "medium",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    }
+  ],
+  "viva": [
+    {
+      "id": "mintro-specimen-collection-v01",
+      "question": "Why is EDTA used for haematology?",
+      "answer": "EDTA chelates calcium and prevents clotting while preserving cell morphology for counting and blood films.",
+      "bloom_level": "understand",
+      "tier": "B"
+    },
+    {
+      "id": "mintro-specimen-collection-v02",
+      "question": "What happens if a citrate tube is underfilled?",
+      "answer": "The anticoagulant-to-blood ratio increases, calcium is over-chelated and clotting times are falsely prolonged.",
+      "bloom_level": "understand",
+      "tier": "B"
+    },
+    {
+      "id": "mintro-specimen-collection-v03",
+      "question": "How would you collect blood from a patient with difficult veins?",
+      "answer": "Use warmth, gravity and a suitable needle, consider a butterfly with a experienced colleague, limit attempts and avoid blind probing; document the procedure.",
+      "bloom_level": "understand",
+      "tier": "B"
+    },
+    {
+      "id": "mintro-specimen-collection-v04",
+      "question": "Why is a first-morning urine sample useful?",
+      "answer": "It is concentrated, acidic and less affected by recent fluid intake, making it suitable for microscopy, protein and culture.",
+      "bloom_level": "understand",
+      "tier": "B"
+    }
+  ],
+  "practicals": [
+    {
+      "id": "mintro-specimen-collection-p01",
+      "title": "Venipuncture on a training arm",
+      "aim": "Perform a simulated venipuncture with correct identification, order of draw and labelling.",
+      "principle": "Repeated deliberate practice builds safe technique before contact with patients.",
+      "requirements": "Training arm, vacutainer holder, needles, tubes, tourniquet, alcohol swabs, gauze, sharps container, labels.",
+      "reagents": [],
+      "specimen": "Not applicable",
+      "procedure": [
+        "Introduce yourself and check two identifiers on the simulated request.",
+        "Explain the procedure and obtain consent.",
+        "Apply the tourniquet, select a vein and clean the site.",
+        "Perform the puncture and collect tubes in the correct order.",
+        "Release the tourniquet, withdraw, apply pressure and label at the bedside.",
+        "Dispose of the needle immediately and document the procedure."
+      ],
+      "observation": "Correct sequence, minimal simulated pain, no needle recapping and accurate labelling.",
+      "calculation": "Not applicable",
+      "reference_range": "Not applicable",
+      "interpretation": "The attempt passes when all safety-critical steps are correct; technique improves with supervised repetition.",
+      "precautions": "Use the training arm only; never practise on a person without supervision and consent.",
+      "errors": "Tourniquet left on, wrong order of draw, unlabelled tube, needle recapping.",
+      "viva": [
+        "Which step prevents additive contamination?",
+        "How would you modify the procedure for a paediatric patient?"
+      ],
+      "safety_note": "Follow the institutional SOP, wear PPE and report any exposure immediately.",
+      "content_status": "complete"
+    }
+  ],
+  "checklist": [
+    "I can verify identity using two independent identifiers.",
+    "I can explain fasting and timing requirements for common tests.",
+    "I can select the correct tube for chemistry, haematology, coagulation and glucose.",
+    "I can list the order of draw and explain why it matters.",
+    "I can apply specimen acceptance and rejection criteria."
+  ],
+  "sources": [
+    "WHO. WHO Guidelines on Drawing Blood: Best Practices in Phlebotomy.",
+    "Clinical and Laboratory Standards Institute. GP41 Collection of Diagnostic Venous Blood Specimens.",
+    "Clinical and Laboratory Standards Institute. GP48 Essential Indicators of Blood Collection Quality."
+  ],
+  "subject_id": "mintroduction_mls"
+}

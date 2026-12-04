@@ -1,0 +1,423 @@
+{
+  "id": "mintro-what-is-mls",
+  "slug": "what-is-medical-laboratory-science",
+  "title": "What is Medical Laboratory Science?",
+  "subtitle": "The discipline, the people and the test journey from request to report",
+  "tier": "A",
+  "scope_label": "expanded",
+  "order": 1,
+  "estimated_minutes": 90,
+  "content_status": "complete",
+  "version": 1,
+  "objectives": [
+    "Define medical laboratory science and describe its role in diagnosis, treatment and prevention.",
+    "Distinguish clinical pathology from anatomic pathology and name the major laboratory disciplines.",
+    "Describe the pre-analytical, analytical and post-analytical phases of a laboratory test.",
+    "Explain the professional and ethical responsibilities of a laboratory professional.",
+    "Recognise the quality systems and accreditation standards that govern a modern laboratory."
+  ],
+  "bloom": {
+    "remember": [
+      "Define medical laboratory science and describe its role in diagnosis, treatment and prevention."
+    ],
+    "understand": [
+      "Distinguish clinical pathology from anatomic pathology and name the major laboratory disciplines."
+    ],
+    "apply": [
+      "Describe the pre-analytical, analytical and post-analytical phases of a laboratory test."
+    ],
+    "analyze": [
+      "Explain the professional and ethical responsibilities of a laboratory professional."
+    ],
+    "evaluate": [
+      "Recognise the quality systems and accreditation standards that govern a modern laboratory."
+    ],
+    "create": []
+  },
+  "topics": [
+    {
+      "id": "mintro-what-is-mls--the-laboratory-in-healthcare",
+      "slug": "the-laboratory-in-healthcare",
+      "title": "The laboratory in healthcare",
+      "tier": "A",
+      "bloom_level": "remember",
+      "summary": "How laboratory results influence clinical decisions and public health.",
+      "video_id": null
+    },
+    {
+      "id": "mintro-what-is-mls--disciplines-and-careers",
+      "slug": "disciplines-and-careers",
+      "title": "Disciplines and careers",
+      "tier": "A",
+      "bloom_level": "understand",
+      "summary": "Clinical chemistry, haematology, microbiology, immunology, transfusion, molecular and more.",
+      "video_id": null
+    },
+    {
+      "id": "mintro-what-is-mls--the-test-journey",
+      "slug": "the-test-journey",
+      "title": "The test journey",
+      "tier": "A",
+      "bloom_level": "understand",
+      "summary": "Pre-analytical, analytical and post-analytical phases and where errors occur.",
+      "video_id": null
+    },
+    {
+      "id": "mintro-what-is-mls--professionalism-and-ethics",
+      "slug": "professionalism-and-ethics",
+      "title": "Professionalism and ethics",
+      "tier": "A",
+      "bloom_level": "apply",
+      "summary": "Confidentiality, competence, consent and honest reporting.",
+      "video_id": null
+    },
+    {
+      "id": "mintro-what-is-mls--quality-and-accreditation",
+      "slug": "quality-and-accreditation",
+      "title": "Quality and accreditation",
+      "tier": "A",
+      "bloom_level": "evaluate",
+      "summary": "ISO 15189, external quality assessment and continuous improvement.",
+      "video_id": null
+    }
+  ],
+  "sections": {
+    "theory": [
+      {
+        "heading": "Why the laboratory matters",
+        "tier": "A",
+        "bloom_level": "understand",
+        "body": "Modern clinical decisions depend on laboratory information. A complete blood count can reveal anaemia or infection, a troponin result can confirm myocardial injury, and a culture can identify the organism that guides antibiotic choice. Laboratory professionals produce this information by analysing blood, urine, tissue, stool, sputum and other specimens. The work is not limited to running instruments: it includes selecting the right test, protecting specimen integrity, recognising implausible results, interpreting findings with clinical context and communicating critical values quickly. Public health laboratories extend the same skills to outbreak investigation, screening programmes and environmental monitoring. Approximately two-thirds to three-quarters of clinical decisions are influenced by laboratory data, so a small technical error can affect a large number of patients.",
+        "source": "World Health Organization. Laboratory quality management system handbook."
+      },
+      {
+        "heading": "Clinical and anatomic pathology",
+        "tier": "A",
+        "bloom_level": "understand",
+        "body": "Laboratory medicine is usually divided into clinical pathology (laboratory medicine) and anatomic pathology. Clinical pathology examines fluids and cells for biochemical, haematological, immunological and microbiological information. Anatomic pathology examines tissues and cells for structural disease, including histopathology, cytology and autopsy. Both depend on the same quality cycle: a valid request, a correctly collected and identified specimen, an appropriate analytical method, careful review and a clear report. Many hospitals organise the laboratory into sections such as clinical chemistry, haematology, blood transfusion, microbiology, immunology and molecular diagnostics. The boundaries overlap, and a patient may need results from several sections before a diagnosis is complete.",
+        "source": "Burtis CA, Bruns DE. Tietz Fundamentals of Clinical Chemistry and Molecular Diagnostics."
+      },
+      {
+        "heading": "The three phases of a test",
+        "tier": "A",
+        "bloom_level": "apply",
+        "body": "Every result passes through three phases. Pre-analytical activities happen before measurement: patient preparation, request entry, specimen collection, labelling, transport and storage. Analytical activities are the measurement itself, including calibration, quality control and instrument maintenance. Post-analytical activities include result verification, interpretation, reporting, critical-value notification and record retention. Most laboratory errors occur before the sample reaches the analyser, which is why patient identification and collection technique deserve as much attention as the instrument. A result is only as trustworthy as the weakest step in this chain.",
+        "source": "Clinical and Laboratory Standards Institute. Quality management system guidance."
+      },
+      {
+        "heading": "Professional identity and ethics",
+        "tier": "A",
+        "bloom_level": "evaluate",
+        "body": "A laboratory professional combines technical skill with judgement and integrity. Competence includes safe practice, accurate documentation, recognition of limitations and willingness to ask for help. Ethical duties include protecting confidentiality, using specimens only for the intended purpose, obtaining consent where required, avoiding conflicts of interest and reporting results honestly, even when they are unexpected. Fabricating or altering a result is never acceptable. When a mistake occurs, the priority is patient safety: report it through the incident system, notify the responsible clinician when necessary and participate in the investigation without blaming individuals.",
+        "source": "International Federation of Biomedical Laboratory Science. Code of ethics."
+      }
+    ],
+    "definitions": [
+      {
+        "term": "Medical laboratory science",
+        "definition": "The health profession concerned with the collection, processing, analysis and interpretation of biological specimens to support diagnosis, treatment, monitoring and prevention of disease."
+      },
+      {
+        "term": "Clinical pathology",
+        "definition": "The branch of laboratory medicine that examines body fluids and cells using chemistry, haematology, microbiology, immunology and molecular methods."
+      },
+      {
+        "term": "Anatomic pathology",
+        "definition": "The branch that examines the structure of tissues and cells, including histopathology, cytology and autopsy."
+      },
+      {
+        "term": "Pre-analytical phase",
+        "definition": "All steps before measurement, such as patient preparation, collection, labelling, transport and storage."
+      },
+      {
+        "term": "Critical value",
+        "definition": "A result that may indicate an immediate threat to life and requires prompt notification of the responsible clinician."
+      },
+      {
+        "term": "External quality assessment",
+        "definition": "A programme in which an external body sends unknown samples and compares a laboratory's results with peer laboratories."
+      }
+    ],
+    "diagrams": [
+      {
+        "title": "The laboratory test cycle",
+        "caption": "A result moves through three phases; most preventable errors occur in the first.",
+        "steps": [
+          "Clinician requests the correct test and the laboratory verifies the request.",
+          "Patient is prepared, identified and sampled using the approved technique.",
+          "Specimen is labelled at the bedside, transported and accessioned.",
+          "Analyser or manual method measures the analyte with calibrated quality control.",
+          "Scientist verifies the result, compares it with previous results and authorises the report.",
+          "Critical results are phoned to the clinical team and the action is documented."
+        ],
+        "source": "Original diagram for BMLT Premium Academy."
+      }
+    ],
+    "lab_principle": "A laboratory result is a chain of custody from the patient to the report. Each handover must preserve identity, integrity and traceability.",
+    "reagents": [
+      {
+        "name": "Not applicable",
+        "composition": "This chapter is conceptual.",
+        "note": "Reagents are introduced in the analytical chapters."
+      }
+    ],
+    "procedure": [
+      "Receive a test request and confirm that the patient identifiers and clinical details are complete.",
+      "Check preparation requirements, contraindications and any special collection instructions.",
+      "Collect the specimen using the approved device and technique for that test.",
+      "Label the specimen in the presence of the patient and record the collection time.",
+      "Transport the specimen under the specified conditions and accession it into the laboratory information system.",
+      "Perform the analysis with documented quality control and review the result before release.",
+      "Report the result, notify critical values and retain the records according to policy."
+    ],
+    "formulas": [
+      {
+        "name": "Turnaround time (TAT)",
+        "expression": "TAT = report time − collection time",
+        "note": "Report the median and the 90th percentile, not only the average."
+      },
+      {
+        "name": "Specimen rejection rate",
+        "expression": "Rejection rate = rejected specimens ÷ total specimens × 100",
+        "note": "Use it as a pre-analytical quality indicator."
+      }
+    ],
+    "reference_ranges": [],
+    "clinical_significance": [
+      "A delayed critical result can delay treatment of life-threatening hypoglycaemia, hyperkalaemia or severe anaemia.",
+      "A mislabelled specimen can lead to a wrong blood group or a wrong patient result; both are serious patient-safety events.",
+      "Poor collection technique causes haemolysis, which falsely raises potassium, lactate dehydrogenase and aspartate aminotransferase.",
+      "Accredited quality systems reduce variability and make results comparable between laboratories."
+    ],
+    "common_errors": [
+      "Accepting an unlabelled or incorrectly labelled specimen.",
+      "Reporting a result without checking quality control or the analyser flags.",
+      "Releasing a critical value without documenting who was informed and when.",
+      "Using an expired reagent or an uncalibrated instrument.",
+      "Discussing patient results with unauthorised people."
+    ],
+    "quality_control": [
+      "Follow the laboratory quality manual and the current standard operating procedure for every test.",
+      "Run and record internal quality control before analysing patient samples.",
+      "Review external quality assessment reports and investigate unacceptable performance.",
+      "Audit pre-analytical indicators such as labelling errors and rejection rates.",
+      "Maintain competence records, incident reports and corrective-action logs."
+    ],
+    "revision_notes": [
+      "Clinical pathology = fluids and cells; anatomic pathology = tissue structure.",
+      "Pre-analytical errors are the largest single source of laboratory error.",
+      "Critical values must be communicated and documented, not merely entered into the computer.",
+      "Accreditation is evidence that a quality system works; it is not a one-time certificate."
+    ],
+    "case_questions": [
+      "A ward sends a blood sample with the patient's name written in pencil and no collection time. What should the laboratory do and why?",
+      "A chemistry analyser prints a potassium of 7.2 mmol/L on a sample that looks haemolysed. Describe your next steps before reporting the result."
+    ]
+  },
+  "exam_questions": [
+    {
+      "id": "mintro-what-is-mls-e01",
+      "question": "Define medical laboratory science and list four major laboratory disciplines.",
+      "marks": 5,
+      "type": "short",
+      "answer": "Medical laboratory science is the health profession that collects, processes, analyses and interprets biological specimens to support diagnosis, treatment and prevention. Major disciplines include clinical chemistry, haematology, microbiology, immunology and serology, blood transfusion, histopathology, cytology and molecular diagnostics. Any four correctly named disciplines with a brief role are acceptable.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mintro-what-is-mls-e02",
+      "question": "Explain the pre-analytical, analytical and post-analytical phases and give two examples of errors in each phase.",
+      "marks": 10,
+      "type": "long",
+      "answer": "Pre-analytical: patient preparation, collection, labelling, transport. Errors include wrong tube, delayed transport and unlabelled specimen. Analytical: measurement, calibration and quality control. Errors include expired reagent, drift and instrument failure. Post-analytical: verification, reporting and critical-value notification. Errors include transcription mistakes, failure to phone a critical result and reporting to the wrong patient record.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mintro-what-is-mls-e03",
+      "question": "Why is patient confidentiality an essential part of laboratory professionalism?",
+      "marks": 5,
+      "type": "short",
+      "answer": "Laboratory data are sensitive personal health information. Unauthorised disclosure can cause stigma, discrimination and loss of trust. Professionals should share results only with authorised members of the care team, use secure systems and follow data-protection law and institutional policy.",
+      "bloom_level": "evaluate",
+      "tier": "A",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mintro-what-is-mls-e04",
+      "question": "Describe how accreditation and external quality assessment improve patient care.",
+      "marks": 10,
+      "type": "long",
+      "answer": "Accreditation requires documented processes, competent staff, validated methods, equipment management, quality control and continual improvement. External quality assessment compares results with peer laboratories and exposes systematic bias. Together they reduce error, improve comparability and give confidence to clinicians and patients.",
+      "bloom_level": "evaluate",
+      "tier": "A",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "mintro-what-is-mls-q01",
+      "stem": "Which phase of the laboratory cycle includes specimen labelling and transport?",
+      "options": [
+        "Analytical",
+        "Post-analytical",
+        "Pre-analytical",
+        "Interpretive"
+      ],
+      "correct_index": 2,
+      "explanation": "Labelling and transport happen before measurement, so they belong to the pre-analytical phase.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "medium",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mintro-what-is-mls-q02",
+      "stem": "Which discipline is most directly concerned with blood groups and cross-matching?",
+      "options": [
+        "Clinical chemistry",
+        "Blood transfusion",
+        "Histopathology",
+        "Cytology"
+      ],
+      "correct_index": 1,
+      "explanation": "Blood transfusion science covers grouping, antibody screening, cross-matching and component therapy.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "medium",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mintro-what-is-mls-q03",
+      "stem": "A critical potassium result is verified at 2 a.m. What is the most appropriate action?",
+      "options": [
+        "File it until the morning round",
+        "Phone the responsible clinician and document the notification",
+        "Repeat it only if the patient asks",
+        "Delete it because the patient is asleep"
+      ],
+      "correct_index": 1,
+      "explanation": "Critical values require prompt notification and a documented read-back, regardless of the hour.",
+      "bloom_level": "apply",
+      "tier": "A",
+      "difficulty": "medium",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mintro-what-is-mls-q04",
+      "stem": "Most preventable laboratory errors occur in which phase?",
+      "options": [
+        "Pre-analytical",
+        "Analytical",
+        "Post-analytical",
+        "All phases equally"
+      ],
+      "correct_index": 0,
+      "explanation": "Studies consistently show that the majority of errors occur before analysis, especially in collection and labelling.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "difficulty": "medium",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    },
+    {
+      "id": "mintro-what-is-mls-q05",
+      "stem": "Which statement best describes the purpose of an external quality assessment scheme?",
+      "options": [
+        "It replaces internal quality control",
+        "It compares a laboratory's performance with peer laboratories",
+        "It certifies individual staff members",
+        "It measures only turnaround time"
+      ],
+      "correct_index": 1,
+      "explanation": "EQA/proficiency testing uses unknown samples to detect systematic bias and compare performance with peers.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "difficulty": "medium",
+      "source_type": "practice_question",
+      "source_reference": "Original study material written for BMLT Premium Academy."
+    }
+  ],
+  "viva": [
+    {
+      "id": "mintro-what-is-mls-v01",
+      "question": "What is the difference between serum and plasma?",
+      "answer": "Plasma is the liquid part of anticoagulated blood; serum is the liquid that remains after blood has clotted and fibrinogen has been consumed.",
+      "bloom_level": "understand",
+      "tier": "B"
+    },
+    {
+      "id": "mintro-what-is-mls-v02",
+      "question": "Why must a specimen be labelled at the bedside?",
+      "answer": "To link the sample to the correct patient at the moment of collection and prevent misidentification.",
+      "bloom_level": "understand",
+      "tier": "B"
+    },
+    {
+      "id": "mintro-what-is-mls-v03",
+      "question": "Name three quality indicators for a clinical laboratory.",
+      "answer": "Specimen rejection rate, turnaround time, internal quality control performance, EQA performance and incident rate.",
+      "bloom_level": "understand",
+      "tier": "B"
+    },
+    {
+      "id": "mintro-what-is-mls-v04",
+      "question": "What would you do if you realised you had reported a result on the wrong patient?",
+      "answer": "Inform the supervisor immediately, document the incident, notify the clinician, correct the report and participate in the root-cause review.",
+      "bloom_level": "understand",
+      "tier": "B"
+    }
+  ],
+  "practicals": [
+    {
+      "id": "mintro-what-is-mls-p01",
+      "title": "Map a laboratory test journey",
+      "aim": "Trace one routine test from request to report and identify patient-safety controls at each step.",
+      "principle": "Process mapping makes handovers, risks and controls visible.",
+      "requirements": "A test request form, specimen tube, laboratory information system screenshot (de-identified), worksheet.",
+      "reagents": [],
+      "specimen": "Not applicable",
+      "procedure": [
+        "Choose a common test such as fasting glucose or a full blood count.",
+        "Draw the workflow from clinician request to report acknowledgement.",
+        "Mark every handover and every check of patient identity.",
+        "Identify two possible failure points and the control that prevents them.",
+        "Present the map and discuss one improvement."
+      ],
+      "observation": "A complete map with labelled handovers, controls and failure points.",
+      "calculation": "Not applicable",
+      "reference_range": "Not applicable",
+      "interpretation": "The map should show at least four handovers and a control for identity, specimen integrity and result verification.",
+      "precautions": "Use de-identified information only; never copy patient identifiers into teaching notes.",
+      "errors": "Missing handovers, controls described as people rather than actions, and no improvement suggestion.",
+      "viva": [
+        "Which step is most vulnerable to misidentification?",
+        "Which control is easiest to bypass under pressure?"
+      ],
+      "safety_note": "Follow the institutional SOP, wear PPE and report any exposure immediately.",
+      "content_status": "complete"
+    }
+  ],
+  "checklist": [
+    "I can define medical laboratory science and name its major disciplines.",
+    "I can describe the three phases of a laboratory test.",
+    "I can give examples of pre-analytical, analytical and post-analytical errors.",
+    "I can explain why confidentiality and honest reporting matter.",
+    "I can describe the purpose of accreditation and external quality assessment."
+  ],
+  "sources": [
+    "World Health Organization. Laboratory Quality Management System Handbook.",
+    "Clinical and Laboratory Standards Institute. Quality Management System guidance.",
+    "International Federation of Biomedical Laboratory Science. Code of Ethics."
+  ],
+  "subject_id": "mintroduction_mls"
+}
