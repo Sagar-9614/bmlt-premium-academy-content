@@ -1,54 +1,44 @@
 # BMLT Premium Academy — Releases
 
-This repository is **release-only**. It exists for one purpose: to publish
-student APK updates and the small manifest the installed app reads.
+This repository is the **release channel** for the BMLT Premium Academy
+Android app. It no longer holds curriculum files, content versions or build
+workflows.
 
-The curriculum is no longer stored here. Every APK contains the complete,
-verified content: 18 subjects, 112 chapters and 170 videos, fully offline.
+The complete curriculum — 18 subjects, 112 chapters and 170 verified videos —
+is bundled inside the APK, so every install works fully offline. Content
+changes now arrive only with a new app version.
 
-## Files
+## What is here
 
-| File | Purpose |
-|---|---|
-| `app-release.json` | The update manifest read by the installed student app |
-| GitHub Releases | The student APK for each version |
-
-Everything else — `curriculum.json`, `subjects/`, `version.json`, workflows and
-tools — has been removed. There are no remote content updates.
-
-## Update manifest
-
-```json
-{
-  "schema": 1,
-  "versionCode": 13,
-  "versionName": "2.5.0",
-  "apkUrl": "https://github.com/.../releases/download/v2.5.0/bmlt-premium-academy-2.5.0.apk",
-  "sha256": "…",
-  "sizeBytes": 22308673,
-  "publishedAt": "2026-12-05T10:24:08Z",
-  "notes": "What changed in this version"
-}
+```
+app-release.json    the in-app updater manifest
+README.md           this file
+Releases            the signed student APK, one asset per version
 ```
 
-The app compares `versionCode` with the installed build. If the manifest is
-newer, it downloads the APK, verifies the SHA-256 and size, then opens Android's
-installer. There is no silent install.
+`app-release.json` tells an installed app:
 
-## Publishing a new version
+- the newest `versionCode` and `versionName`,
+- the APK download URL on this repository's Releases page,
+- the APK's SHA-256 and size, which the app verifies before installing,
+- short release notes.
 
-1. Build the student APK with a higher `versionCode`.
-2. Create a GitHub Release tagged `v<versionName>`.
-3. Attach **only** the student APK to that release.
-4. Update `app-release.json` with the new version, URL, SHA-256 and size.
-5. Commit and push `main`.
+The owner admin app (`com.antigem.bmlt.admin`) is never published here. Only
+the student APK (`com.antigem.bmlt`) is attached to a public release.
 
-The owner's admin APK is never attached to a public release. It is built and
-installed separately on the owner's phone.
+## How students update
 
-## Privacy
+Open the app → Home or Settings → **App updates** → **Update**. Android shows
+its own install confirmation; nothing is installed silently.
 
-The installed app writes one small presence document per account
-(`users/{uid}`) so the owner can count signups and active students. It contains
-email, display name, timestamps, sign-in count, app version and platform.
-No lesson progress, notes, bookmarks or exam data is uploaded.
+## How the owner publishes
+
+From the Android project:
+
+```bash
+bash tools/publish_student_release.sh
+```
+
+The script builds nothing by itself unless `--build` is passed, verifies the
+package name, version code, version name, signature, size and SHA-256, uploads
+exactly one APK, then commits the refreshed `app-release.json` here.
