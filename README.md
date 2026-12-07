@@ -23,8 +23,8 @@ Releases            the signed student APK, one asset per version
 - the APK's SHA-256 and size, which the app verifies before installing,
 - short release notes.
 
-The owner admin app (`com.antigem.bmlt.admin`) is never published here. Only
-the student APK (`com.antigem.bmlt`) is attached to a public release.
+Only the student APK (`com.antigem.bmlt`) is attached to a public release.
+There is no admin app.
 
 ## How students update
 
