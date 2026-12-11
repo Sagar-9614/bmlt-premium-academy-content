@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "chapter_id": "m8-serology-techniques",
+  "title": "Serological Techniques: Agglutination, Precipitation and ELISA",
+  "subject_id": "mimmunology_serology",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "m8-serology-techniques-q01",
+      "number": 154,
+      "stem": "A sandwich ELISA is designed primarily to detect:",
+      "options": [
+        "Antigen",
+        "Antibody only",
+        "DNA",
+        "Complement"
+      ],
+      "correct_index": 0,
+      "explanation": "Capture antibody binds the antigen, a detection antibody binds a different epitope, and the enzyme substrate produces a signal proportional to antigen concentration.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

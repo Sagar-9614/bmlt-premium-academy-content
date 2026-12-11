@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "chapter_id": "m8-innate-adaptive",
+  "title": "Innate and Adaptive Immunity",
+  "subject_id": "mimmunology_serology",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "m8-innate-adaptive-q01",
+      "number": 149,
+      "stem": "Humoral immunity is mediated mainly by:",
+      "options": [
+        "Cytotoxic T cells",
+        "B cells and plasma cells",
+        "Natural killer cells",
+        "Neutrophils"
+      ],
+      "correct_index": 1,
+      "explanation": "B cells differentiate into antibody-secreting plasma cells; antibodies neutralise pathogens, activate complement and promote opsonisation.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}

@@ -1,62 +1,52 @@
-# GitHub MCQ packs
+# Chapter-wise MCQ folders
 
-The app can load extra MCQs from this folder. The bundled 281 questions stay in
-the APK; these packs are **extra** and are downloaded only when the student taps
-**Sync now** (or automatically at most once every 6 hours).
-
-After the first successful download the questions are stored in the app's local
-database **and** in app-private storage, so they keep working with no internet
-and survive app updates.
-
-## Add a pack
-
-1. Copy `_template.json` to a new file, for example `bmlt-extra-01.json`.
-2. Fill in the questions. Every question must use an existing `chapter_id` from
-   the bundled curriculum. The app reads `subject_id` from that chapter, so a
-   wrong subject can never break the database.
-3. Open `index.json` and add one entry:
-
-```json
-{
-  "id": "bmlt-extra-01",
-  "title": "BMLT Extra Practice — Haematology",
-  "file": "mcqs/bmlt-extra-01.json",
-  "chapter_id": "m1-cell-biology"
-}
-```
-
-4. Commit and push to the `main` branch. The app fetches from:
+Every chapter of the BMLT/DMLT curriculum has its own folder here:
 
 ```
-https://raw.githubusercontent.com/Sagar-9614/bmlt-premium-academy-content/main/mcqs/index.json
+mcqs/
+  index.json                 lists every chapter pack
+  m1-cell-biology/
+    questions.json           that chapter's questions
+    README.md                copy-paste AI prompt for this chapter
+  m1-blood-circulation/
+    questions.json
+    README.md
+  ... one folder per chapter ...
 ```
 
-Students tap **Exam Centre → Downloaded MCQ packs → Sync now**.
+The app downloads these folders from GitHub, stores the questions on the phone
+and keeps them **offline**. The bundled 281 questions that ship inside the APK
+stay available even if the phone never connects.
 
-## `index.json` fields
+`questions.json` in each folder starts with that chapter's questions copied from
+the bundled bank. The app skips exact duplicates, so those starters are a
+reference/backup — only **new** questions appear under *Downloaded MCQ packs*.
 
-| Field | Required | Meaning |
-|---|---|---|
-| `id` | yes | Unique pack id: letters, numbers, `-` or `_`, max 48 characters |
-| `title` | yes | Shown on the MCQ library screen |
-| `file` | yes | Path inside this repository, e.g. `mcqs/my-pack.json` |
-| `subject_id` | no | Default subject (the chapter's real subject always wins) |
-| `chapter_id` | no | Default chapter for questions that do not set one |
+## Add questions to one chapter
 
-## Pack file
+1. Open that chapter's folder, for example `mcqs/m1-cell-biology/`.
+2. Open `README.md` and copy the prompt inside the code block.
+3. Paste the prompt into ChatGPT, Gemini, Claude or any AI. Change only
+   `[NUMBER]` if you want a different number of questions.
+4. The AI returns a JSON object. Copy its `questions` array into that folder's
+   `questions.json` (keep `schema`, `chapter_id` and `title`).
+5. Commit and push to the `main` branch.
+6. In the app: **Exam Centre → Downloaded MCQ packs → Sync now**.
 
-A pack file can be a JSON object with a `questions` array (recommended) or a
-bare JSON array of questions.
+The app checks all chapter folders, imports the non-empty ones, and shows only
+packs that contain questions. A failed download never deletes the last working
+offline copy.
+
+## `questions.json` format
 
 ```json
 {
   "schema": 1,
-  "pack_id": "bmlt-extra-01",
-  "title": "BMLT Extra Practice — Haematology",
   "chapter_id": "m1-cell-biology",
+  "title": "Cell Biology",
   "questions": [
     {
-      "id": "q1",
+      "id": "ai-01",
       "stem": "Which stain is used for reticulocyte counting?",
       "options": [
         "New methylene blue",
@@ -73,27 +63,46 @@ bare JSON array of questions.
 }
 ```
 
-### Question fields
-
 | Field | Required | Notes |
 |---|---|---|
 | `stem` | yes | The question text. `question` is accepted as an alias. |
 | `options` | yes | 2–10 non-empty strings |
 | `correct_index` | yes | Zero-based index into `options` |
-| `id` | no | Unique inside the pack; the app prefixes it with `gh-<pack>-` |
-| `chapter_id` | no | Falls back to the pack/index default |
-| `subject_id` | no | Ignored when it conflicts with the chapter |
+| `id` | no | Unique inside the folder; the app prefixes it |
+| `chapter_id` | no | Falls back to the folder/index chapter |
 | `explanation` | no | Shown during solution review |
-| `difficulty` | no | `easy`, `medium` or `hard` (default `medium`) |
-| `number` | no | Custom number shown in the runner; `0` uses the position |
+| `difficulty` | no | `easy`, `medium` or `hard` |
 | `marks` | no | 1–10 (default `1`) |
 
-## Limits and safety
+## `index.json`
 
-- Maximum 50 packs, 500 questions per pack, 2 MB per pack file.
-- Invalid questions are skipped; a pack with no valid questions is still shown
-  with **0 questions** so the owner notices it.
-- A failed download never deletes the working offline copy. Only a complete,
-  successful sync replaces the downloaded questions.
-- Removing a pack from `index.json` and syncing again removes its questions from
-  the app (past attempt scores are kept).
+`index.json` already lists all 112 chapter folders with their `file` path and the
+number of starter questions. You normally do **not** need to edit it. If you add
+a new chapter folder, add one entry:
+
+```json
+{
+  "id": "chapter-id",
+  "title": "Chapter title · Subject",
+  "file": "mcqs/chapter-id/questions.json",
+  "subject_id": "subject-id",
+  "chapter_id": "chapter-id"
+}
+```
+
+## Limits and validation
+
+- Maximum 200 packs, 500 questions per pack, 2 MB per file.
+- Invalid questions are skipped; other packs still download.
+- A complete successful sync replaces the downloaded questions. Removing all
+  questions from a folder and syncing again removes that pack from the app
+  (past attempt scores are kept).
+- Before pushing, validate the repository:
+
+```bash
+python3 tools/validate_mcq_pack.py content-repo/mcqs/index.json
+```
+
+The `tools/scaffold_chapter_mcqs.py` script created this structure. Running it
+again with `--force` overwrites the folder files, so do not use it after you
+start editing questions.

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "chapter_id": "m2-liver-proteins",
+  "title": "Proteins, Liver Function and Plasma Enzymes",
+  "subject_id": "mclinical_biochemistry",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "m2-liver-proteins-q01",
+      "number": 68,
+      "stem": "Which pattern of liver enzymes is most typical of cholestasis?",
+      "options": [
+        "ALT and AST predominant",
+        "ALP and GGT predominant",
+        "Isolated low albumin",
+        "Isolated raised creatine kinase"
+      ],
+      "correct_index": 1,
+      "explanation": "Cholestasis raises alkaline phosphatase and gamma-glutamyl transferase, often with conjugated hyperbilirubinaemia; transaminases may rise only mildly.",
+      "bloom_level": "analyze",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

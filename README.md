@@ -12,14 +12,15 @@ changes now arrive only with a new app version.
 
 ```
 app-release.json    the in-app updater manifest
-mcqs/               owner-uploaded MCQ packs (downloaded and cached offline)
+mcqs/               one folder per chapter, each with questions + AI prompt
 README.md           this file
 Releases            the signed student APK, one asset per version
 ```
 
-`mcqs/index.json` lists the extra question packs. The app downloads a pack once,
-stores it locally, and then serves it offline. See `mcqs/README.md` for the file
-format and upload steps.
+`mcqs/index.json` lists the 112 chapter folders. Each folder contains its own
+`questions.json` and a README with a copy-paste AI prompt. The app downloads a
+folder once, stores it locally, and then serves it offline. See `mcqs/README.md`
+for the format and upload steps.
 
 `app-release.json` tells an installed app:
 

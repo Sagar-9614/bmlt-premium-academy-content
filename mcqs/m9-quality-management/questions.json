@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "chapter_id": "m9-quality-management",
+  "title": "Quality Management Systems and Accreditation",
+  "subject_id": "mlaboratory_management",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "m9-quality-management-q01",
+      "number": 164,
+      "stem": "ISO 15189 is the international standard for:",
+      "options": [
+        "Food testing laboratories",
+        "Medical laboratories",
+        "Blood banks only",
+        "Research laboratories"
+      ],
+      "correct_index": 1,
+      "explanation": "ISO 15189 specifies quality and competence requirements for medical laboratories, covering pre-analytical, analytical and post-analytical processes.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}

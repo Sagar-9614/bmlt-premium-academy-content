@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "chapter_id": "mintro-laboratory-safety",
+  "title": "Laboratory Safety and Biosecurity",
+  "subject_id": "mintroduction_mls",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "mintro-laboratory-safety-q01",
+      "number": 187,
+      "stem": "Which control is highest in the hierarchy of controls?",
+      "options": [
+        "PPE",
+        "Elimination",
+        "Training",
+        "Signage"
+      ],
+      "correct_index": 1,
+      "explanation": "Elimination removes the hazard entirely and is the most reliable control.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mintro-laboratory-safety-q02",
+      "number": 188,
+      "stem": "Which disinfectant is commonly used for a blood spill on a bench?",
+      "options": [
+        "70% ethanol",
+        "Freshly prepared 0.5% sodium hypochlorite",
+        "Distilled water",
+        "Mineral oil"
+      ],
+      "correct_index": 1,
+      "explanation": "Hypochlorite 0.5% is recommended for blood and body-fluid spills; ethanol is flammable and less effective in the presence of organic matter.",
+      "bloom_level": "apply",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mintro-laboratory-safety-q03",
+      "number": 189,
+      "stem": "What should you do first after a needlestick injury?",
+      "options": [
+        "Ignore it if there is no bleeding",
+        "Wash the wound with soap and water and report immediately",
+        "Suck the wound",
+        "Apply bleach directly to the wound"
+      ],
+      "correct_index": 1,
+      "explanation": "Wash with soap and water, encourage bleeding if appropriate, report immediately and seek post-exposure assessment. Do not apply caustic agents.",
+      "bloom_level": "apply",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mintro-laboratory-safety-q04",
+      "number": 190,
+      "stem": "BSL-2 differs from BSL-1 mainly by adding:",
+      "options": [
+        "No precautions",
+        "Restricted access, biological safety cabinet for aerosols and autoclave access",
+        "A sealed positive-pressure suit",
+        "Only a fire extinguisher"
+      ],
+      "correct_index": 1,
+      "explanation": "BSL-2 adds access control, aerosol containment and decontamination capability for moderate-risk agents.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mintro-laboratory-safety-q05",
+      "number": 191,
+      "stem": "Which item belongs in a sharps container?",
+      "options": [
+        "Used gloves",
+        "Blood-soaked gauze",
+        "Needle",
+        "Paper towel"
+      ],
+      "correct_index": 2,
+      "explanation": "Needles and other sharps go into a rigid puncture-resistant container. Soft waste goes into the infectious-waste bag.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

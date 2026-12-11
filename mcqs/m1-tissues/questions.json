@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "chapter_id": "m1-tissues",
+  "title": "Tissues",
+  "subject_id": "m1-anatomy-physiology",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "m1-tissues-q01",
+      "number": 7,
+      "stem": "Alveoli are lined predominantly by which epithelium?",
+      "options": [
+        "Simple squamous epithelium",
+        "Stratified squamous epithelium",
+        "Simple cuboidal epithelium",
+        "Transitional epithelium"
+      ],
+      "correct_index": 0,
+      "explanation": "A thin simple squamous lining minimises diffusion distance for gas exchange.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "m1-tissues-q02",
+      "number": 8,
+      "stem": "The main tensile fibre of connective tissue is:",
+      "options": [
+        "Elastin",
+        "Type I collagen",
+        "Reticulin",
+        "Keratin"
+      ],
+      "correct_index": 1,
+      "explanation": "Type I collagen provides high tensile strength in tendons, ligaments, bone and dermis.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "m1-tissues-q03",
+      "number": 9,
+      "stem": "Intercalated discs are characteristic of:",
+      "options": [
+        "Skeletal muscle",
+        "Cardiac muscle",
+        "Smooth muscle",
+        "Nervous tissue"
+      ],
+      "correct_index": 1,
+      "explanation": "Intercalated discs contain desmosomes and gap junctions that mechanically and electrically couple cardiac myocytes.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "m1-tissues-q04",
+      "number": 10,
+      "stem": "Which epithelium allows distension of the urinary bladder?",
+      "options": [
+        "Simple columnar",
+        "Stratified squamous",
+        "Transitional epithelium",
+        "Pseudostratified ciliated columnar"
+      ],
+      "correct_index": 2,
+      "explanation": "Transitional epithelium has umbrella cells and can stretch as the bladder fills.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "m1-tissues-q05",
+      "number": 11,
+      "stem": "In routine H&E staining, nuclei appear blue-purple mainly because haematoxylin binds:",
+      "options": [
+        "Collagen",
+        "DNA and RNA",
+        "Cytoplasmic proteins",
+        "Lipid droplets"
+      ],
+      "correct_index": 1,
+      "explanation": "Haematoxylin is a basic dye that binds acidic nucleic acids, staining nuclei blue-purple.",
+      "bloom_level": "apply",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

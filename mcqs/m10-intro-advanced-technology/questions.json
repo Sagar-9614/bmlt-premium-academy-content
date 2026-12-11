@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "chapter_id": "m10-intro-advanced-technology",
+  "title": "Introduction to Advanced Laboratory Technology",
+  "subject_id": "madvanced_instrumentation",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "m10-intro-advanced-technology-q01",
+      "number": 177,
+      "stem": "The limit of detection of an assay is:",
+      "options": [
+        "The highest measurable concentration",
+        "The lowest concentration that can be reliably distinguished from zero",
+        "The normal reference limit",
+        "The concentration at which precision is worst"
+      ],
+      "correct_index": 1,
+      "explanation": "The limit of detection is the lowest analyte concentration with a signal distinguishable from the blank, usually with acceptable false-positive and false-negative rates.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

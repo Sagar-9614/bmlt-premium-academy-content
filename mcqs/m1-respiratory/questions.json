@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "chapter_id": "m1-respiratory",
+  "title": "Respiratory System",
+  "subject_id": "m1-anatomy-physiology",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "m1-respiratory-q01",
+      "number": 24,
+      "stem": "Surfactant is produced by:",
+      "options": [
+        "Type I pneumocytes",
+        "Type II pneumocytes",
+        "Alveolar macrophages",
+        "Ciliated columnar cells"
+      ],
+      "correct_index": 1,
+      "explanation": "Type II pneumocytes synthesise and secrete surfactant, which reduces alveolar surface tension.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "m1-respiratory-q02",
+      "number": 25,
+      "stem": "The main muscle of quiet inspiration is the:",
+      "options": [
+        "Diaphragm",
+        "Rectus abdominis",
+        "Internal intercostal muscle",
+        "Sternocleidomastoid"
+      ],
+      "correct_index": 0,
+      "explanation": "Diaphragmatic contraction increases thoracic volume and is responsible for most quiet inspiration.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "m1-respiratory-q03",
+      "number": 26,
+      "stem": "Most carbon dioxide in blood is transported as:",
+      "options": [
+        "Dissolved CO2",
+        "Carbamino haemoglobin",
+        "Bicarbonate",
+        "Carbonic acid"
+      ],
+      "correct_index": 2,
+      "explanation": "About 70% of carbon dioxide is carried as bicarbonate produced by carbonic anhydrase in red cells.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "m1-respiratory-q04",
+      "number": 27,
+      "stem": "An FEV1/FVC ratio of 0.55 most suggests:",
+      "options": [
+        "Restrictive disease",
+        "Obstructive disease",
+        "Normal lung function",
+        "Pulmonary embolism"
+      ],
+      "correct_index": 1,
+      "explanation": "A reduced ratio indicates airflow obstruction; restriction usually preserves or raises the ratio.",
+      "bloom_level": "apply",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "m1-respiratory-q05",
+      "number": 28,
+      "stem": "Hyperventilation typically causes:",
+      "options": [
+        "Raised PaCO2 and acidosis",
+        "Lowered PaCO2 and alkalosis",
+        "Raised bicarbonate and acidosis",
+        "No change in pH"
+      ],
+      "correct_index": 1,
+      "explanation": "Increased ventilation removes CO2, lowering PaCO2 and raising pH (respiratory alkalosis).",
+      "bloom_level": "apply",
+      "tier": "A",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "m1-respiratory-q06",
+      "number": 29,
+      "stem": "Which change shifts the oxygen-haemoglobin dissociation curve to the right?",
+      "options": [
+        "Alkalosis",
+        "Hypothermia",
+        "Increased 2,3-BPG",
+        "Decreased PaCO2"
+      ],
+      "correct_index": 2,
+      "explanation": "Increased 2,3-BPG, acidosis, hypercapnia and fever shift the curve right, reducing affinity and releasing oxygen to tissues.",
+      "bloom_level": "analyze",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

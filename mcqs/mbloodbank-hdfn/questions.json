@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "chapter_id": "mbloodbank-hdfn",
+  "title": "Haemolytic Disease of the Fetus and Newborn",
+  "subject_id": "mblood_banking_transfusion",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "mbloodbank-hdfn-q01",
+      "number": 138,
+      "stem": "Which antibody class crosses the placenta and causes HDFN?",
+      "options": [
+        "IgM",
+        "IgG",
+        "IgA",
+        "IgE"
+      ],
+      "correct_index": 1,
+      "explanation": "IgG crosses the placenta; IgM does not.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mbloodbank-hdfn-q02",
+      "number": 139,
+      "stem": "The Kleihauer-Betke test estimates:",
+      "options": [
+        "Fetal anaemia",
+        "Fetomaternal haemorrhage",
+        "Maternal antibody titre",
+        "Neonatal bilirubin"
+      ],
+      "correct_index": 1,
+      "explanation": "It counts fetal cells in maternal blood.",
+      "bloom_level": "apply",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mbloodbank-hdfn-q03",
+      "number": 140,
+      "stem": "Anti-D prophylaxis is given to:",
+      "options": [
+        "All pregnant women",
+        "Unsensitised RhD-negative women",
+        "RhD-positive women",
+        "Only women with anti-D"
+      ],
+      "correct_index": 1,
+      "explanation": "It prevents sensitisation in RhD-negative women who are not already sensitised.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mbloodbank-hdfn-q04",
+      "number": 141,
+      "stem": "Which antibody can cause severe HDFN at a low titre?",
+      "options": [
+        "Anti-K",
+        "Anti-A",
+        "Anti-B",
+        "Anti-I"
+      ],
+      "correct_index": 0,
+      "explanation": "Anti-K can cause severe fetal anaemia even at low titres.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mbloodbank-hdfn-q05",
+      "number": 142,
+      "stem": "A positive direct antiglobulin test on cord blood indicates:",
+      "options": [
+        "Maternal antibodies on fetal red cells",
+        "Fetal infection only",
+        "A clotting defect",
+        "Iron deficiency"
+      ],
+      "correct_index": 0,
+      "explanation": "DAT detects antibody or complement on red cells.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

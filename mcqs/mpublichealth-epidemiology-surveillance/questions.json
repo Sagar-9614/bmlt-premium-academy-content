@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "chapter_id": "mpublichealth-epidemiology-surveillance",
+  "title": "Epidemiology and Disease Surveillance",
+  "subject_id": "mpublic_health_laboratory",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "mpublichealth-epidemiology-surveillance-q01",
+      "number": 262,
+      "stem": "The number of new cases in a period is:",
+      "options": [
+        "Prevalence",
+        "Incidence",
+        "Case fatality",
+        "Attack rate"
+      ],
+      "correct_index": 1,
+      "explanation": "Incidence counts new cases over time.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mpublichealth-epidemiology-surveillance-q02",
+      "number": 263,
+      "stem": "An epidemic curve plots:",
+      "options": [
+        "Cases by age",
+        "Cases over time",
+        "Costs",
+        "Bed occupancy"
+      ],
+      "correct_index": 1,
+      "explanation": "The curve shows the distribution of cases over time.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mpublichealth-epidemiology-surveillance-q03",
+      "number": 264,
+      "stem": "Which surveillance type uses selected sites?",
+      "options": [
+        "Passive",
+        "Sentinel",
+        "Syndromic",
+        "Active"
+      ],
+      "correct_index": 1,
+      "explanation": "Sentinel surveillance uses selected providers or sites.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mpublichealth-epidemiology-surveillance-q04",
+      "number": 265,
+      "stem": "A low-prevalence screening programme is likely to have:",
+      "options": [
+        "A high PPV",
+        "A low PPV",
+        "No false positives",
+        "Perfect specificity"
+      ],
+      "correct_index": 1,
+      "explanation": "With low prevalence, even a specific test produces many false positives relative to true positives.",
+      "bloom_level": "evaluate",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mpublichealth-epidemiology-surveillance-q05",
+      "number": 266,
+      "stem": "Which is the first step in an outbreak investigation?",
+      "options": [
+        "Immediately close the school",
+        "Verify the diagnosis and the outbreak",
+        "Publish a paper",
+        "Stop all testing"
+      ],
+      "correct_index": 1,
+      "explanation": "Verification prevents investigating a false alarm.",
+      "bloom_level": "apply",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

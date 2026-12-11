@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "chapter_id": "m7-transfusion-reactions",
+  "title": "Transfusion Reactions and Haemovigilance",
+  "subject_id": "mblood_banking_transfusion",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "m7-transfusion-reactions-q01",
+      "number": 135,
+      "stem": "The first action when an acute haemolytic transfusion reaction is suspected is to:",
+      "options": [
+        "Slow the transfusion",
+        "Stop the transfusion and maintain intravenous access",
+        "Give antihistamine",
+        "Collect a urine sample"
+      ],
+      "correct_index": 1,
+      "explanation": "Stop the transfusion immediately, keep the line open with saline, check patient identification and notify the blood bank and clinician; resuscitation and investigation follow.",
+      "bloom_level": "apply",
+      "tier": "A",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}

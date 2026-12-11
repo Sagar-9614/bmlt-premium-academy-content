@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "chapter_id": "m2-lipid-disorders",
+  "title": "Lipid Metabolism and Dyslipidaemias",
+  "subject_id": "mclinical_biochemistry",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "m2-lipid-disorders-q01",
+      "number": 67,
+      "stem": "The Friedewald formula for LDL cholesterol is invalid when triglycerides exceed approximately:",
+      "options": [
+        "150 mg/dL",
+        "200 mg/dL",
+        "400 mg/dL",
+        "1000 mg/dL"
+      ],
+      "correct_index": 2,
+      "explanation": "The Friedewald equation assumes a fixed triglyceride-to-VLDL-cholesterol ratio and is unreliable when triglycerides exceed about 400 mg/dL; direct LDL or non-HDL cholesterol is then preferred.",
+      "bloom_level": "apply",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

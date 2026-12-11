@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "chapter_id": "m3-haemoglobin",
+  "title": "Haemoglobin: Structure, Function and Synthesis",
+  "subject_id": "mhematology",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "m3-haemoglobin-q01",
+      "number": 80,
+      "stem": "Which haemoglobin is the major adult form?",
+      "options": [
+        "HbA (alpha2 beta2)",
+        "HbA2 (alpha2 delta2)",
+        "HbF (alpha2 gamma2)",
+        "HbH (beta4)"
+      ],
+      "correct_index": 0,
+      "explanation": "HbA constitutes about 95-97% of adult haemoglobin; HbA2 is about 2-3% and HbF under 1% in healthy adults.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}

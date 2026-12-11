@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "chapter_id": "m8-complement",
+  "title": "Complement System and Immune Responses",
+  "subject_id": "mimmunology_serology",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "m8-complement-q01",
+      "number": 151,
+      "stem": "C3 deficiency most strongly predisposes to infection with:",
+      "options": [
+        "Encapsulated bacteria",
+        "Mycobacteria",
+        "Fungi",
+        "Viruses"
+      ],
+      "correct_index": 0,
+      "explanation": "C3 is central to opsonisation, so deficiency impairs clearance of encapsulated organisms such as pneumococci and meningococci; terminal component deficiency particularly predisposes to Neisseria.",
+      "bloom_level": "analyze",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

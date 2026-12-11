@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "chapter_id": "mintro-what-is-mls",
+  "title": "What is Medical Laboratory Science?",
+  "subject_id": "mintroduction_mls",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "mintro-what-is-mls-q01",
+      "number": 182,
+      "stem": "Which phase of the laboratory cycle includes specimen labelling and transport?",
+      "options": [
+        "Analytical",
+        "Post-analytical",
+        "Pre-analytical",
+        "Interpretive"
+      ],
+      "correct_index": 2,
+      "explanation": "Labelling and transport happen before measurement, so they belong to the pre-analytical phase.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mintro-what-is-mls-q02",
+      "number": 183,
+      "stem": "Which discipline is most directly concerned with blood groups and cross-matching?",
+      "options": [
+        "Clinical chemistry",
+        "Blood transfusion",
+        "Histopathology",
+        "Cytology"
+      ],
+      "correct_index": 1,
+      "explanation": "Blood transfusion science covers grouping, antibody screening, cross-matching and component therapy.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mintro-what-is-mls-q03",
+      "number": 184,
+      "stem": "A critical potassium result is verified at 2 a.m. What is the most appropriate action?",
+      "options": [
+        "File it until the morning round",
+        "Phone the responsible clinician and document the notification",
+        "Repeat it only if the patient asks",
+        "Delete it because the patient is asleep"
+      ],
+      "correct_index": 1,
+      "explanation": "Critical values require prompt notification and a documented read-back, regardless of the hour.",
+      "bloom_level": "apply",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mintro-what-is-mls-q04",
+      "number": 185,
+      "stem": "Most preventable laboratory errors occur in which phase?",
+      "options": [
+        "Pre-analytical",
+        "Analytical",
+        "Post-analytical",
+        "All phases equally"
+      ],
+      "correct_index": 0,
+      "explanation": "Studies consistently show that the majority of errors occur before analysis, especially in collection and labelling.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mintro-what-is-mls-q05",
+      "number": 186,
+      "stem": "Which statement best describes the purpose of an external quality assessment scheme?",
+      "options": [
+        "It replaces internal quality control",
+        "It compares a laboratory's performance with peer laboratories",
+        "It certifies individual staff members",
+        "It measures only turnaround time"
+      ],
+      "correct_index": 1,
+      "explanation": "EQA/proficiency testing uses unknown samples to detect systematic bias and compare performance with peers.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

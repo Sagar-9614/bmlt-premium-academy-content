@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "chapter_id": "m7-other-blood-groups",
+  "title": "Other Blood Group Systems and Antibody Screening",
+  "subject_id": "mblood_banking_transfusion",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "m7-other-blood-groups-q01",
+      "number": 133,
+      "stem": "Which antibody is classically associated with a delayed haemolytic transfusion reaction?",
+      "options": [
+        "Anti-A",
+        "Anti-Jka",
+        "Anti-I",
+        "Anti-P"
+      ],
+      "correct_index": 1,
+      "explanation": "Anti-Jka (Kidd system) is notorious for evanescence and can cause delayed haemolytic reactions when a subsequent transfusion exposes the patient to Jka-positive cells.",
+      "bloom_level": "analyze",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

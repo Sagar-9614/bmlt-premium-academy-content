@@ -1,6 +1,903 @@
 {
   "schema": 1,
-  "version": "2026-12-11.1",
-  "note": "List every MCQ pack here. Add the JSON file in this mcqs/ folder, then add an entry below. The app downloads these files once and keeps them offline.",
-  "packs": []
+  "version": "2026-12-11.2",
+  "note": "One folder per chapter. Fill a chapter folder with questions, push, then open the app and tap Sync now.",
+  "packs": [
+    {
+      "id": "m1-cell-biology",
+      "title": "Cell Biology · Human Anatomy and Physiology",
+      "file": "mcqs/m1-cell-biology/questions.json",
+      "subject_id": "m1-anatomy-physiology",
+      "chapter_id": "m1-cell-biology",
+      "questions": 6
+    },
+    {
+      "id": "m1-tissues",
+      "title": "Tissues · Human Anatomy and Physiology",
+      "file": "mcqs/m1-tissues/questions.json",
+      "subject_id": "m1-anatomy-physiology",
+      "chapter_id": "m1-tissues",
+      "questions": 5
+    },
+    {
+      "id": "m1-blood-circulation",
+      "title": "Blood and Circulation · Human Anatomy and Physiology",
+      "file": "mcqs/m1-blood-circulation/questions.json",
+      "subject_id": "m1-anatomy-physiology",
+      "chapter_id": "m1-blood-circulation",
+      "questions": 6
+    },
+    {
+      "id": "m1-cardiovascular",
+      "title": "Cardiovascular System · Human Anatomy and Physiology",
+      "file": "mcqs/m1-cardiovascular/questions.json",
+      "subject_id": "m1-anatomy-physiology",
+      "chapter_id": "m1-cardiovascular",
+      "questions": 6
+    },
+    {
+      "id": "m1-respiratory",
+      "title": "Respiratory System · Human Anatomy and Physiology",
+      "file": "mcqs/m1-respiratory/questions.json",
+      "subject_id": "m1-anatomy-physiology",
+      "chapter_id": "m1-respiratory",
+      "questions": 6
+    },
+    {
+      "id": "m1-digestive",
+      "title": "Digestive System · Human Anatomy and Physiology",
+      "file": "mcqs/m1-digestive/questions.json",
+      "subject_id": "m1-anatomy-physiology",
+      "chapter_id": "m1-digestive",
+      "questions": 6
+    },
+    {
+      "id": "m1-renal-urinary",
+      "title": "Renal and Urinary System · Human Anatomy and Physiology",
+      "file": "mcqs/m1-renal-urinary/questions.json",
+      "subject_id": "m1-anatomy-physiology",
+      "chapter_id": "m1-renal-urinary",
+      "questions": 6
+    },
+    {
+      "id": "m1-nervous",
+      "title": "Nervous System · Human Anatomy and Physiology",
+      "file": "mcqs/m1-nervous/questions.json",
+      "subject_id": "m1-anatomy-physiology",
+      "chapter_id": "m1-nervous",
+      "questions": 5
+    },
+    {
+      "id": "m1-endocrine",
+      "title": "Endocrine System · Human Anatomy and Physiology",
+      "file": "mcqs/m1-endocrine/questions.json",
+      "subject_id": "m1-anatomy-physiology",
+      "chapter_id": "m1-endocrine",
+      "questions": 6
+    },
+    {
+      "id": "m1-reproductive",
+      "title": "Reproductive System · Human Anatomy and Physiology",
+      "file": "mcqs/m1-reproductive/questions.json",
+      "subject_id": "m1-anatomy-physiology",
+      "chapter_id": "m1-reproductive",
+      "questions": 6
+    },
+    {
+      "id": "m1-lymphatic-immune",
+      "title": "Lymphatic and Immune Structures · Human Anatomy and Physiology",
+      "file": "mcqs/m1-lymphatic-immune/questions.json",
+      "subject_id": "m1-anatomy-physiology",
+      "chapter_id": "m1-lymphatic-immune",
+      "questions": 6
+    },
+    {
+      "id": "m2-introduction-specimens",
+      "title": "Introduction, Specimens and Analytical Principles · Clinical Biochemistry",
+      "file": "mcqs/m2-introduction-specimens/questions.json",
+      "subject_id": "mclinical_biochemistry",
+      "chapter_id": "m2-introduction-specimens",
+      "questions": 1
+    },
+    {
+      "id": "m2-carbohydrate-diabetes",
+      "title": "Carbohydrate Metabolism and Diabetes Mellitus · Clinical Biochemistry",
+      "file": "mcqs/m2-carbohydrate-diabetes/questions.json",
+      "subject_id": "mclinical_biochemistry",
+      "chapter_id": "m2-carbohydrate-diabetes",
+      "questions": 1
+    },
+    {
+      "id": "m2-lipid-disorders",
+      "title": "Lipid Metabolism and Dyslipidaemias · Clinical Biochemistry",
+      "file": "mcqs/m2-lipid-disorders/questions.json",
+      "subject_id": "mclinical_biochemistry",
+      "chapter_id": "m2-lipid-disorders",
+      "questions": 1
+    },
+    {
+      "id": "m2-liver-proteins",
+      "title": "Proteins, Liver Function and Plasma Enzymes · Clinical Biochemistry",
+      "file": "mcqs/m2-liver-proteins/questions.json",
+      "subject_id": "mclinical_biochemistry",
+      "chapter_id": "m2-liver-proteins",
+      "questions": 1
+    },
+    {
+      "id": "m2-renal-electrolytes-acidbase",
+      "title": "Renal Function, Electrolytes and Acid-Base Balance · Clinical Biochemistry",
+      "file": "mcqs/m2-renal-electrolytes-acidbase/questions.json",
+      "subject_id": "mclinical_biochemistry",
+      "chapter_id": "m2-renal-electrolytes-acidbase",
+      "questions": 1
+    },
+    {
+      "id": "m2-enzymes-cardiac-endocrine",
+      "title": "Enzymes, Cardiac Markers and Endocrinology · Clinical Biochemistry",
+      "file": "mcqs/m2-enzymes-cardiac-endocrine/questions.json",
+      "subject_id": "mclinical_biochemistry",
+      "chapter_id": "m2-enzymes-cardiac-endocrine",
+      "questions": 1
+    },
+    {
+      "id": "m2-tdm-toxicology",
+      "title": "Therapeutic Drug Monitoring and Toxicology · Clinical Biochemistry",
+      "file": "mcqs/m2-tdm-toxicology/questions.json",
+      "subject_id": "mclinical_biochemistry",
+      "chapter_id": "m2-tdm-toxicology",
+      "questions": 1
+    },
+    {
+      "id": "m2-automation-quality",
+      "title": "Automation, Quality Control and Laboratory Informatics · Clinical Biochemistry",
+      "file": "mcqs/m2-automation-quality/questions.json",
+      "subject_id": "mclinical_biochemistry",
+      "chapter_id": "m2-automation-quality",
+      "questions": 1
+    },
+    {
+      "id": "mbiochem-tumour-markers",
+      "title": "Tumour Markers and Clinical Applications · Clinical Biochemistry",
+      "file": "mcqs/mbiochem-tumour-markers/questions.json",
+      "subject_id": "mclinical_biochemistry",
+      "chapter_id": "mbiochem-tumour-markers",
+      "questions": 5
+    },
+    {
+      "id": "m3-introduction-haematology",
+      "title": "Introduction to Haematology and Specimen Collection · Hematology",
+      "file": "mcqs/m3-introduction-haematology/questions.json",
+      "subject_id": "mhematology",
+      "chapter_id": "m3-introduction-haematology",
+      "questions": 1
+    },
+    {
+      "id": "m3-haemopoiesis-erythropoiesis",
+      "title": "Haemopoiesis and Erythropoiesis · Hematology",
+      "file": "mcqs/m3-haemopoiesis-erythropoiesis/questions.json",
+      "subject_id": "mhematology",
+      "chapter_id": "m3-haemopoiesis-erythropoiesis",
+      "questions": 1
+    },
+    {
+      "id": "m3-haemoglobin",
+      "title": "Haemoglobin: Structure, Function and Synthesis · Hematology",
+      "file": "mcqs/m3-haemoglobin/questions.json",
+      "subject_id": "mhematology",
+      "chapter_id": "m3-haemoglobin",
+      "questions": 1
+    },
+    {
+      "id": "m3-red-cell-indices-anaemias",
+      "title": "Red Cell Indices, Morphology and Anaemias · Hematology",
+      "file": "mcqs/m3-red-cell-indices-anaemias/questions.json",
+      "subject_id": "mhematology",
+      "chapter_id": "m3-red-cell-indices-anaemias",
+      "questions": 1
+    },
+    {
+      "id": "m3-leucocytes",
+      "title": "White Blood Cells and Leucocyte Disorders · Hematology",
+      "file": "mcqs/m3-leucocytes/questions.json",
+      "subject_id": "mhematology",
+      "chapter_id": "m3-leucocytes",
+      "questions": 1
+    },
+    {
+      "id": "m3-platelets-haemostasis",
+      "title": "Platelets and Primary Haemostasis · Hematology",
+      "file": "mcqs/m3-platelets-haemostasis/questions.json",
+      "subject_id": "mhematology",
+      "chapter_id": "m3-platelets-haemostasis",
+      "questions": 1
+    },
+    {
+      "id": "m3-coagulation-fibrinolysis",
+      "title": "Coagulation, Fibrinolysis and Anticoagulant Therapy · Hematology",
+      "file": "mcqs/m3-coagulation-fibrinolysis/questions.json",
+      "subject_id": "mhematology",
+      "chapter_id": "m3-coagulation-fibrinolysis",
+      "questions": 1
+    },
+    {
+      "id": "m3-haematology-automation-qc",
+      "title": "Automation and Quality Control in Haematology · Hematology",
+      "file": "mcqs/m3-haematology-automation-qc/questions.json",
+      "subject_id": "mhematology",
+      "chapter_id": "m3-haematology-automation-qc",
+      "questions": 1
+    },
+    {
+      "id": "mhematology-haemoglobinopathies-thalassaemias",
+      "title": "Haemoglobinopathies and Thalassaemias · Hematology",
+      "file": "mcqs/mhematology-haemoglobinopathies-thalassaemias/questions.json",
+      "subject_id": "mhematology",
+      "chapter_id": "mhematology-haemoglobinopathies-thalassaemias",
+      "questions": 5
+    },
+    {
+      "id": "mhematology-thrombotic-platelet-function",
+      "title": "Thrombotic Disorders and Platelet Function Testing · Hematology",
+      "file": "mcqs/mhematology-thrombotic-platelet-function/questions.json",
+      "subject_id": "mhematology",
+      "chapter_id": "mhematology-thrombotic-platelet-function",
+      "questions": 5
+    },
+    {
+      "id": "m4-introduction-clinical-pathology",
+      "title": "Introduction to Clinical Pathology and Specimen Collection · Clinical Pathology",
+      "file": "mcqs/m4-introduction-clinical-pathology/questions.json",
+      "subject_id": "mclinical_pathology",
+      "chapter_id": "m4-introduction-clinical-pathology",
+      "questions": 1
+    },
+    {
+      "id": "m4-urine-physical-chemical",
+      "title": "Urine: Physical and Chemical Examination · Clinical Pathology",
+      "file": "mcqs/m4-urine-physical-chemical/questions.json",
+      "subject_id": "mclinical_pathology",
+      "chapter_id": "m4-urine-physical-chemical",
+      "questions": 1
+    },
+    {
+      "id": "m4-urine-microscopy",
+      "title": "Urine Microscopy and Renal Disease · Clinical Pathology",
+      "file": "mcqs/m4-urine-microscopy/questions.json",
+      "subject_id": "mclinical_pathology",
+      "chapter_id": "m4-urine-microscopy",
+      "questions": 1
+    },
+    {
+      "id": "m4-stool-examination",
+      "title": "Stool Examination and Gastrointestinal Parasites · Clinical Pathology",
+      "file": "mcqs/m4-stool-examination/questions.json",
+      "subject_id": "mclinical_pathology",
+      "chapter_id": "m4-stool-examination",
+      "questions": 1
+    },
+    {
+      "id": "m4-body-fluids",
+      "title": "Body Fluid Examination: CSF, Pleural, Peritoneal and Synovial · Clinical Pathology",
+      "file": "mcqs/m4-body-fluids/questions.json",
+      "subject_id": "mclinical_pathology",
+      "chapter_id": "m4-body-fluids",
+      "questions": 1
+    },
+    {
+      "id": "m4-semen-analysis",
+      "title": "Semen Analysis and Fertility Testing · Clinical Pathology",
+      "file": "mcqs/m4-semen-analysis/questions.json",
+      "subject_id": "mclinical_pathology",
+      "chapter_id": "m4-semen-analysis",
+      "questions": 1
+    },
+    {
+      "id": "m4-pregnancy-tests",
+      "title": "Pregnancy Tests and Related Disorders · Clinical Pathology",
+      "file": "mcqs/m4-pregnancy-tests/questions.json",
+      "subject_id": "mclinical_pathology",
+      "chapter_id": "m4-pregnancy-tests",
+      "questions": 1
+    },
+    {
+      "id": "m4-poct-quality",
+      "title": "Point-of-Care Testing and Quality Control · Clinical Pathology",
+      "file": "mcqs/m4-poct-quality/questions.json",
+      "subject_id": "mclinical_pathology",
+      "chapter_id": "m4-poct-quality",
+      "questions": 1
+    },
+    {
+      "id": "mclinicalpath-amniotic-fluid",
+      "title": "Amniotic Fluid and Prenatal Testing · Clinical Pathology",
+      "file": "mcqs/mclinicalpath-amniotic-fluid/questions.json",
+      "subject_id": "mclinical_pathology",
+      "chapter_id": "mclinicalpath-amniotic-fluid",
+      "questions": 5
+    },
+    {
+      "id": "m5-intro-microbiology-safety",
+      "title": "Introduction to Medical Microbiology and Laboratory Safety · Microbiology",
+      "file": "mcqs/m5-intro-microbiology-safety/questions.json",
+      "subject_id": "mmicrobiology",
+      "chapter_id": "m5-intro-microbiology-safety",
+      "questions": 1
+    },
+    {
+      "id": "m5-sterilisation-media",
+      "title": "Sterilisation, Disinfection and Culture Media · Microbiology",
+      "file": "mcqs/m5-sterilisation-media/questions.json",
+      "subject_id": "mmicrobiology",
+      "chapter_id": "m5-sterilisation-media",
+      "questions": 1
+    },
+    {
+      "id": "m5-bacterial-staining",
+      "title": "Bacterial Morphology, Staining and Identification · Microbiology",
+      "file": "mcqs/m5-bacterial-staining/questions.json",
+      "subject_id": "mmicrobiology",
+      "chapter_id": "m5-bacterial-staining",
+      "questions": 1
+    },
+    {
+      "id": "m5-gram-positive-cocci",
+      "title": "Gram-Positive Cocci · Microbiology",
+      "file": "mcqs/m5-gram-positive-cocci/questions.json",
+      "subject_id": "mmicrobiology",
+      "chapter_id": "m5-gram-positive-cocci",
+      "questions": 1
+    },
+    {
+      "id": "m5-gram-negative-bacilli",
+      "title": "Gram-Negative Bacilli and Enteric Pathogens · Microbiology",
+      "file": "mcqs/m5-gram-negative-bacilli/questions.json",
+      "subject_id": "mmicrobiology",
+      "chapter_id": "m5-gram-negative-bacilli",
+      "questions": 1
+    },
+    {
+      "id": "m5-mycobacteria-spirochetes",
+      "title": "Mycobacteria, Spirochaetes and Atypical Bacteria · Microbiology",
+      "file": "mcqs/m5-mycobacteria-spirochetes/questions.json",
+      "subject_id": "mmicrobiology",
+      "chapter_id": "m5-mycobacteria-spirochetes",
+      "questions": 1
+    },
+    {
+      "id": "m5-mycology-parasitology",
+      "title": "Medical Mycology and Parasitology · Microbiology",
+      "file": "mcqs/m5-mycology-parasitology/questions.json",
+      "subject_id": "mmicrobiology",
+      "chapter_id": "m5-mycology-parasitology",
+      "questions": 1
+    },
+    {
+      "id": "m5-virology-serology-qc",
+      "title": "Virology, Serology of Infection and Quality Control · Microbiology",
+      "file": "mcqs/m5-virology-serology-qc/questions.json",
+      "subject_id": "mmicrobiology",
+      "chapter_id": "m5-virology-serology-qc",
+      "questions": 1
+    },
+    {
+      "id": "mmicro-ast-resistance",
+      "title": "Antimicrobial Susceptibility Testing and Resistance · Microbiology",
+      "file": "mcqs/mmicro-ast-resistance/questions.json",
+      "subject_id": "mmicrobiology",
+      "chapter_id": "mmicro-ast-resistance",
+      "questions": 5
+    },
+    {
+      "id": "m6-intro-histopathology",
+      "title": "Introduction to Histopathology and Laboratory Safety · Histopathology",
+      "file": "mcqs/m6-intro-histopathology/questions.json",
+      "subject_id": "mhistopathology",
+      "chapter_id": "m6-intro-histopathology",
+      "questions": 1
+    },
+    {
+      "id": "m6-fixation-processing",
+      "title": "Tissue Fixation, Processing and Embedding · Histopathology",
+      "file": "mcqs/m6-fixation-processing/questions.json",
+      "subject_id": "mhistopathology",
+      "chapter_id": "m6-fixation-processing",
+      "questions": 1
+    },
+    {
+      "id": "m6-microtomy-staining",
+      "title": "Microtomy, Staining and Mounting · Histopathology",
+      "file": "mcqs/m6-microtomy-staining/questions.json",
+      "subject_id": "mhistopathology",
+      "chapter_id": "m6-microtomy-staining",
+      "questions": 1
+    },
+    {
+      "id": "m6-special-stains",
+      "title": "Special Stains and Histochemistry · Histopathology",
+      "file": "mcqs/m6-special-stains/questions.json",
+      "subject_id": "mhistopathology",
+      "chapter_id": "m6-special-stains",
+      "questions": 1
+    },
+    {
+      "id": "m6-frozen-sections",
+      "title": "Frozen Sections and Intraoperative Diagnosis · Histopathology",
+      "file": "mcqs/m6-frozen-sections/questions.json",
+      "subject_id": "mhistopathology",
+      "chapter_id": "m6-frozen-sections",
+      "questions": 1
+    },
+    {
+      "id": "m6-histo-qc",
+      "title": "Quality Control and Automation in Histopathology · Histopathology",
+      "file": "mcqs/m6-histo-qc/questions.json",
+      "subject_id": "mhistopathology",
+      "chapter_id": "m6-histo-qc",
+      "questions": 1
+    },
+    {
+      "id": "m6-cytology",
+      "title": "Cytology: Sample Collection and Preparation · Cytology",
+      "file": "mcqs/m6-cytology/questions.json",
+      "subject_id": "mcytology",
+      "chapter_id": "m6-cytology",
+      "questions": 1
+    },
+    {
+      "id": "m6-cervical-cytology",
+      "title": "Cervical Cytology and Bethesda Reporting · Cytology",
+      "file": "mcqs/m6-cervical-cytology/questions.json",
+      "subject_id": "mcytology",
+      "chapter_id": "m6-cervical-cytology",
+      "questions": 1
+    },
+    {
+      "id": "m7-donor-selection",
+      "title": "Introduction to Blood Banking and Donor Selection · Blood Banking and Transfusion",
+      "file": "mcqs/m7-donor-selection/questions.json",
+      "subject_id": "mblood_banking_transfusion",
+      "chapter_id": "m7-donor-selection",
+      "questions": 1
+    },
+    {
+      "id": "m7-collection-processing",
+      "title": "Blood Collection, Processing and Storage · Blood Banking and Transfusion",
+      "file": "mcqs/m7-collection-processing/questions.json",
+      "subject_id": "mblood_banking_transfusion",
+      "chapter_id": "m7-collection-processing",
+      "questions": 1
+    },
+    {
+      "id": "m7-abo-rh",
+      "title": "ABO and Rh Blood Group Systems · Blood Banking and Transfusion",
+      "file": "mcqs/m7-abo-rh/questions.json",
+      "subject_id": "mblood_banking_transfusion",
+      "chapter_id": "m7-abo-rh",
+      "questions": 1
+    },
+    {
+      "id": "m7-other-blood-groups",
+      "title": "Other Blood Group Systems and Antibody Screening · Blood Banking and Transfusion",
+      "file": "mcqs/m7-other-blood-groups/questions.json",
+      "subject_id": "mblood_banking_transfusion",
+      "chapter_id": "m7-other-blood-groups",
+      "questions": 1
+    },
+    {
+      "id": "m7-crossmatch",
+      "title": "Crossmatching and Compatibility Testing · Blood Banking and Transfusion",
+      "file": "mcqs/m7-crossmatch/questions.json",
+      "subject_id": "mblood_banking_transfusion",
+      "chapter_id": "m7-crossmatch",
+      "questions": 1
+    },
+    {
+      "id": "m7-transfusion-reactions",
+      "title": "Transfusion Reactions and Haemovigilance · Blood Banking and Transfusion",
+      "file": "mcqs/m7-transfusion-reactions/questions.json",
+      "subject_id": "mblood_banking_transfusion",
+      "chapter_id": "m7-transfusion-reactions",
+      "questions": 1
+    },
+    {
+      "id": "m7-blood-components",
+      "title": "Blood Components and Component Therapy · Blood Banking and Transfusion",
+      "file": "mcqs/m7-blood-components/questions.json",
+      "subject_id": "mblood_banking_transfusion",
+      "chapter_id": "m7-blood-components",
+      "questions": 1
+    },
+    {
+      "id": "m7-blood-bank-qc",
+      "title": "Quality Management and Regulatory Standards in Blood Banking · Blood Banking and Transfusion",
+      "file": "mcqs/m7-blood-bank-qc/questions.json",
+      "subject_id": "mblood_banking_transfusion",
+      "chapter_id": "m7-blood-bank-qc",
+      "questions": 1
+    },
+    {
+      "id": "mbloodbank-hdfn",
+      "title": "Haemolytic Disease of the Fetus and Newborn · Blood Banking and Transfusion",
+      "file": "mcqs/mbloodbank-hdfn/questions.json",
+      "subject_id": "mblood_banking_transfusion",
+      "chapter_id": "mbloodbank-hdfn",
+      "questions": 5
+    },
+    {
+      "id": "mbloodbank-special-situations",
+      "title": "Special Transfusion Situations and Apheresis · Blood Banking and Transfusion",
+      "file": "mcqs/mbloodbank-special-situations/questions.json",
+      "subject_id": "mblood_banking_transfusion",
+      "chapter_id": "mbloodbank-special-situations",
+      "questions": 5
+    },
+    {
+      "id": "m8-intro-immunology",
+      "title": "Introduction to Immunology and Immune Cells · Immunology and Serology",
+      "file": "mcqs/m8-intro-immunology/questions.json",
+      "subject_id": "mimmunology_serology",
+      "chapter_id": "m8-intro-immunology",
+      "questions": 1
+    },
+    {
+      "id": "m8-innate-adaptive",
+      "title": "Innate and Adaptive Immunity · Immunology and Serology",
+      "file": "mcqs/m8-innate-adaptive/questions.json",
+      "subject_id": "mimmunology_serology",
+      "chapter_id": "m8-innate-adaptive",
+      "questions": 1
+    },
+    {
+      "id": "m8-antigens-antibodies",
+      "title": "Antigens, Antibodies and Immunoglobulin Classes · Immunology and Serology",
+      "file": "mcqs/m8-antigens-antibodies/questions.json",
+      "subject_id": "mimmunology_serology",
+      "chapter_id": "m8-antigens-antibodies",
+      "questions": 1
+    },
+    {
+      "id": "m8-complement",
+      "title": "Complement System and Immune Responses · Immunology and Serology",
+      "file": "mcqs/m8-complement/questions.json",
+      "subject_id": "mimmunology_serology",
+      "chapter_id": "m8-complement",
+      "questions": 1
+    },
+    {
+      "id": "m8-hypersensitivity-autoimmunity",
+      "title": "Hypersensitivity Reactions and Autoimmunity · Immunology and Serology",
+      "file": "mcqs/m8-hypersensitivity-autoimmunity/questions.json",
+      "subject_id": "mimmunology_serology",
+      "chapter_id": "m8-hypersensitivity-autoimmunity",
+      "questions": 1
+    },
+    {
+      "id": "m8-immunodeficiency-transplant",
+      "title": "Immunodeficiency and Transplantation Immunology · Immunology and Serology",
+      "file": "mcqs/m8-immunodeficiency-transplant/questions.json",
+      "subject_id": "mimmunology_serology",
+      "chapter_id": "m8-immunodeficiency-transplant",
+      "questions": 1
+    },
+    {
+      "id": "m8-serology-techniques",
+      "title": "Serological Techniques: Agglutination, Precipitation and ELISA · Immunology and Serology",
+      "file": "mcqs/m8-serology-techniques/questions.json",
+      "subject_id": "mimmunology_serology",
+      "chapter_id": "m8-serology-techniques",
+      "questions": 1
+    },
+    {
+      "id": "m8-immunofluorescence-flow",
+      "title": "Immunofluorescence, Flow Cytometry and Quality Control · Immunology and Serology",
+      "file": "mcqs/m8-immunofluorescence-flow/questions.json",
+      "subject_id": "mimmunology_serology",
+      "chapter_id": "m8-immunofluorescence-flow",
+      "questions": 1
+    },
+    {
+      "id": "mimmuno-tumour-monoclonal",
+      "title": "Tumour Immunology and Monoclonal Gammopathies · Immunology and Serology",
+      "file": "mcqs/mimmuno-tumour-monoclonal/questions.json",
+      "subject_id": "mimmunology_serology",
+      "chapter_id": "mimmuno-tumour-monoclonal",
+      "questions": 5
+    },
+    {
+      "id": "m9-intro-lab-management",
+      "title": "Introduction to Laboratory Management and Organisation · Laboratory Management",
+      "file": "mcqs/m9-intro-lab-management/questions.json",
+      "subject_id": "mlaboratory_management",
+      "chapter_id": "m9-intro-lab-management",
+      "questions": 1
+    },
+    {
+      "id": "m9-planning-equipment",
+      "title": "Laboratory Planning, Equipment and Inventory · Laboratory Management",
+      "file": "mcqs/m9-planning-equipment/questions.json",
+      "subject_id": "mlaboratory_management",
+      "chapter_id": "m9-planning-equipment",
+      "questions": 1
+    },
+    {
+      "id": "m9-human-resources",
+      "title": "Human Resource Management and Training · Laboratory Management",
+      "file": "mcqs/m9-human-resources/questions.json",
+      "subject_id": "mlaboratory_management",
+      "chapter_id": "m9-human-resources",
+      "questions": 1
+    },
+    {
+      "id": "m9-quality-management",
+      "title": "Quality Management Systems and Accreditation · Laboratory Management",
+      "file": "mcqs/m9-quality-management/questions.json",
+      "subject_id": "mlaboratory_management",
+      "chapter_id": "m9-quality-management",
+      "questions": 1
+    },
+    {
+      "id": "m9-biostatistics",
+      "title": "Biostatistics and Data Interpretation · Laboratory Management",
+      "file": "mcqs/m9-biostatistics/questions.json",
+      "subject_id": "mlaboratory_management",
+      "chapter_id": "m9-biostatistics",
+      "questions": 1
+    },
+    {
+      "id": "m9-lis-documentation",
+      "title": "Laboratory Information Systems and Documentation · Laboratory Management",
+      "file": "mcqs/m9-lis-documentation/questions.json",
+      "subject_id": "mlaboratory_management",
+      "chapter_id": "m9-lis-documentation",
+      "questions": 1
+    },
+    {
+      "id": "m9-financial-management",
+      "title": "Financial Management, Budgeting and Costing · Laboratory Management",
+      "file": "mcqs/m9-financial-management/questions.json",
+      "subject_id": "mlaboratory_management",
+      "chapter_id": "m9-financial-management",
+      "questions": 1
+    },
+    {
+      "id": "m9-safety-bioethics",
+      "title": "Laboratory Safety, Bioethics and Regulatory Compliance · Laboratory Management",
+      "file": "mcqs/m9-safety-bioethics/questions.json",
+      "subject_id": "mlaboratory_management",
+      "chapter_id": "m9-safety-bioethics",
+      "questions": 1
+    },
+    {
+      "id": "m10-electrophoresis-blotting",
+      "title": "Electrophoresis and Blotting Techniques · Molecular Diagnostics",
+      "file": "mcqs/m10-electrophoresis-blotting/questions.json",
+      "subject_id": "mmolecular_diagnostics",
+      "chapter_id": "m10-electrophoresis-blotting",
+      "questions": 1
+    },
+    {
+      "id": "m10-molecular-pcr",
+      "title": "Molecular Diagnostics: PCR and Nucleic Acid Testing · Molecular Diagnostics",
+      "file": "mcqs/m10-molecular-pcr/questions.json",
+      "subject_id": "mmolecular_diagnostics",
+      "chapter_id": "m10-molecular-pcr",
+      "questions": 1
+    },
+    {
+      "id": "m10-next-generation-sequencing",
+      "title": "Next-Generation Sequencing and Genomic Applications · Molecular Diagnostics",
+      "file": "mcqs/m10-next-generation-sequencing/questions.json",
+      "subject_id": "mmolecular_diagnostics",
+      "chapter_id": "m10-next-generation-sequencing",
+      "questions": 1
+    },
+    {
+      "id": "mmolecular-nucleic-acid-foundations-qa",
+      "title": "Nucleic Acid Foundations and Molecular Quality Assurance · Molecular Diagnostics",
+      "file": "mcqs/mmolecular-nucleic-acid-foundations-qa/questions.json",
+      "subject_id": "mmolecular_diagnostics",
+      "chapter_id": "mmolecular-nucleic-acid-foundations-qa",
+      "questions": 5
+    },
+    {
+      "id": "m10-intro-advanced-technology",
+      "title": "Introduction to Advanced Laboratory Technology · Advanced Instrumentation",
+      "file": "mcqs/m10-intro-advanced-technology/questions.json",
+      "subject_id": "madvanced_instrumentation",
+      "chapter_id": "m10-intro-advanced-technology",
+      "questions": 1
+    },
+    {
+      "id": "m10-analysers-automation",
+      "title": "Automated Analysers and Laboratory Automation · Advanced Instrumentation",
+      "file": "mcqs/m10-analysers-automation/questions.json",
+      "subject_id": "madvanced_instrumentation",
+      "chapter_id": "m10-analysers-automation",
+      "questions": 1
+    },
+    {
+      "id": "m10-chromatography-ms",
+      "title": "Chromatography and Mass Spectrometry · Advanced Instrumentation",
+      "file": "mcqs/m10-chromatography-ms/questions.json",
+      "subject_id": "madvanced_instrumentation",
+      "chapter_id": "m10-chromatography-ms",
+      "questions": 1
+    },
+    {
+      "id": "m10-flow-cytometry",
+      "title": "Flow Cytometry and Cell Sorting · Advanced Instrumentation",
+      "file": "mcqs/m10-flow-cytometry/questions.json",
+      "subject_id": "madvanced_instrumentation",
+      "chapter_id": "m10-flow-cytometry",
+      "questions": 1
+    },
+    {
+      "id": "m10-poct-biosensors",
+      "title": "Point-of-Care Testing, Biosensors and Future Technologies · Advanced Instrumentation",
+      "file": "mcqs/m10-poct-biosensors/questions.json",
+      "subject_id": "madvanced_instrumentation",
+      "chapter_id": "m10-poct-biosensors",
+      "questions": 1
+    },
+    {
+      "id": "mintro-what-is-mls",
+      "title": "What is Medical Laboratory Science? · Introduction to Medical Laboratory Science",
+      "file": "mcqs/mintro-what-is-mls/questions.json",
+      "subject_id": "mintroduction_mls",
+      "chapter_id": "mintro-what-is-mls",
+      "questions": 5
+    },
+    {
+      "id": "mintro-laboratory-safety",
+      "title": "Laboratory Safety and Biosecurity · Introduction to Medical Laboratory Science",
+      "file": "mcqs/mintro-laboratory-safety/questions.json",
+      "subject_id": "mintroduction_mls",
+      "chapter_id": "mintro-laboratory-safety",
+      "questions": 5
+    },
+    {
+      "id": "mintro-specimen-collection",
+      "title": "Specimen Collection and Patient Preparation · Introduction to Medical Laboratory Science",
+      "file": "mcqs/mintro-specimen-collection/questions.json",
+      "subject_id": "mintroduction_mls",
+      "chapter_id": "mintro-specimen-collection",
+      "questions": 5
+    },
+    {
+      "id": "mlabmath-units-solutions",
+      "title": "SI Units, Measurements and Solution Preparation · Laboratory Mathematics and Statistics",
+      "file": "mcqs/mlabmath-units-solutions/questions.json",
+      "subject_id": "mlab_mathematics_statistics",
+      "chapter_id": "mlabmath-units-solutions",
+      "questions": 5
+    },
+    {
+      "id": "mlabmath-statistics-reference",
+      "title": "Descriptive Statistics and Reference Intervals · Laboratory Mathematics and Statistics",
+      "file": "mcqs/mlabmath-statistics-reference/questions.json",
+      "subject_id": "mlab_mathematics_statistics",
+      "chapter_id": "mlabmath-statistics-reference",
+      "questions": 5
+    },
+    {
+      "id": "mlabmath-qc-statistics",
+      "title": "Quality Control Statistics · Laboratory Mathematics and Statistics",
+      "file": "mcqs/mlabmath-qc-statistics/questions.json",
+      "subject_id": "mlab_mathematics_statistics",
+      "chapter_id": "mlabmath-qc-statistics",
+      "questions": 5
+    },
+    {
+      "id": "mbasictech-microscopy-centrifugation",
+      "title": "Microscopy and Centrifugation · Basic Laboratory Techniques",
+      "file": "mcqs/mbasictech-microscopy-centrifugation/questions.json",
+      "subject_id": "mbasic_laboratory_techniques",
+      "chapter_id": "mbasictech-microscopy-centrifugation",
+      "questions": 5
+    },
+    {
+      "id": "mbasictech-spectrophotometry-chromatography",
+      "title": "Spectrophotometry and Chromatography · Basic Laboratory Techniques",
+      "file": "mcqs/mbasictech-spectrophotometry-chromatography/questions.json",
+      "subject_id": "mbasic_laboratory_techniques",
+      "chapter_id": "mbasictech-spectrophotometry-chromatography",
+      "questions": 5
+    },
+    {
+      "id": "mbasictech-electrophoresis",
+      "title": "Electrophoresis and Separation Techniques · Basic Laboratory Techniques",
+      "file": "mcqs/mbasictech-electrophoresis/questions.json",
+      "subject_id": "mbasic_laboratory_techniques",
+      "chapter_id": "mbasictech-electrophoresis",
+      "questions": 5
+    },
+    {
+      "id": "mlis-structure-implementation",
+      "title": "Laboratory Information Systems: Structure and Implementation · Laboratory Information Systems and Informatics",
+      "file": "mcqs/mlis-structure-implementation/questions.json",
+      "subject_id": "mlaboratory_informatics",
+      "chapter_id": "mlis-structure-implementation",
+      "questions": 5
+    },
+    {
+      "id": "mlis-data-cybersecurity",
+      "title": "Data Management, Reporting and Cybersecurity · Laboratory Information Systems and Informatics",
+      "file": "mcqs/mlis-data-cybersecurity/questions.json",
+      "subject_id": "mlaboratory_informatics",
+      "chapter_id": "mlis-data-cybersecurity",
+      "questions": 5
+    },
+    {
+      "id": "mlis-automation-middleware",
+      "title": "Laboratory Automation and Middleware · Laboratory Information Systems and Informatics",
+      "file": "mcqs/mlis-automation-middleware/questions.json",
+      "subject_id": "mlaboratory_informatics",
+      "chapter_id": "mlis-automation-middleware",
+      "questions": 5
+    },
+    {
+      "id": "mlis-bioinformatics-digital-pathology",
+      "title": "Bioinformatics, Digital Pathology and AI · Laboratory Information Systems and Informatics",
+      "file": "mcqs/mlis-bioinformatics-digital-pathology/questions.json",
+      "subject_id": "mlaboratory_informatics",
+      "chapter_id": "mlis-bioinformatics-digital-pathology",
+      "questions": 5
+    },
+    {
+      "id": "mrnd-evidence-validation",
+      "title": "Evidence-Based Laboratory Medicine and Method Validation · Research and Development in Laboratory Medicine",
+      "file": "mcqs/mrnd-evidence-validation/questions.json",
+      "subject_id": "mresearch_development",
+      "chapter_id": "mrnd-evidence-validation",
+      "questions": 5
+    },
+    {
+      "id": "mrnd-emerging-omics",
+      "title": "Emerging Technologies and Omics · Research and Development in Laboratory Medicine",
+      "file": "mcqs/mrnd-emerging-omics/questions.json",
+      "subject_id": "mresearch_development",
+      "chapter_id": "mrnd-emerging-omics",
+      "questions": 5
+    },
+    {
+      "id": "mrnd-biobanking-trials",
+      "title": "Biobanking and Clinical Trials · Research and Development in Laboratory Medicine",
+      "file": "mcqs/mrnd-biobanking-trials/questions.json",
+      "subject_id": "mresearch_development",
+      "chapter_id": "mrnd-biobanking-trials",
+      "questions": 5
+    },
+    {
+      "id": "mpublichealth-epidemiology-surveillance",
+      "title": "Epidemiology and Disease Surveillance · Clinical Laboratory Science in Public Health",
+      "file": "mcqs/mpublichealth-epidemiology-surveillance/questions.json",
+      "subject_id": "mpublic_health_laboratory",
+      "chapter_id": "mpublichealth-epidemiology-surveillance",
+      "questions": 5
+    },
+    {
+      "id": "mpublichealth-emergency-global",
+      "title": "Laboratory Response to Emergencies and Global Health · Clinical Laboratory Science in Public Health",
+      "file": "mcqs/mpublichealth-emergency-global/questions.json",
+      "subject_id": "mpublic_health_laboratory",
+      "chapter_id": "mpublichealth-emergency-global",
+      "questions": 5
+    },
+    {
+      "id": "mpublichealth-environmental-food",
+      "title": "Environmental and Food Safety Testing · Clinical Laboratory Science in Public Health",
+      "file": "mcqs/mpublichealth-environmental-food/questions.json",
+      "subject_id": "mpublic_health_laboratory",
+      "chapter_id": "mpublichealth-environmental-food",
+      "questions": 5
+    },
+    {
+      "id": "mpublichealth-occupational",
+      "title": "Occupational Health Testing · Clinical Laboratory Science in Public Health",
+      "file": "mcqs/mpublichealth-occupational/questions.json",
+      "subject_id": "mpublic_health_laboratory",
+      "chapter_id": "mpublichealth-occupational",
+      "questions": 5
+    }
+  ]
 }

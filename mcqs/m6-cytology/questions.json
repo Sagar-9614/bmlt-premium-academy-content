@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "chapter_id": "m6-cytology",
+  "title": "Cytology: Sample Collection and Preparation",
+  "subject_id": "mcytology",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "m6-cytology-q01",
+      "number": 128,
+      "stem": "The standard fixative for a conventional cervical smear is:",
+      "options": [
+        "10% formalin",
+        "95% ethanol",
+        "Normal saline",
+        "Xylene"
+      ],
+      "correct_index": 1,
+      "explanation": "95% ethanol preserves nuclear detail and prevents air-drying artefact; spray fixatives are an alternative when immediate immersion is not possible.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}

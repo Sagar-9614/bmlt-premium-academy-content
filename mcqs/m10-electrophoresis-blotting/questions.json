@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "chapter_id": "m10-electrophoresis-blotting",
+  "title": "Electrophoresis and Blotting Techniques",
+  "subject_id": "mmolecular_diagnostics",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "m10-electrophoresis-blotting-q01",
+      "number": 169,
+      "stem": "Haemoglobin electrophoresis is used mainly to:",
+      "options": [
+        "Measure iron stores",
+        "Detect haemoglobin variants",
+        "Count reticulocytes",
+        "Assess platelet function"
+      ],
+      "correct_index": 1,
+      "explanation": "Different haemoglobins migrate differently according to charge, allowing detection of variants such as HbS, HbC and HbE and quantification of HbA2 and HbF.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}

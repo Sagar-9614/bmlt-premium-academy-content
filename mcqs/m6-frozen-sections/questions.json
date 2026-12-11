@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "chapter_id": "m6-frozen-sections",
+  "title": "Frozen Sections and Intraoperative Diagnosis",
+  "subject_id": "mhistopathology",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "m6-frozen-sections-q01",
+      "number": 126,
+      "stem": "The main limitation of a frozen section compared with a paraffin section is:",
+      "options": [
+        "It cannot be stained",
+        "Freezing artefacts and limited sampling",
+        "It takes longer",
+        "It cannot show nuclei"
+      ],
+      "correct_index": 1,
+      "explanation": "Frozen sections are rapid but prone to ice-crystal artefact, thicker sections and sampling error; the final diagnosis still depends on paraffin sections.",
+      "bloom_level": "analyze",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

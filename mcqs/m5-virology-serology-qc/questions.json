@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "chapter_id": "m5-virology-serology-qc",
+  "title": "Virology, Serology of Infection and Quality Control",
+  "subject_id": "mmicrobiology",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "m5-virology-serology-qc-q01",
+      "number": 116,
+      "stem": "The recommended screening test for HIV infection is:",
+      "options": [
+        "Western blot",
+        "Fourth-generation antigen-antibody immunoassay",
+        "CD4 count",
+        "Viral culture"
+      ],
+      "correct_index": 1,
+      "explanation": "Fourth-generation assays detect HIV p24 antigen and antibodies, shortening the window period; reactive results are confirmed with a supplementary assay such as HIV-1/2 differentiation or nucleic acid testing.",
+      "bloom_level": "apply",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

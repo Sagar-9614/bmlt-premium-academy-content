@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "chapter_id": "mbiochem-tumour-markers",
+  "title": "Tumour Markers and Clinical Applications",
+  "subject_id": "mclinical_biochemistry",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "mbiochem-tumour-markers-q01",
+      "number": 73,
+      "stem": "Which marker is most associated with prostate cancer?",
+      "options": [
+        "CA-125",
+        "PSA",
+        "AFP",
+        "CEA"
+      ],
+      "correct_index": 1,
+      "explanation": "PSA is produced by the prostate and used in prostate cancer monitoring.",
+      "bloom_level": "remember",
+      "tier": "B",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mbiochem-tumour-markers-q02",
+      "number": 74,
+      "stem": "CA-125 is commonly used in:",
+      "options": [
+        "Colorectal cancer",
+        "Ovarian cancer",
+        "Liver cancer",
+        "Prostate cancer"
+      ],
+      "correct_index": 1,
+      "explanation": "CA-125 is used in ovarian cancer monitoring and selected screening.",
+      "bloom_level": "remember",
+      "tier": "B",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mbiochem-tumour-markers-q03",
+      "number": 75,
+      "stem": "The hook effect causes:",
+      "options": [
+        "A falsely high result",
+        "A falsely low result at very high concentration",
+        "A false negative pregnancy test only",
+        "Haemolysis"
+      ],
+      "correct_index": 1,
+      "explanation": "Antibody saturation at very high concentrations produces a falsely low result.",
+      "bloom_level": "apply",
+      "tier": "B",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mbiochem-tumour-markers-q04",
+      "number": 76,
+      "stem": "A tumour marker is most useful for:",
+      "options": [
+        "Diagnosing every cancer",
+        "Monitoring response and recurrence",
+        "Replacing imaging",
+        "Screening all adults"
+      ],
+      "correct_index": 1,
+      "explanation": "Markers are mainly used for monitoring and recurrence detection.",
+      "bloom_level": "understand",
+      "tier": "B",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mbiochem-tumour-markers-q05",
+      "number": 77,
+      "stem": "Which is a pre-analytical factor for tumour markers?",
+      "options": [
+        "Detector gain",
+        "Sample timing and storage",
+        "Calibration curve",
+        "Antibody lot"
+      ],
+      "correct_index": 1,
+      "explanation": "Timing, tube type and storage are pre-analytical.",
+      "bloom_level": "remember",
+      "tier": "B",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

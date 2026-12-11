@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "chapter_id": "m9-safety-bioethics",
+  "title": "Laboratory Safety, Bioethics and Regulatory Compliance",
+  "subject_id": "mlaboratory_management",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "m9-safety-bioethics-q01",
+      "number": 168,
+      "stem": "Sharps contaminated with blood should be disposed of in:",
+      "options": [
+        "A black plastic bag",
+        "A puncture-proof sharps container",
+        "A cardboard box",
+        "A regular dustbin"
+      ],
+      "correct_index": 1,
+      "explanation": "Sharps must go directly into a puncture-resistant, leak-proof, labelled sharps container to prevent needlestick injuries and infection.",
+      "bloom_level": "apply",
+      "tier": "A",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}

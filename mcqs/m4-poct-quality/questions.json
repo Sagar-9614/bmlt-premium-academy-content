@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "chapter_id": "m4-poct-quality",
+  "title": "Point-of-Care Testing and Quality Control",
+  "subject_id": "mclinical_pathology",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "m4-poct-quality-q01",
+      "number": 103,
+      "stem": "The most important factor in reliable point-of-care testing is:",
+      "options": [
+        "Device cost",
+        "Operator training and competency",
+        "Test strip colour",
+        "Room decoration"
+      ],
+      "correct_index": 1,
+      "explanation": "POCT is performed by non-laboratory staff, so training, competency assessment and adherence to procedure are the main determinants of reliable results.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "chapter_id": "m4-urine-microscopy",
+  "title": "Urine Microscopy and Renal Disease",
+  "subject_id": "mclinical_pathology",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "m4-urine-microscopy-q01",
+      "number": 98,
+      "stem": "Red cell casts in urine most strongly suggest:",
+      "options": [
+        "Lower urinary tract infection",
+        "Glomerulonephritis",
+        "Renal stone",
+        "Contamination"
+      ],
+      "correct_index": 1,
+      "explanation": "Red cell casts form within renal tubules and indicate glomerular bleeding; isolated red cells without casts are less specific.",
+      "bloom_level": "analyze",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

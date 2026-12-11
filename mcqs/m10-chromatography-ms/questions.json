@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "chapter_id": "m10-chromatography-ms",
+  "title": "Chromatography and Mass Spectrometry",
+  "subject_id": "madvanced_instrumentation",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "m10-chromatography-ms-q01",
+      "number": 179,
+      "stem": "Mass spectrometry identifies compounds primarily by their:",
+      "options": [
+        "Colour",
+        "Mass-to-charge ratio",
+        "Refractive index",
+        "Viscosity"
+      ],
+      "correct_index": 1,
+      "explanation": "Ions are separated according to mass-to-charge ratio, and fragmentation patterns provide structural information for identification and quantification.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

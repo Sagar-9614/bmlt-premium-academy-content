@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "chapter_id": "m8-immunodeficiency-transplant",
+  "title": "Immunodeficiency and Transplantation Immunology",
+  "subject_id": "mimmunology_serology",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "m8-immunodeficiency-transplant-q01",
+      "number": 153,
+      "stem": "Hyperacute graft rejection is caused by:",
+      "options": [
+        "Preformed recipient antibodies against donor antigens",
+        "T cell infiltration",
+        "Chronic fibrosis",
+        "Opportunistic infection"
+      ],
+      "correct_index": 0,
+      "explanation": "Preformed antibodies, such as anti-ABO or anti-HLA, bind graft endothelium and activate complement within minutes to hours, causing thrombosis and graft loss.",
+      "bloom_level": "analyze",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

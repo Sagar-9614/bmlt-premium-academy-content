@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "chapter_id": "mmicro-ast-resistance",
+  "title": "Antimicrobial Susceptibility Testing and Resistance",
+  "subject_id": "mmicrobiology",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "mmicro-ast-resistance-q01",
+      "number": 117,
+      "stem": "The lowest concentration of drug that prevents visible growth is the:",
+      "options": [
+        "Zone diameter",
+        "MIC",
+        "Breakpoint",
+        "McFarland"
+      ],
+      "correct_index": 1,
+      "explanation": "MIC is the minimum inhibitory concentration.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mmicro-ast-resistance-q02",
+      "number": 118,
+      "stem": "Which organism is tested with cefoxitin to detect methicillin resistance?",
+      "options": [
+        "E. coli",
+        "Staphylococcus aureus",
+        "Pseudomonas",
+        "Enterococcus"
+      ],
+      "correct_index": 1,
+      "explanation": "Cefoxitin induces mecA expression and is used to screen for MRSA.",
+      "bloom_level": "apply",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mmicro-ast-resistance-q03",
+      "number": 119,
+      "stem": "ESBLs are inhibited by:",
+      "options": [
+        "Clavulanate",
+        "Vancomycin",
+        "Colistin",
+        "Metronidazole"
+      ],
+      "correct_index": 0,
+      "explanation": "Clavulanate inhibits many beta-lactamases, including ESBLs.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mmicro-ast-resistance-q04",
+      "number": 120,
+      "stem": "An antibiogram summarises:",
+      "options": [
+        "Individual patient results",
+        "Susceptibility patterns for a population",
+        "Antibiotic prices",
+        "Nursing notes"
+      ],
+      "correct_index": 1,
+      "explanation": "Antibiograms guide empirical therapy for a population.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mmicro-ast-resistance-q05",
+      "number": 121,
+      "stem": "Which is a pre-analytical error in AST?",
+      "options": [
+        "Wrong breakpoint",
+        "Inoculum too heavy",
+        "Misreading a zone",
+        "Clerical error"
+      ],
+      "correct_index": 1,
+      "explanation": "Inoculum density is part of test preparation and standardization.",
+      "bloom_level": "apply",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

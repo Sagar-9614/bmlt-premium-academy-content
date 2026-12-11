@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "chapter_id": "m1-reproductive",
+  "title": "Reproductive System",
+  "subject_id": "m1-anatomy-physiology",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "m1-reproductive-q01",
+      "number": 53,
+      "stem": "Ovulation is triggered by:",
+      "options": [
+        "FSH surge",
+        "LH surge",
+        "Progesterone surge",
+        "Prolactin surge"
+      ],
+      "correct_index": 1,
+      "explanation": "The mid-cycle LH surge induces ovulation about 36 hours later.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "m1-reproductive-q02",
+      "number": 54,
+      "stem": "Progesterone in the luteal phase is secreted mainly by the:",
+      "options": [
+        "Corpus luteum",
+        "Granulosa cells",
+        "Theca cells",
+        "Placenta before implantation"
+      ],
+      "correct_index": 0,
+      "explanation": "The corpus luteum secretes progesterone to prepare and maintain the endometrium.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "m1-reproductive-q03",
+      "number": 55,
+      "stem": "Spermatozoa are produced in the:",
+      "options": [
+        "Epididymis",
+        "Seminiferous tubules",
+        "Vas deferens",
+        "Prostate"
+      ],
+      "correct_index": 1,
+      "explanation": "Spermatogenesis occurs in the seminiferous tubules; the epididymis matures and stores sperm.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "m1-reproductive-q04",
+      "number": 56,
+      "stem": "Testosterone is produced mainly by:",
+      "options": [
+        "Sertoli cells",
+        "Leydig cells",
+        "Granulosa cells",
+        "Theca cells"
+      ],
+      "correct_index": 1,
+      "explanation": "Leydig cells respond to LH by producing testosterone.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "m1-reproductive-q05",
+      "number": 57,
+      "stem": "Fertilisation normally occurs in the:",
+      "options": [
+        "Uterus",
+        "Cervix",
+        "Ampulla of the fallopian tube",
+        "Ovary"
+      ],
+      "correct_index": 2,
+      "explanation": "The ampulla is the usual site of fertilisation; the zygote then travels to the uterus.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "m1-reproductive-q06",
+      "number": 58,
+      "stem": "The main function of hCG in early pregnancy is to:",
+      "options": [
+        "Stimulate ovulation",
+        "Maintain the corpus luteum",
+        "Trigger menstruation",
+        "Lower progesterone"
+      ],
+      "correct_index": 1,
+      "explanation": "hCG maintains the corpus luteum so it continues to secrete progesterone until the placenta takes over.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

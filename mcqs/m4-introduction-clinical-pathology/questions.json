@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "chapter_id": "m4-introduction-clinical-pathology",
+  "title": "Introduction to Clinical Pathology and Specimen Collection",
+  "subject_id": "mclinical_pathology",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "m4-introduction-clinical-pathology-q01",
+      "number": 96,
+      "stem": "Which urine specimen is preferred for routine chemical and microscopic examination?",
+      "options": [
+        "First voided specimen",
+        "Midstream clean-catch specimen",
+        "24-hour specimen",
+        "Catheter specimen"
+      ],
+      "correct_index": 1,
+      "explanation": "A midstream clean-catch sample reduces urethral contamination and is adequate for routine chemical and microscopic examination; timed specimens are used for quantitative measurements.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}

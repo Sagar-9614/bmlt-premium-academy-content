@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "chapter_id": "mclinicalpath-amniotic-fluid",
+  "title": "Amniotic Fluid and Prenatal Testing",
+  "subject_id": "mclinical_pathology",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "mclinicalpath-amniotic-fluid-q01",
+      "number": 104,
+      "stem": "Amniotic fluid is mainly produced by:",
+      "options": [
+        "Fetal urine and lung secretions",
+        "Maternal urine",
+        "Placental blood",
+        "The umbilical cord"
+      ],
+      "correct_index": 0,
+      "explanation": "Fetal urine and lung fluid are the main sources.",
+      "bloom_level": "remember",
+      "tier": "B",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mclinicalpath-amniotic-fluid-q02",
+      "number": 105,
+      "stem": "An L/S ratio above 2.0 generally indicates:",
+      "options": [
+        "Fetal lung maturity",
+        "Fetal anaemia",
+        "Infection",
+        "Renal agenesis"
+      ],
+      "correct_index": 0,
+      "explanation": "A ratio above 2 suggests mature surfactant in uncomplicated pregnancies.",
+      "bloom_level": "remember",
+      "tier": "B",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mclinicalpath-amniotic-fluid-q03",
+      "number": 106,
+      "stem": "Low amniotic fluid glucose with many neutrophils suggests:",
+      "options": [
+        "Chorioamnionitis",
+        "Normal pregnancy",
+        "Fetal maturity",
+        "Diabetes"
+      ],
+      "correct_index": 0,
+      "explanation": "Infection consumes glucose and attracts neutrophils.",
+      "bloom_level": "apply",
+      "tier": "B",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mclinicalpath-amniotic-fluid-q04",
+      "number": 107,
+      "stem": "Which condition is associated with oligohydramnios?",
+      "options": [
+        "Renal agenesis",
+        "Diabetes",
+        "Twin-twin transfusion in the recipient",
+        "Oesophageal atresia"
+      ],
+      "correct_index": 0,
+      "explanation": "Fetal urine contributes to amniotic fluid; renal agenesis reduces it.",
+      "bloom_level": "understand",
+      "tier": "B",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mclinicalpath-amniotic-fluid-q05",
+      "number": 108,
+      "stem": "Phosphatidylglycerol is useful because it is:",
+      "options": [
+        "Less affected by blood or meconium",
+        "Always elevated in diabetes",
+        "A marker of infection",
+        "Produced by the mother"
+      ],
+      "correct_index": 0,
+      "explanation": "PG is a surfactant marker less affected by contamination.",
+      "bloom_level": "evaluate",
+      "tier": "B",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

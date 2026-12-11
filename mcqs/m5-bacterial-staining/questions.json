@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "chapter_id": "m5-bacterial-staining",
+  "title": "Bacterial Morphology, Staining and Identification",
+  "subject_id": "mmicrobiology",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "m5-bacterial-staining-q01",
+      "number": 111,
+      "stem": "Gram-negative bacteria appear pink under the microscope because:",
+      "options": [
+        "They retain crystal violet",
+        "Their thin peptidoglycan layer loses the crystal violet-iodine complex",
+        "They lack a cell wall",
+        "They are always acid-fast"
+      ],
+      "correct_index": 1,
+      "explanation": "The outer membrane is dissolved by alcohol, and the thin peptidoglycan cannot retain the crystal violet-iodine complex, so the cells take up the safranin counterstain.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}

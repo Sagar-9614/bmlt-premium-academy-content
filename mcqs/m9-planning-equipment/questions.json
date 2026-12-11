@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "chapter_id": "m9-planning-equipment",
+  "title": "Laboratory Planning, Equipment and Inventory",
+  "subject_id": "mlaboratory_management",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "m9-planning-equipment-q01",
+      "number": 162,
+      "stem": "Calibration differs from routine maintenance because calibration:",
+      "options": [
+        "Cleans the instrument",
+        "Establishes the relationship between signal and concentration",
+        "Replaces worn parts",
+        "Checks electrical safety"
+      ],
+      "correct_index": 1,
+      "explanation": "Calibration determines the measurement relationship using standards of known concentration; maintenance keeps the instrument functioning and is performed on a schedule.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

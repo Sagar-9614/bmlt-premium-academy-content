@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "chapter_id": "m1-renal-urinary",
+  "title": "Renal and Urinary System",
+  "subject_id": "m1-anatomy-physiology",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "m1-renal-urinary-q01",
+      "number": 36,
+      "stem": "Most sodium and water reabsorption occurs in the:",
+      "options": [
+        "Proximal convoluted tubule",
+        "Descending limb of the loop of Henle",
+        "Distal convoluted tubule",
+        "Collecting duct"
+      ],
+      "correct_index": 0,
+      "explanation": "The proximal tubule reabsorbs about 65% of filtered sodium and water.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "m1-renal-urinary-q02",
+      "number": 37,
+      "stem": "ADH increases water reabsorption by inserting which channels in the collecting duct?",
+      "options": [
+        "ENaC",
+        "Aquaporin-2",
+        "Na+/K+-ATPase",
+        "SGLT2"
+      ],
+      "correct_index": 1,
+      "explanation": "ADH binds V2 receptors and promotes aquaporin-2 insertion into the apical membrane of collecting duct cells.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "m1-renal-urinary-q03",
+      "number": 38,
+      "stem": "Erythropoietin is produced mainly by the:",
+      "options": [
+        "Liver",
+        "Bone marrow",
+        "Kidney",
+        "Spleen"
+      ],
+      "correct_index": 2,
+      "explanation": "Peritubular interstitial cells in the kidney produce erythropoietin in response to hypoxia.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "m1-renal-urinary-q04",
+      "number": 39,
+      "stem": "Which finding best supports a pre-renal cause of acute kidney injury?",
+      "options": [
+        "Urine sodium 60 mmol/L",
+        "Urine specific gravity 1.030",
+        "Broad granular casts",
+        "Urine protein 3+ with oedema"
+      ],
+      "correct_index": 1,
+      "explanation": "Concentrated urine with low sodium suggests intact tubular reabsorption in response to hypovolaemia.",
+      "bloom_level": "analyze",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "m1-renal-urinary-q05",
+      "number": 40,
+      "stem": "A urine albumin-to-creatinine ratio of 120 mg/g indicates:",
+      "options": [
+        "Normal albumin excretion",
+        "Moderately increased albuminuria",
+        "Severely increased albuminuria",
+        "Nephrotic-range proteinuria"
+      ],
+      "correct_index": 1,
+      "explanation": "30–300 mg/g is moderately increased albuminuria (formerly microalbuminuria); >300 mg/g is severely increased.",
+      "bloom_level": "apply",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "m1-renal-urinary-q06",
+      "number": 41,
+      "stem": "Which hormone system raises blood pressure by promoting sodium retention and vasoconstriction?",
+      "options": [
+        "Kallikrein-kinin system",
+        "Renin-angiotensin-aldosterone system",
+        "Prostaglandin system",
+        "Natriuretic peptide system"
+      ],
+      "correct_index": 1,
+      "explanation": "Angiotensin II vasoconstricts and stimulates aldosterone, which retains sodium and water.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}

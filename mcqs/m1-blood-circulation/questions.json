@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "chapter_id": "m1-blood-circulation",
+  "title": "Blood and Circulation",
+  "subject_id": "m1-anatomy-physiology",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "m1-blood-circulation-q01",
+      "number": 12,
+      "stem": "The normal lifespan of a circulating red blood cell is approximately:",
+      "options": [
+        "7 days",
+        "30 days",
+        "120 days",
+        "1 year"
+      ],
+      "correct_index": 2,
+      "explanation": "Red cells circulate for about 120 days before senescent cells are removed by macrophages, mainly in the spleen.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "m1-blood-circulation-q02",
+      "number": 13,
+      "stem": "Which vitamin is required for the gamma-carboxylation of factors II, VII, IX and X?",
+      "options": [
+        "Vitamin A",
+        "Vitamin B12",
+        "Vitamin C",
+        "Vitamin K"
+      ],
+      "correct_index": 3,
+      "explanation": "Vitamin K is the cofactor for gamma-glutamyl carboxylase, which activates these factors and proteins C and S.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "m1-blood-circulation-q03",
+      "number": 14,
+      "stem": "The primary driving force that holds fluid within the capillary is:",
+      "options": [
+        "Capillary hydrostatic pressure",
+        "Plasma oncotic pressure",
+        "Interstitial hydrostatic pressure",
+        "Lymphatic contraction"
+      ],
+      "correct_index": 1,
+      "explanation": "Plasma proteins, mainly albumin, create oncotic pressure that opposes filtration.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "m1-blood-circulation-q04",
+      "number": 15,
+      "stem": "A patient with blood group O has which antibodies in plasma?",
+      "options": [
+        "Anti-A only",
+        "Anti-B only",
+        "Both anti-A and anti-B",
+        "Neither anti-A nor anti-B"
+      ],
+      "correct_index": 2,
+      "explanation": "Group O red cells lack A and B antigens, so the plasma contains both anti-A and anti-B IgM antibodies.",
+      "bloom_level": "apply",
+      "tier": "A",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "m1-blood-circulation-q05",
+      "number": 16,
+      "stem": "Which plasma protein contributes most to colloid osmotic pressure?",
+      "options": [
+        "Fibrinogen",
+        "Albumin",
+        "IgG",
+        "Alpha-1-antitrypsin"
+      ],
+      "correct_index": 1,
+      "explanation": "Albumin is the most abundant plasma protein and has the largest oncotic effect.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "m1-blood-circulation-q06",
+      "number": 17,
+      "stem": "A prolonged aPTT with a normal PT most suggests a defect in:",
+      "options": [
+        "The extrinsic pathway",
+        "The intrinsic pathway",
+        "Platelet number",
+        "Fibrinolysis"
+      ],
+      "correct_index": 1,
+      "explanation": "aPTT assesses the intrinsic and common pathways; an isolated prolongation suggests an intrinsic factor deficiency or inhibitor.",
+      "bloom_level": "analyze",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

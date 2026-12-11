@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "chapter_id": "mpublichealth-environmental-food",
+  "title": "Environmental and Food Safety Testing",
+  "subject_id": "mpublic_health_laboratory",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "mpublichealth-environmental-food-q01",
+      "number": 272,
+      "stem": "Which organism is the preferred indicator of faecal contamination in drinking water?",
+      "options": [
+        "E. coli",
+        "Staphylococcus aureus",
+        "Candida",
+        "Mycobacterium"
+      ],
+      "correct_index": 0,
+      "explanation": "E. coli is specific to faecal contamination.",
+      "bloom_level": "remember",
+      "tier": "B",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mpublichealth-environmental-food-q02",
+      "number": 273,
+      "stem": "HACCP stands for:",
+      "options": [
+        "Hazard Analysis and Critical Control Point",
+        "Health and Community Care Programme",
+        "High Accuracy Chemical Control",
+        "Hospital Audit and Compliance Plan"
+      ],
+      "correct_index": 0,
+      "explanation": "HACCP is a preventive food safety system.",
+      "bloom_level": "remember",
+      "tier": "B",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mpublichealth-environmental-food-q03",
+      "number": 274,
+      "stem": "A non-detect result means:",
+      "options": [
+        "The analyte is absent",
+        "The analyte is below the detection limit",
+        "The sample is sterile",
+        "The method failed"
+      ],
+      "correct_index": 1,
+      "explanation": "Non-detect means below the limit of detection, not necessarily zero.",
+      "bloom_level": "evaluate",
+      "tier": "B",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mpublichealth-environmental-food-q04",
+      "number": 275,
+      "stem": "Which is a mycotoxin?",
+      "options": [
+        "Aflatoxin",
+        "Penicillin",
+        "Insulin",
+        "Haemoglobin"
+      ],
+      "correct_index": 0,
+      "explanation": "Aflatoxin is produced by moulds and contaminates food.",
+      "bloom_level": "remember",
+      "tier": "B",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mpublichealth-environmental-food-q05",
+      "number": 276,
+      "stem": "Why is chain of custody important for environmental samples?",
+      "options": [
+        "It looks professional",
+        "It proves sample integrity and traceability",
+        "It reduces cost",
+        "It replaces analysis"
+      ],
+      "correct_index": 1,
+      "explanation": "Chain of custody supports legal and regulatory defensibility.",
+      "bloom_level": "understand",
+      "tier": "B",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

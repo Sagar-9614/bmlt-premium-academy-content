@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "chapter_id": "mlabmath-units-solutions",
+  "title": "SI Units, Measurements and Solution Preparation",
+  "subject_id": "mlab_mathematics_statistics",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "mlabmath-units-solutions-q01",
+      "number": 197,
+      "stem": "Which is the SI unit for substance concentration?",
+      "options": [
+        "g/dL",
+        "mol/L",
+        "mg%",
+        "IU/L"
+      ],
+      "correct_index": 1,
+      "explanation": "Substance concentration is expressed in moles per litre in the SI system.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mlabmath-units-solutions-q02",
+      "number": 198,
+      "stem": "How many grams of NaCl are needed for 250 mL of 0.9% w/v saline?",
+      "options": [
+        "0.225 g",
+        "2.25 g",
+        "9 g",
+        "22.5 g"
+      ],
+      "correct_index": 1,
+      "explanation": "0.9 g per 100 mL × 2.5 = 2.25 g.",
+      "bloom_level": "apply",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mlabmath-units-solutions-q03",
+      "number": 199,
+      "stem": "A 1:10 dilution is followed by another 1:10 dilution. What is the final dilution?",
+      "options": [
+        "1:20",
+        "1:100",
+        "1:1000",
+        "1:11"
+      ],
+      "correct_index": 1,
+      "explanation": "The dilution factors multiply: 10 × 10 = 100.",
+      "bloom_level": "apply",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mlabmath-units-solutions-q04",
+      "number": 200,
+      "stem": "Which equation describes a buffer?",
+      "options": [
+        "Beer-Lambert",
+        "Henderson-Hasselbalch",
+        "Nernst",
+        "Michaelis-Menten"
+      ],
+      "correct_index": 1,
+      "explanation": "Henderson-Hasselbalch relates pH, pKa and the acid-base ratio.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mlabmath-units-solutions-q05",
+      "number": 201,
+      "stem": "A result of 5.1234 mmol/L is reported by a method with two decimal places of precision. What is the best report?",
+      "options": [
+        "5.1234 mmol/L",
+        "5.12 mmol/L",
+        "5 mmol/L",
+        "5.123 mmol/L"
+      ],
+      "correct_index": 1,
+      "explanation": "Report to the precision the method supports, usually two decimals here.",
+      "bloom_level": "evaluate",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "chapter_id": "m9-biostatistics",
+  "title": "Biostatistics and Data Interpretation",
+  "subject_id": "mlaboratory_management",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "m9-biostatistics-q01",
+      "number": 165,
+      "stem": "Sensitivity is calculated as:",
+      "options": [
+        "TP / (TP + FP)",
+        "TN / (TN + FN)",
+        "TP / (TP + FN)",
+        "TN / (TN + FP)"
+      ],
+      "correct_index": 2,
+      "explanation": "Sensitivity is the proportion of people with disease who test positive: true positives divided by all people with disease.",
+      "bloom_level": "apply",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

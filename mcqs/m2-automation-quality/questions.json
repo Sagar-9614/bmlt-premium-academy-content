@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "chapter_id": "m2-automation-quality",
+  "title": "Automation, Quality Control and Laboratory Informatics",
+  "subject_id": "mclinical_biochemistry",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "m2-automation-quality-q01",
+      "number": 72,
+      "stem": "A single QC result exceeding the mean by more than 3 SD should be:",
+      "options": [
+        "Accepted",
+        "Rejected and investigated",
+        "Repeated without action",
+        "Ignored if the patient looks well"
+      ],
+      "correct_index": 1,
+      "explanation": "The 1-3s Westgard rule indicates rejection; the run should be investigated before patient results are released.",
+      "bloom_level": "apply",
+      "tier": "A",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}

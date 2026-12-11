@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "chapter_id": "mbasictech-electrophoresis",
+  "title": "Electrophoresis and Separation Techniques",
+  "subject_id": "mbasic_laboratory_techniques",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "mbasictech-electrophoresis-q01",
+      "number": 222,
+      "stem": "A protein at a pH above its pI will:",
+      "options": [
+        "Move toward the cathode",
+        "Move toward the anode",
+        "Not move",
+        "Precipitate"
+      ],
+      "correct_index": 1,
+      "explanation": "Above its pI, the protein has a net negative charge and migrates to the anode.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mbasictech-electrophoresis-q02",
+      "number": 223,
+      "stem": "SDS-PAGE separates proteins mainly by:",
+      "options": [
+        "Charge",
+        "Size",
+        "Colour",
+        "Isoelectric point"
+      ],
+      "correct_index": 1,
+      "explanation": "SDS coats proteins with negative charge so separation is primarily by size.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mbasictech-electrophoresis-q03",
+      "number": 224,
+      "stem": "Which technique confirms a monoclonal band?",
+      "options": [
+        "Immunofixation",
+        "Gram stain",
+        "ELISA",
+        "Flow cytometry"
+      ],
+      "correct_index": 0,
+      "explanation": "Immunofixation identifies the immunoglobulin type of the band.",
+      "bloom_level": "apply",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mbasictech-electrophoresis-q04",
+      "number": 225,
+      "stem": "A smiling gel pattern is usually caused by:",
+      "options": [
+        "Too little sample",
+        "Overheating or uneven current",
+        "Too much buffer",
+        "A short run"
+      ],
+      "correct_index": 1,
+      "explanation": "Heat during the run distorts the bands and produces a smile.",
+      "bloom_level": "apply",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mbasictech-electrophoresis-q05",
+      "number": 226,
+      "stem": "In capillary electrophoresis, electro-osmotic flow is caused by:",
+      "options": [
+        "Gravity",
+        "Charge at the capillary wall",
+        "A magnetic field",
+        "The detector"
+      ],
+      "correct_index": 1,
+      "explanation": "Ionised silanol groups create a charged wall and bulk flow of buffer.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

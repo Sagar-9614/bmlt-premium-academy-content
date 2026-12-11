@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "chapter_id": "m5-mycology-parasitology",
+  "title": "Medical Mycology and Parasitology",
+  "subject_id": "mmicrobiology",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "m5-mycology-parasitology-q01",
+      "number": 115,
+      "stem": "The gold standard for laboratory diagnosis of malaria is:",
+      "options": [
+        "Rapid antigen test",
+        "Thick and thin blood film microscopy",
+        "PCR",
+        "Bone marrow biopsy"
+      ],
+      "correct_index": 1,
+      "explanation": "Microscopy of thick and thin films allows species identification and parasite quantification; rapid tests and PCR are useful adjuncts but do not replace careful microscopy.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}

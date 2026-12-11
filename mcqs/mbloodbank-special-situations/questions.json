@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "chapter_id": "mbloodbank-special-situations",
+  "title": "Special Transfusion Situations and Apheresis",
+  "subject_id": "mblood_banking_transfusion",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "mbloodbank-special-situations-q01",
+      "number": 143,
+      "stem": "Irradiated blood products are used to prevent:",
+      "options": [
+        "Febrile reactions",
+        "Transfusion-associated GVHD",
+        "Citrate toxicity",
+        "Iron overload"
+      ],
+      "correct_index": 1,
+      "explanation": "Irradiation inactivates donor lymphocytes.",
+      "bloom_level": "remember",
+      "tier": "B",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mbloodbank-special-situations-q02",
+      "number": 144,
+      "stem": "Washed red cells are most useful for:",
+      "options": [
+        "Severe IgA deficiency with anti-IgA",
+        "Iron deficiency",
+        "Neonatal jaundice",
+        "Thrombocytopenia"
+      ],
+      "correct_index": 0,
+      "explanation": "Washing removes plasma proteins, including IgA.",
+      "bloom_level": "apply",
+      "tier": "B",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mbloodbank-special-situations-q03",
+      "number": 145,
+      "stem": "A typical neonatal transfusion dose is:",
+      "options": [
+        "1–2 mL/kg",
+        "10–20 mL/kg",
+        "50 mL/kg",
+        "100 mL/kg"
+      ],
+      "correct_index": 1,
+      "explanation": "Neonatal transfusions are small, often 10–20 mL/kg.",
+      "bloom_level": "remember",
+      "tier": "B",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mbloodbank-special-situations-q04",
+      "number": 146,
+      "stem": "Citrate toxicity during apheresis causes:",
+      "options": [
+        "Hypercalcaemia",
+        "Hypocalcaemia",
+        "Hyperkalaemia",
+        "Metabolic alkalosis"
+      ],
+      "correct_index": 1,
+      "explanation": "Citrate binds calcium, causing hypocalcaemia.",
+      "bloom_level": "understand",
+      "tier": "B",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mbloodbank-special-situations-q05",
+      "number": 147,
+      "stem": "Cell salvage reinfuses:",
+      "options": [
+        "Donor blood",
+        "The patient's own shed blood",
+        "Plasma only",
+        "Platelets only"
+      ],
+      "correct_index": 1,
+      "explanation": "Cell salvage recovers and washes the patient's own blood.",
+      "bloom_level": "remember",
+      "tier": "B",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

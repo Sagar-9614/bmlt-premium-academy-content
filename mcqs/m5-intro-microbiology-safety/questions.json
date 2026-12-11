@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "chapter_id": "m5-intro-microbiology-safety",
+  "title": "Introduction to Medical Microbiology and Laboratory Safety",
+  "subject_id": "mmicrobiology",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "m5-intro-microbiology-safety-q01",
+      "number": 109,
+      "stem": "Culture of Mycobacterium tuberculosis requires which biosafety level?",
+      "options": [
+        "BSL-1",
+        "BSL-2",
+        "BSL-3",
+        "BSL-4"
+      ],
+      "correct_index": 2,
+      "explanation": "M. tuberculosis is an airborne pathogen handled at BSL-3 with directional airflow, sealed rooms and respiratory protection; BSL-4 is reserved for agents such as Ebola and Nipah.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

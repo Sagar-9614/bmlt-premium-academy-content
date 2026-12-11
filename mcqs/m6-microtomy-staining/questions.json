@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "chapter_id": "m6-microtomy-staining",
+  "title": "Microtomy, Staining and Mounting",
+  "subject_id": "mhistopathology",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "m6-microtomy-staining-q01",
+      "number": 124,
+      "stem": "The routine thickness of a paraffin section for light microscopy is:",
+      "options": [
+        "1-2 micrometres",
+        "4-5 micrometres",
+        "10-15 micrometres",
+        "20-30 micrometres"
+      ],
+      "correct_index": 1,
+      "explanation": "Sections of 4-5 micrometres give a single cell layer with good nuclear detail; thinner sections are used for special techniques and thicker ones for screening.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}

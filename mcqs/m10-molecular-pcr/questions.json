@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "chapter_id": "m10-molecular-pcr",
+  "title": "Molecular Diagnostics: PCR and Nucleic Acid Testing",
+  "subject_id": "mmolecular_diagnostics",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "m10-molecular-pcr-q01",
+      "number": 170,
+      "stem": "PCR requires a thermostable DNA polymerase because:",
+      "options": [
+        "It works at room temperature",
+        "It survives the high denaturation temperatures",
+        "It destroys RNA",
+        "It prevents contamination"
+      ],
+      "correct_index": 1,
+      "explanation": "Taq and similar polymerases remain active through repeated 94-95 degrees C denaturation steps, enabling automated thermal cycling.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}

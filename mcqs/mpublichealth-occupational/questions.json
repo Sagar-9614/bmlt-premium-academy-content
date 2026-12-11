@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "chapter_id": "mpublichealth-occupational",
+  "title": "Occupational Health Testing",
+  "subject_id": "mpublic_health_laboratory",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "mpublichealth-occupational-q01",
+      "number": 277,
+      "stem": "Biological monitoring measures:",
+      "options": [
+        "The workplace air",
+        "The substance or metabolite in the worker",
+        "The equipment",
+        "The employer's policy"
+      ],
+      "correct_index": 1,
+      "explanation": "Biological monitoring assesses internal exposure.",
+      "bloom_level": "remember",
+      "tier": "B",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mpublichealth-occupational-q02",
+      "number": 278,
+      "stem": "A non-negative drug screen should be:",
+      "options": [
+        "Reported as positive",
+        "Confirmed by a specific method",
+        "Ignored",
+        "Repeated until negative"
+      ],
+      "correct_index": 1,
+      "explanation": "Screening requires confirmation before a result is reported.",
+      "bloom_level": "apply",
+      "tier": "B",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mpublichealth-occupational-q03",
+      "number": 279,
+      "stem": "Fitness for duty is decided by:",
+      "options": [
+        "The laboratory manager",
+        "An occupational physician with workplace knowledge",
+        "The worker's colleague",
+        "The insurance company"
+      ],
+      "correct_index": 1,
+      "explanation": "It is a medical judgement using multiple sources of information.",
+      "bloom_level": "understand",
+      "tier": "B",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mpublichealth-occupational-q04",
+      "number": 280,
+      "stem": "Which is a key ethical principle in occupational testing?",
+      "options": [
+        "Secrecy from the worker",
+        "Informed consent and confidentiality",
+        "Automatic dismissal",
+        "Sharing diagnoses with managers"
+      ],
+      "correct_index": 1,
+      "explanation": "Workers should know the purpose and control who sees their data.",
+      "bloom_level": "evaluate",
+      "tier": "B",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mpublichealth-occupational-q05",
+      "number": 281,
+      "stem": "An occupational exposure limit is:",
+      "options": [
+        "A guarantee of safety",
+        "A reference concentration for risk management",
+        "A treatment target",
+        "A lab result"
+      ],
+      "correct_index": 1,
+      "explanation": "Limits guide risk management; they are not absolute safety thresholds.",
+      "bloom_level": "evaluate",
+      "tier": "B",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

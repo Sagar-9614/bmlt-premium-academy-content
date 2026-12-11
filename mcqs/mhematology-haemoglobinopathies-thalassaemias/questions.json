@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "chapter_id": "mhematology-haemoglobinopathies-thalassaemias",
+  "title": "Haemoglobinopathies and Thalassaemias",
+  "subject_id": "mhematology",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "mhematology-haemoglobinopathies-thalassaemias-q01",
+      "number": 86,
+      "stem": "Sickle cell disease is caused by a mutation in:",
+      "options": [
+        "HBA1",
+        "HBB",
+        "G6PD",
+        "PKLR"
+      ],
+      "correct_index": 1,
+      "explanation": "The beta globin gene HBB carries the sickle mutation.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mhematology-haemoglobinopathies-thalassaemias-q02",
+      "number": 87,
+      "stem": "Which finding is typical of beta thalassaemia trait?",
+      "options": [
+        "Low HbA2",
+        "Elevated HbA2",
+        "Absent HbA",
+        "HbH inclusions"
+      ],
+      "correct_index": 1,
+      "explanation": "Beta trait increases HbA2 due to excess delta chain production.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mhematology-haemoglobinopathies-thalassaemias-q03",
+      "number": 88,
+      "stem": "Four-gene alpha thalassaemia deletion causes:",
+      "options": [
+        "Silent carrier state",
+        "HbH disease",
+        "Hydrops fetalis",
+        "Sickle cell disease"
+      ],
+      "correct_index": 2,
+      "explanation": "No alpha chains means no functional fetal or adult haemoglobin, causing hydrops fetalis.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mhematology-haemoglobinopathies-thalassaemias-q04",
+      "number": 89,
+      "stem": "Which test is used to confirm an unusual haemoglobin variant?",
+      "options": [
+        "DNA testing or a second separation method",
+        "ESR",
+        "Platelet count",
+        "Prothrombin time"
+      ],
+      "correct_index": 0,
+      "explanation": "A second method or DNA testing confirms the variant.",
+      "bloom_level": "apply",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mhematology-haemoglobinopathies-thalassaemias-q05",
+      "number": 90,
+      "stem": "A painful vaso-occlusive crisis in sickle cell disease is caused by:",
+      "options": [
+        "Polymerisation of HbS and vaso-occlusion",
+        "Iron overload",
+        "Vitamin B12 deficiency",
+        "Platelet destruction"
+      ],
+      "correct_index": 0,
+      "explanation": "Deoxygenated HbS polymerises and occludes small vessels.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

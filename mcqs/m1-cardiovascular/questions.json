@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "chapter_id": "m1-cardiovascular",
+  "title": "Cardiovascular System",
+  "subject_id": "m1-anatomy-physiology",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "m1-cardiovascular-q01",
+      "number": 18,
+      "stem": "The normal pacemaker of the heart is the:",
+      "options": [
+        "AV node",
+        "SA node",
+        "Bundle of His",
+        "Purkinje fibres"
+      ],
+      "correct_index": 1,
+      "explanation": "The SA node has the highest intrinsic rate and normally initiates each heartbeat.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "m1-cardiovascular-q02",
+      "number": 19,
+      "stem": "Cardiac output is calculated as:",
+      "options": [
+        "Heart rate × stroke volume",
+        "Stroke volume / ejection fraction",
+        "Blood pressure × heart rate",
+        "End-diastolic volume − end-systolic volume"
+      ],
+      "correct_index": 0,
+      "explanation": "CO = HR × SV; the last option defines stroke volume, not cardiac output.",
+      "bloom_level": "apply",
+      "tier": "A",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "m1-cardiovascular-q03",
+      "number": 20,
+      "stem": "Which chamber has the thickest myocardial wall in a normal heart?",
+      "options": [
+        "Right atrium",
+        "Right ventricle",
+        "Left atrium",
+        "Left ventricle"
+      ],
+      "correct_index": 3,
+      "explanation": "The left ventricle generates systemic pressure and therefore has the thickest myocardium.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "m1-cardiovascular-q04",
+      "number": 21,
+      "stem": "Stimulation of the vagus nerve normally causes:",
+      "options": [
+        "Increased heart rate",
+        "Decreased heart rate",
+        "Increased contractility",
+        "Systemic vasoconstriction"
+      ],
+      "correct_index": 1,
+      "explanation": "Parasympathetic vagal activity slows the SA node and AV conduction, reducing heart rate.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "m1-cardiovascular-q05",
+      "number": 22,
+      "stem": "The P wave on an ECG represents:",
+      "options": [
+        "Ventricular depolarisation",
+        "Atrial depolarisation",
+        "Ventricular repolarisation",
+        "AV nodal delay"
+      ],
+      "correct_index": 1,
+      "explanation": "The P wave is produced by atrial depolarisation; the PR interval includes the AV nodal delay.",
+      "bloom_level": "apply",
+      "tier": "A",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "m1-cardiovascular-q06",
+      "number": 23,
+      "stem": "Which is the most cardiospecific marker of myocardial injury among the following?",
+      "options": [
+        "Total CK",
+        "LDH",
+        "Cardiac troponin",
+        "AST"
+      ],
+      "correct_index": 2,
+      "explanation": "Cardiac troponin I and T are expressed in cardiac muscle and are more specific than CK, LDH or AST.",
+      "bloom_level": "analyze",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

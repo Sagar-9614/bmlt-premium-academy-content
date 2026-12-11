@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "chapter_id": "m10-flow-cytometry",
+  "title": "Flow Cytometry and Cell Sorting",
+  "subject_id": "madvanced_instrumentation",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "m10-flow-cytometry-q01",
+      "number": 180,
+      "stem": "CD4 counting by flow cytometry is used to assess:",
+      "options": [
+        "B cell function",
+        "T helper cell number",
+        "Platelet activation",
+        "Neutrophil oxidative burst"
+      ],
+      "correct_index": 1,
+      "explanation": "CD4 is a marker of T helper cells; absolute CD4 counts guide monitoring and prophylaxis in HIV infection.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "chapter_id": "mrnd-emerging-omics",
+  "title": "Emerging Technologies and Omics",
+  "subject_id": "mresearch_development",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "mrnd-emerging-omics-q01",
+      "number": 252,
+      "stem": "Which is a key quality challenge for POCT?",
+      "options": [
+        "Too much central control",
+        "Operator competency and connectivity",
+        "Excessive sample volume",
+        "Too few devices"
+      ],
+      "correct_index": 1,
+      "explanation": "Testing by non-laboratory staff requires training, QC and result transmission.",
+      "bloom_level": "apply",
+      "tier": "B",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mrnd-emerging-omics-q02",
+      "number": 253,
+      "stem": "Mass spectrometry separates ions by:",
+      "options": [
+        "Colour",
+        "Mass-to-charge ratio",
+        "Temperature",
+        "pH"
+      ],
+      "correct_index": 1,
+      "explanation": "The mass analyser separates ions according to m/z.",
+      "bloom_level": "remember",
+      "tier": "B",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mrnd-emerging-omics-q03",
+      "number": 254,
+      "stem": "Proteomics is the study of:",
+      "options": [
+        "DNA",
+        "RNA",
+        "Proteins",
+        "Small molecules"
+      ],
+      "correct_index": 2,
+      "explanation": "Proteomics studies proteins and their modifications.",
+      "bloom_level": "remember",
+      "tier": "B",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mrnd-emerging-omics-q04",
+      "number": 255,
+      "stem": "A new omics biomarker should be validated in:",
+      "options": [
+        "The same discovery cohort",
+        "Independent cohorts",
+        "A single patient",
+        "A animal model only"
+      ],
+      "correct_index": 1,
+      "explanation": "Independent validation reduces overfitting and confirms generalisability.",
+      "bloom_level": "evaluate",
+      "tier": "B",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mrnd-emerging-omics-q05",
+      "number": 256,
+      "stem": "The main goal of health technology assessment is to:",
+      "options": [
+        "Increase sales",
+        "Evaluate clinical, economic and social effects",
+        "Replace clinicians",
+        "Reduce regulation"
+      ],
+      "correct_index": 1,
+      "explanation": "HTA informs adoption by weighing benefits, costs and broader impact.",
+      "bloom_level": "understand",
+      "tier": "B",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

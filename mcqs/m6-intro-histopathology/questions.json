@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "chapter_id": "m6-intro-histopathology",
+  "title": "Introduction to Histopathology and Laboratory Safety",
+  "subject_id": "mhistopathology",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "m6-intro-histopathology-q01",
+      "number": 122,
+      "stem": "The standard universal fixative for surgical specimens is:",
+      "options": [
+        "Absolute alcohol",
+        "10% neutral buffered formalin",
+        "Bouin solution",
+        "Glutaraldehyde"
+      ],
+      "correct_index": 1,
+      "explanation": "10% neutral buffered formalin cross-links proteins, preserves morphology and is compatible with most stains and immunohistochemistry; unbuffered formalin can form acid formalin pigment.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}

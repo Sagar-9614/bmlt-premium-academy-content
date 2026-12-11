@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "chapter_id": "mlis-bioinformatics-digital-pathology",
+  "title": "Bioinformatics, Digital Pathology and AI",
+  "subject_id": "mlaboratory_informatics",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "mlis-bioinformatics-digital-pathology-q01",
+      "number": 242,
+      "stem": "What is the first step in a sequencing bioinformatics pipeline?",
+      "options": [
+        "Variant calling",
+        "Quality control of reads",
+        "Clinical reporting",
+        "Database upload"
+      ],
+      "correct_index": 1,
+      "explanation": "Raw read quality must be checked before alignment and variant calling.",
+      "bloom_level": "remember",
+      "tier": "B",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mlis-bioinformatics-digital-pathology-q02",
+      "number": 243,
+      "stem": "Whole-slide imaging produces:",
+      "options": [
+        "A paper report",
+        "A digital image of an entire slide",
+        "A blood count",
+        "A gel"
+      ],
+      "correct_index": 1,
+      "explanation": "WSI scans the whole slide at high resolution.",
+      "bloom_level": "remember",
+      "tier": "B",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mlis-bioinformatics-digital-pathology-q03",
+      "number": 244,
+      "stem": "Model drift means:",
+      "options": [
+        "The model is faster",
+        "Performance changes as data or population changes",
+        "The model is more explainable",
+        "The model needs no validation"
+      ],
+      "correct_index": 1,
+      "explanation": "Drift is a decline or change in performance after deployment.",
+      "bloom_level": "evaluate",
+      "tier": "B",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mlis-bioinformatics-digital-pathology-q04",
+      "number": 245,
+      "stem": "A variant of uncertain significance should be:",
+      "options": [
+        "Treated as pathogenic",
+        "Interpreted with caution and additional evidence",
+        "Ignored completely",
+        "Reported without context"
+      ],
+      "correct_index": 1,
+      "explanation": "VUS requires caution and further evidence; it is not a diagnosis by itself.",
+      "bloom_level": "evaluate",
+      "tier": "B",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mlis-bioinformatics-digital-pathology-q05",
+      "number": 246,
+      "stem": "Which is essential before using an AI tool clinically?",
+      "options": [
+        "A colourful dashboard",
+        "Validation for the intended use and population",
+        "A social media account",
+        "Unlimited storage"
+      ],
+      "correct_index": 1,
+      "explanation": "Clinical use requires validation for the intended purpose and population.",
+      "bloom_level": "apply",
+      "tier": "B",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

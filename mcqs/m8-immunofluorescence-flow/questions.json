@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "chapter_id": "m8-immunofluorescence-flow",
+  "title": "Immunofluorescence, Flow Cytometry and Quality Control",
+  "subject_id": "mimmunology_serology",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "m8-immunofluorescence-flow-q01",
+      "number": 155,
+      "stem": "Flow cytometry measures:",
+      "options": [
+        "The mass of cells",
+        "Fluorescence and light scatter of individual cells",
+        "Serum protein concentration",
+        "Clotting time"
+      ],
+      "correct_index": 1,
+      "explanation": "Cells pass single file through a laser beam; forward scatter indicates size, side scatter indicates granularity, and fluorescence detects labelled markers.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

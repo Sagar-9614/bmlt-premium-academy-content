@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "chapter_id": "m3-platelets-haemostasis",
+  "title": "Platelets and Primary Haemostasis",
+  "subject_id": "mhematology",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "m3-platelets-haemostasis-q01",
+      "number": 83,
+      "stem": "von Willebrand factor is primarily responsible for:",
+      "options": [
+        "Platelet adhesion to exposed collagen",
+        "Fibrin polymerisation",
+        "Clot retraction",
+        "Fibrinolysis"
+      ],
+      "correct_index": 0,
+      "explanation": "vWF bridges platelet GPIb/IX/V to collagen under shear stress and also carries factor VIII; deficiency causes a mucocutaneous bleeding tendency.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}
