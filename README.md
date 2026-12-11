@@ -12,9 +12,14 @@ changes now arrive only with a new app version.
 
 ```
 app-release.json    the in-app updater manifest
+mcqs/               owner-uploaded MCQ packs (downloaded and cached offline)
 README.md           this file
 Releases            the signed student APK, one asset per version
 ```
+
+`mcqs/index.json` lists the extra question packs. The app downloads a pack once,
+stores it locally, and then serves it offline. See `mcqs/README.md` for the file
+format and upload steps.
 
 `app-release.json` tells an installed app:
 

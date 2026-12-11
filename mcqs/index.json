@@ -1,0 +1,6 @@
+{
+  "schema": 1,
+  "version": "2026-12-11.1",
+  "note": "List every MCQ pack here. Add the JSON file in this mcqs/ folder, then add an entry below. The app downloads these files once and keeps them offline.",
+  "packs": []
+}
