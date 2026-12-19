@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "chapter_id": "mrnd-biobanking-trials",
+  "title": "Biobanking and Clinical Trials",
+  "subject_id": "mresearch_development",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "mrnd-biobanking-trials-q01",
+      "number": 257,
+      "stem": "The most important reason to aliquot samples is to:",
+      "options": [
+        "Save space",
+        "Avoid repeated freeze-thaw",
+        "Make them look neat",
+        "Reduce consent requirements"
+      ],
+      "correct_index": 1,
+      "explanation": "Aliquots allow single-use retrieval and preserve analyte stability.",
+      "bloom_level": "apply",
+      "tier": "B",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mrnd-biobanking-trials-q02",
+      "number": 258,
+      "stem": "Broad consent is:",
+      "options": [
+        "Consent for one specific test",
+        "Consent for future research within a governance framework",
+        "No consent",
+        "Consent by a relative only"
+      ],
+      "correct_index": 1,
+      "explanation": "Broad consent covers future uses under approved governance.",
+      "bloom_level": "understand",
+      "tier": "B",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mrnd-biobanking-trials-q03",
+      "number": 259,
+      "stem": "GCLP is most closely related to:",
+      "options": [
+        "Good Clinical Practice and ISO 15189",
+        "Accounting standards",
+        "Marketing",
+        "Building codes"
+      ],
+      "correct_index": 0,
+      "explanation": "GCLP combines clinical trial and laboratory quality principles.",
+      "bloom_level": "remember",
+      "tier": "B",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mrnd-biobanking-trials-q04",
+      "number": 260,
+      "stem": "A chain of custody records:",
+      "options": [
+        "Only the final result",
+        "Every handler and transfer of a specimen",
+        "The price",
+        "The patient's address"
+      ],
+      "correct_index": 1,
+      "explanation": "Chain of custody provides an unbroken trace of possession.",
+      "bloom_level": "remember",
+      "tier": "B",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mrnd-biobanking-trials-q05",
+      "number": 261,
+      "stem": "Which is a biomarker?",
+      "options": [
+        "A lab instrument",
+        "A measured indicator of disease or treatment response",
+        "A type of consent",
+        "A freezer alarm"
+      ],
+      "correct_index": 1,
+      "explanation": "A biomarker is a biological measurement linked to a process or outcome.",
+      "bloom_level": "understand",
+      "tier": "B",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

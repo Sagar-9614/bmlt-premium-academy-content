@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "chapter_id": "m6-special-stains",
+  "title": "Special Stains and Histochemistry",
+  "subject_id": "mhistopathology",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "m6-special-stains-q01",
+      "number": 125,
+      "stem": "Congo red staining with apple-green birefringence under polarised light indicates:",
+      "options": [
+        "Amyloid",
+        "Glycogen",
+        "Iron",
+        "Melanin"
+      ],
+      "correct_index": 0,
+      "explanation": "Congo red binds amyloid fibrils and produces apple-green birefringence under cross-polarised light, a classic confirmatory finding.",
+      "bloom_level": "apply",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

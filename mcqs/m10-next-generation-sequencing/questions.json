@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "chapter_id": "m10-next-generation-sequencing",
+  "title": "Next-Generation Sequencing and Genomic Applications",
+  "subject_id": "mmolecular_diagnostics",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "m10-next-generation-sequencing-q01",
+      "number": 171,
+      "stem": "The main advantage of next-generation sequencing over Sanger sequencing is:",
+      "options": [
+        "It reads longer single molecules",
+        "Massively parallel sequencing of many fragments",
+        "It requires no bioinformatics",
+        "It is always cheaper per sample"
+      ],
+      "correct_index": 1,
+      "explanation": "NGS sequences millions of fragments simultaneously, enabling whole-genome, exome and targeted panel analysis at high throughput.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

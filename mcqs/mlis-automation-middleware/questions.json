@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "chapter_id": "mlis-automation-middleware",
+  "title": "Laboratory Automation and Middleware",
+  "subject_id": "mlaboratory_informatics",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "mlis-automation-middleware-q01",
+      "number": 237,
+      "stem": "Which is a pre-analytical automation task?",
+      "options": [
+        "Centrifugation",
+        "Measuring glucose",
+        "Validating a result",
+        "Printing a report"
+      ],
+      "correct_index": 0,
+      "explanation": "Centrifugation happens before analysis.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mlis-automation-middleware-q02",
+      "number": 238,
+      "stem": "Middleware sits between:",
+      "options": [
+        "Patient and clinician",
+        "Analysers and the LIS",
+        "Two hospitals only",
+        "The printer and the phone"
+      ],
+      "correct_index": 1,
+      "explanation": "Middleware routes and rules data between analysers and the LIS.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mlis-automation-middleware-q03",
+      "number": 239,
+      "stem": "A key risk of TLA is:",
+      "options": [
+        "Too many manual steps",
+        "A single point of failure",
+        "Less traceability",
+        "Slower turnaround always"
+      ],
+      "correct_index": 1,
+      "explanation": "One track or control failure can stop the whole line.",
+      "bloom_level": "evaluate",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mlis-automation-middleware-q04",
+      "number": 240,
+      "stem": "Autoverification rules should be:",
+      "options": [
+        "Hidden from staff",
+        "Validated, documented and monitored",
+        "Changed daily without review",
+        "Applied only to critical values"
+      ],
+      "correct_index": 1,
+      "explanation": "Rules are clinical logic and need governance.",
+      "bloom_level": "apply",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mlis-automation-middleware-q05",
+      "number": 241,
+      "stem": "Which indicator best detects sample loss?",
+      "options": [
+        "Number of tubes purchased",
+        "Lost specimens ÷ total specimens",
+        "Number of analysers",
+        "Average patient age"
+      ],
+      "correct_index": 1,
+      "explanation": "Sample loss rate directly measures lost specimens.",
+      "bloom_level": "apply",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

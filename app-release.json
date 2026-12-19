@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "versionCode": 25,
+  "versionName": "2.15.0",
+  "apkUrl": "https://github.com/Sagar-9614/bmlt-premium-academy-content/releases/download/v2.15.0/mlt-hub-2.15.0.apk",
+  "sha256": "7a7fbd2bc56c43441c32c76a02c733b83e4d414640589be3f11433e387bb459a",
+  "sizeBytes": 45323151,
+  "publishedAt": "2026-12-19T03:27:16Z",
+  "notes": "MLT Hub 2.15.0 (versionCode 25) - formerly BMLT Premium Academy\n\n- Renamed to MLT Hub with a new hexagon microscope/ECG logo and adaptive launcher icon.\n- Added 12 native offline animated study illustrations across onboarding, Home, Lab Guide, AI Studio, Flashcards, Calculators, Achievements and Exam Centre.\n- Added the offline bilingual Lab Guide: 6 categories and 20 draft procedures (Bangla + English) with steps, observation, interpretation, viva and linked chapters/videos. Every procedure is a draft for educational use and needs laboratory/clinical review.\n- Room v4 migration adds Lab Guide tables and FTS4 search; owner hide rules filter MCQs before ranking.\n- Added a Large text accessibility setting. No new permissions or network calls; protected content assets are unchanged.\n- Package id and signing key are unchanged, so 2.15.0 installs over earlier builds and keeps app data.\n\nOpen MLT Hub -> Home or Settings -> App updates -> Update. Android's installer confirms; nothing installs silently."
+}

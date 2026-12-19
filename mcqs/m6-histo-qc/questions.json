@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "chapter_id": "m6-histo-qc",
+  "title": "Quality Control and Automation in Histopathology",
+  "subject_id": "mhistopathology",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "m6-histo-qc-q01",
+      "number": 127,
+      "stem": "The correct negative control for immunohistochemistry is a section that:",
+      "options": [
+        "Contains the target antigen",
+        "Is treated identically but omits the primary antibody",
+        "Is stained with haematoxylin only",
+        "Uses a different detection system"
+      ],
+      "correct_index": 1,
+      "explanation": "Omitting the primary antibody tests for non-specific binding of the secondary antibody or detection system; a positive control confirms that the antigen and reagents are working.",
+      "bloom_level": "analyze",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

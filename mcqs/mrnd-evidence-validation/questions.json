@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "chapter_id": "mrnd-evidence-validation",
+  "title": "Evidence-Based Laboratory Medicine and Method Validation",
+  "subject_id": "mresearch_development",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "mrnd-evidence-validation-q01",
+      "number": 247,
+      "stem": "Which study design is best for diagnostic accuracy?",
+      "options": [
+        "Case series",
+        "Cross-sectional study with a reference standard",
+        "Expert opinion",
+        "Animal study"
+      ],
+      "correct_index": 1,
+      "explanation": "A cross-sectional study comparing the test with a reference standard in the intended population is the standard design.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mrnd-evidence-validation-q02",
+      "number": 248,
+      "stem": "A positive likelihood ratio of 12 means:",
+      "options": [
+        "The test is useless",
+        "A positive result strongly increases the probability of disease",
+        "The test is specific but not sensitive",
+        "The prevalence is 12%"
+      ],
+      "correct_index": 1,
+      "explanation": "Values above 10 provide strong rule-in evidence.",
+      "bloom_level": "apply",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mrnd-evidence-validation-q03",
+      "number": 249,
+      "stem": "Which is part of analytical validation?",
+      "options": [
+        "Cost analysis",
+        "Interference testing",
+        "Patient satisfaction",
+        "Staff scheduling"
+      ],
+      "correct_index": 1,
+      "explanation": "Interference is an analytical performance characteristic.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mrnd-evidence-validation-q04",
+      "number": 250,
+      "stem": "Verification is performed when:",
+      "options": [
+        "A brand-new method is invented",
+        "A manufacturer-validated method is introduced locally",
+        "A patient requests it",
+        "A result is critical"
+      ],
+      "correct_index": 1,
+      "explanation": "Verification confirms local performance of an already validated method.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mrnd-evidence-validation-q05",
+      "number": 251,
+      "stem": "Measurement uncertainty is largest near:",
+      "options": [
+        "The middle of the reference range",
+        "A clinical decision limit",
+        "Zero concentration",
+        "The end of the run"
+      ],
+      "correct_index": 1,
+      "explanation": "Near a decision limit, uncertainty can change the clinical classification, so it matters most there.",
+      "bloom_level": "evaluate",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

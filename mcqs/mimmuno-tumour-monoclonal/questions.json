@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "chapter_id": "mimmuno-tumour-monoclonal",
+  "title": "Tumour Immunology and Monoclonal Gammopathies",
+  "subject_id": "mimmunology_serology",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "mimmuno-tumour-monoclonal-q01",
+      "number": 156,
+      "stem": "Which test identifies the heavy and light chains of a monoclonal protein?",
+      "options": [
+        "SPEP",
+        "Immunofixation",
+        "CRP",
+        "ESR"
+      ],
+      "correct_index": 1,
+      "explanation": "Immunofixation uses specific antisera to identify the chains.",
+      "bloom_level": "remember",
+      "tier": "B",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mimmuno-tumour-monoclonal-q02",
+      "number": 157,
+      "stem": "MGUS is characterised by:",
+      "options": [
+        "CRAB features",
+        "A monoclonal protein without organ damage",
+        "Bone lesions",
+        "Renal failure"
+      ],
+      "correct_index": 1,
+      "explanation": "MGUS is asymptomatic and lacks myeloma-defining organ damage.",
+      "bloom_level": "understand",
+      "tier": "B",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mimmuno-tumour-monoclonal-q03",
+      "number": 158,
+      "stem": "A high kappa/lambda free light chain ratio suggests:",
+      "options": [
+        "A polyclonal response",
+        "A clonal plasma cell disorder",
+        "Iron deficiency",
+        "Infection"
+      ],
+      "correct_index": 1,
+      "explanation": "An abnormal ratio indicates clonal excess of one light chain.",
+      "bloom_level": "apply",
+      "tier": "B",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mimmuno-tumour-monoclonal-q04",
+      "number": 159,
+      "stem": "Which immunotherapy toxicity is a medical emergency?",
+      "options": [
+        "Mild rash",
+        "Immune-mediated myocarditis",
+        "Local injection site reaction",
+        "Dry skin"
+      ],
+      "correct_index": 1,
+      "explanation": "Immune-mediated myocarditis can be rapidly fatal.",
+      "bloom_level": "apply",
+      "tier": "B",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mimmuno-tumour-monoclonal-q05",
+      "number": 160,
+      "stem": "Pseudoprogression is:",
+      "options": [
+        "True tumour growth",
+        "Apparent growth due to inflammation after immunotherapy",
+        "A lab error",
+        "A type of remission"
+      ],
+      "correct_index": 1,
+      "explanation": "Immune infiltration can mimic progression on imaging.",
+      "bloom_level": "understand",
+      "tier": "B",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

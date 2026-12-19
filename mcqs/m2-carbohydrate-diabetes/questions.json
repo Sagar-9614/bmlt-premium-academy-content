@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "chapter_id": "m2-carbohydrate-diabetes",
+  "title": "Carbohydrate Metabolism and Diabetes Mellitus",
+  "subject_id": "mclinical_biochemistry",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "m2-carbohydrate-diabetes-q01",
+      "number": 66,
+      "stem": "Which fasting plasma glucose value meets the ADA diagnostic threshold for diabetes mellitus?",
+      "options": [
+        "100 mg/dL",
+        "110 mg/dL",
+        "126 mg/dL",
+        "140 mg/dL"
+      ],
+      "correct_index": 2,
+      "explanation": "The ADA diagnostic threshold is fasting plasma glucose ≥126 mg/dL, confirmed on a second test unless the diagnosis is unequivocal.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}

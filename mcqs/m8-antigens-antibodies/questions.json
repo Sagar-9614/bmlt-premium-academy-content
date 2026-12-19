@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "chapter_id": "m8-antigens-antibodies",
+  "title": "Antigens, Antibodies and Immunoglobulin Classes",
+  "subject_id": "mimmunology_serology",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "m8-antigens-antibodies-q01",
+      "number": 150,
+      "stem": "The first antibody class produced in a primary immune response is:",
+      "options": [
+        "IgG",
+        "IgM",
+        "IgA",
+        "IgE"
+      ],
+      "correct_index": 1,
+      "explanation": "Naive B cells initially produce IgM; class switching to IgG, IgA or IgE occurs later with T cell help and repeated antigen exposure.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}

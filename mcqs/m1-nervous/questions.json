@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "chapter_id": "m1-nervous",
+  "title": "Nervous System",
+  "subject_id": "m1-anatomy-physiology",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "m1-nervous-q01",
+      "number": 42,
+      "stem": "The resting membrane potential of a typical neuron is approximately:",
+      "options": [
+        "−70 mV",
+        "0 mV",
+        "+30 mV",
+        "+70 mV"
+      ],
+      "correct_index": 0,
+      "explanation": "The resting potential is about −70 mV, maintained by ion gradients and selective permeability.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "m1-nervous-q02",
+      "number": 43,
+      "stem": "The neurotransmitter at the neuromuscular junction is:",
+      "options": [
+        "Noradrenaline",
+        "Acetylcholine",
+        "Dopamine",
+        "GABA"
+      ],
+      "correct_index": 1,
+      "explanation": "Motor neurons release acetylcholine, which binds nicotinic receptors on the motor end plate.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "m1-nervous-q03",
+      "number": 44,
+      "stem": "Cerebrospinal fluid is produced mainly by the:",
+      "options": [
+        "Arachnoid villi",
+        "Choroid plexus",
+        "Pia mater",
+        "Pineal gland"
+      ],
+      "correct_index": 1,
+      "explanation": "The choroid plexus produces most CSF; arachnoid villi reabsorb it.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "m1-nervous-q04",
+      "number": 45,
+      "stem": "Which CSF pattern is most typical of acute bacterial meningitis?",
+      "options": [
+        "Lymphocytosis with normal glucose",
+        "Neutrophilic pleocytosis with low glucose and high protein",
+        "Normal cell count with high protein",
+        "Eosinophilia with normal glucose"
+      ],
+      "correct_index": 1,
+      "explanation": "Bacterial meningitis typically produces neutrophilic pleocytosis, high protein and low CSF glucose.",
+      "bloom_level": "analyze",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "m1-nervous-q05",
+      "number": 46,
+      "stem": "The knee-jerk reflex is an example of a:",
+      "options": [
+        "Monosynaptic stretch reflex",
+        "Polysynaptic withdrawal reflex",
+        "Cranial nerve reflex",
+        "Conditioned reflex"
+      ],
+      "correct_index": 0,
+      "explanation": "The stretch reflex involves a single synapse between the afferent fibre and the motor neuron.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

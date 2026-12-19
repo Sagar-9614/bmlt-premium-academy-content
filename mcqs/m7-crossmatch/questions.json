@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "chapter_id": "m7-crossmatch",
+  "title": "Crossmatching and Compatibility Testing",
+  "subject_id": "mblood_banking_transfusion",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "m7-crossmatch-q01",
+      "number": 134,
+      "stem": "The immediate spin crossmatch primarily detects:",
+      "options": [
+        "Rh incompatibility",
+        "ABO incompatibility",
+        "Kell incompatibility",
+        "Platelet antibodies"
+      ],
+      "correct_index": 1,
+      "explanation": "Immediate spin at room temperature detects IgM antibodies, chiefly anti-A and anti-B, and is a final check of ABO compatibility before the antiglobulin phase.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

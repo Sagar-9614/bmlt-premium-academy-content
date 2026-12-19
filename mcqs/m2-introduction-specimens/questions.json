@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "chapter_id": "m2-introduction-specimens",
+  "title": "Introduction, Specimens and Analytical Principles",
+  "subject_id": "mclinical_biochemistry",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "m2-introduction-specimens-q01",
+      "number": 65,
+      "stem": "Which anticoagulant is most suitable for routine clinical chemistry assays?",
+      "options": [
+        "EDTA",
+        "Lithium heparin",
+        "Sodium citrate",
+        "Potassium oxalate"
+      ],
+      "correct_index": 1,
+      "explanation": "Lithium heparin binds few cations and interferes minimally with most chemistry assays; EDTA chelates calcium and citrate dilutes the sample.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}

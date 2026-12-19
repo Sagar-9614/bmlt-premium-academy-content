@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "chapter_id": "m3-haematology-automation-qc",
+  "title": "Automation and Quality Control in Haematology",
+  "subject_id": "mhematology",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "m3-haematology-automation-qc-q01",
+      "number": 85,
+      "stem": "Platelet clumping in an EDTA sample most commonly causes:",
+      "options": [
+        "True thrombocytosis",
+        "Pseudothrombocytopenia",
+        "Platelet satellitism",
+        "A raised MPV"
+      ],
+      "correct_index": 1,
+      "explanation": "EDTA-dependent platelet agglutination is a pre-analytical artefact; the analyser undercounts platelets, and a citrate sample or smear review is needed to confirm the true count.",
+      "bloom_level": "analyze",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

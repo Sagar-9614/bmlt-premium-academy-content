@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "chapter_id": "m10-analysers-automation",
+  "title": "Automated Analysers and Laboratory Automation",
+  "subject_id": "madvanced_instrumentation",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "m10-analysers-automation-q01",
+      "number": 178,
+      "stem": "Carryover between samples on an automated analyser is prevented mainly by:",
+      "options": [
+        "Increasing reagent volume",
+        "Probe washing and appropriate dispense sequence",
+        "Using larger cuvettes",
+        "Reducing incubation time"
+      ],
+      "correct_index": 1,
+      "explanation": "Carryover is controlled by washing the probe between aspirations, using disposable tips or designing the run order so that high-concentration samples do not contaminate low-concentration ones.",
+      "bloom_level": "apply",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

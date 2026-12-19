@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "chapter_id": "m9-financial-management",
+  "title": "Financial Management, Budgeting and Costing",
+  "subject_id": "mlaboratory_management",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "m9-financial-management-q01",
+      "number": 167,
+      "stem": "The cost per test should include:",
+      "options": [
+        "Reagent cost only",
+        "Reagents, labour, overhead and equipment",
+        "Only the analyser purchase price",
+        "Only staff salaries"
+      ],
+      "correct_index": 1,
+      "explanation": "A true cost per test includes reagents and consumables, direct and indirect labour, equipment depreciation or lease, utilities, quality control, waste disposal and administrative overhead.",
+      "bloom_level": "apply",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "chapter_id": "m10-poct-biosensors",
+  "title": "Point-of-Care Testing, Biosensors and Future Technologies",
+  "subject_id": "madvanced_instrumentation",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "m10-poct-biosensors-q01",
+      "number": 181,
+      "stem": "A biosensor converts:",
+      "options": [
+        "A biological signal into a measurable signal",
+        "A chemical into a drug",
+        "A cell into a colony",
+        "A protein into DNA"
+      ],
+      "correct_index": 0,
+      "explanation": "A biosensor couples a biological recognition element to a transducer that converts binding or reaction into an electrical, optical or other measurable signal.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}

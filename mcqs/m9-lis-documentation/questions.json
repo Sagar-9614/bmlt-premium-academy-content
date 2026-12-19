@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "chapter_id": "m9-lis-documentation",
+  "title": "Laboratory Information Systems and Documentation",
+  "subject_id": "mlaboratory_management",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "m9-lis-documentation-q01",
+      "number": 166,
+      "stem": "Before autoverification rules are used for patient results, they must be:",
+      "options": [
+        "Kept secret from staff",
+        "Validated and monitored",
+        "Applied only to research samples",
+        "Reviewed once every ten years"
+      ],
+      "correct_index": 1,
+      "explanation": "Autoverification rules require documented validation, change control and ongoing monitoring to ensure that abnormal or implausible results are held for review.",
+      "bloom_level": "apply",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "chapter_id": "mpublichealth-emergency-global",
+  "title": "Laboratory Response to Emergencies and Global Health",
+  "subject_id": "mpublic_health_laboratory",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "mpublichealth-emergency-global-q01",
+      "number": 267,
+      "stem": "Surge capacity means:",
+      "options": [
+        "Reducing testing",
+        "Expanding capacity during a sudden demand",
+        "Closing the laboratory",
+        "Storing results"
+      ],
+      "correct_index": 1,
+      "explanation": "Surge capacity is the ability to scale up testing and support.",
+      "bloom_level": "remember",
+      "tier": "B",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mpublichealth-emergency-global-q02",
+      "number": 268,
+      "stem": "Which specimen is most likely to require a reference laboratory?",
+      "options": [
+        "Routine urine",
+        "A suspected high-risk biological agent",
+        "A fasting glucose",
+        "A pregnancy test"
+      ],
+      "correct_index": 1,
+      "explanation": "High-risk agents require designated reference laboratories and appropriate biosafety.",
+      "bloom_level": "apply",
+      "tier": "B",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mpublichealth-emergency-global-q03",
+      "number": 269,
+      "stem": "A tiered laboratory network is designed to:",
+      "options": [
+        "Duplicate all testing everywhere",
+        "Link laboratories by capability and referral",
+        "Eliminate quality control",
+        "Replace clinicians"
+      ],
+      "correct_index": 1,
+      "explanation": "Tiered networks match testing complexity to laboratory capability.",
+      "bloom_level": "understand",
+      "tier": "B",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mpublichealth-emergency-global-q04",
+      "number": 270,
+      "stem": "During an emergency, quality control should be:",
+      "options": [
+        "Abandoned",
+        "Maintained for essential tests",
+        "Performed only after the emergency",
+        "Replaced by guesses"
+      ],
+      "correct_index": 1,
+      "explanation": "Essential quality controls must continue to protect patients.",
+      "bloom_level": "evaluate",
+      "tier": "B",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mpublichealth-emergency-global-q05",
+      "number": 271,
+      "stem": "Which is a key element of an emergency plan?",
+      "options": [
+        "A single untrained person",
+        "A tested communication and call tree",
+        "No stockpile",
+        "No documentation"
+      ],
+      "correct_index": 1,
+      "explanation": "Communication and tested roles are essential.",
+      "bloom_level": "apply",
+      "tier": "B",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

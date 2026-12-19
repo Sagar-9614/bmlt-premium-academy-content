@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "chapter_id": "m5-gram-negative-bacilli",
+  "title": "Gram-Negative Bacilli and Enteric Pathogens",
+  "subject_id": "mmicrobiology",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "m5-gram-negative-bacilli-q01",
+      "number": 113,
+      "stem": "On MacConkey agar, a lactose-fermenting Gram-negative bacillus produces:",
+      "options": [
+        "Colourless colonies",
+        "Pink colonies",
+        "Black colonies",
+        "Green colonies"
+      ],
+      "correct_index": 1,
+      "explanation": "Lactose fermentation lowers the pH and turns the neutral red indicator pink; non-lactose fermenters such as Salmonella and Shigella remain colourless.",
+      "bloom_level": "apply",
+      "tier": "A",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}

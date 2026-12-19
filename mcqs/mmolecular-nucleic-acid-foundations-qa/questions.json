@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "chapter_id": "mmolecular-nucleic-acid-foundations-qa",
+  "title": "Nucleic Acid Foundations and Molecular Quality Assurance",
+  "subject_id": "mmolecular_diagnostics",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "mmolecular-nucleic-acid-foundations-qa-q01",
+      "number": 172,
+      "stem": "Which base replaces thymine in RNA?",
+      "options": [
+        "Adenine",
+        "Uracil",
+        "Guanine",
+        "Cytosine"
+      ],
+      "correct_index": 1,
+      "explanation": "RNA contains uracil instead of thymine.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mmolecular-nucleic-acid-foundations-qa-q02",
+      "number": 173,
+      "stem": "Transcription produces:",
+      "options": [
+        "DNA",
+        "RNA",
+        "Protein",
+        "Lipid"
+      ],
+      "correct_index": 1,
+      "explanation": "Transcription synthesises RNA from a DNA template.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mmolecular-nucleic-acid-foundations-qa-q03",
+      "number": 174,
+      "stem": "A260/A280 mainly assesses:",
+      "options": [
+        "Amplification efficiency",
+        "Purity of nucleic acid",
+        "Contamination",
+        "Fragment size"
+      ],
+      "correct_index": 1,
+      "explanation": "The ratio gives a rough purity estimate, not amplifiability.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mmolecular-nucleic-acid-foundations-qa-q04",
+      "number": 175,
+      "stem": "An internal control is used to detect:",
+      "options": [
+        "Contamination only",
+        "Extraction failure and inhibition",
+        "A specific mutation",
+        "The patient's diagnosis"
+      ],
+      "correct_index": 1,
+      "explanation": "The internal control confirms the assay worked in that sample.",
+      "bloom_level": "apply",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mmolecular-nucleic-acid-foundations-qa-q05",
+      "number": 176,
+      "stem": "Which practice reduces contamination?",
+      "options": [
+        "Using one area for all steps",
+        "Separating pre- and post-amplification areas",
+        "Reusing tips",
+        "Opening tubes widely"
+      ],
+      "correct_index": 1,
+      "explanation": "Physical separation is a key contamination control.",
+      "bloom_level": "apply",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

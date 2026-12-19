@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "chapter_id": "m7-donor-selection",
+  "title": "Introduction to Blood Banking and Donor Selection",
+  "subject_id": "mblood_banking_transfusion",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "m7-donor-selection-q01",
+      "number": 130,
+      "stem": "The minimum haemoglobin for accepting a blood donor in India is:",
+      "options": [
+        "10.0 g/dL",
+        "11.5 g/dL",
+        "12.5 g/dL",
+        "14.0 g/dL"
+      ],
+      "correct_index": 2,
+      "explanation": "Indian standards require a haemoglobin of at least 12.5 g/dL for donation; lower values risk donor anaemia and are deferred pending evaluation.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}

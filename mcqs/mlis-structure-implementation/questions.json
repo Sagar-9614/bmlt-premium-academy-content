@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "chapter_id": "mlis-structure-implementation",
+  "title": "Laboratory Information Systems: Structure and Implementation",
+  "subject_id": "mlaboratory_informatics",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "mlis-structure-implementation-q01",
+      "number": 227,
+      "stem": "Which standard is most associated with analyser connectivity?",
+      "options": [
+        "HL7",
+        "ASTM",
+        "DICOM",
+        "PDF"
+      ],
+      "correct_index": 1,
+      "explanation": "ASTM has a long history in clinical analyser interfaces; HL7 is also used.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mlis-structure-implementation-q02",
+      "number": 228,
+      "stem": "Accessioning means:",
+      "options": [
+        "Collecting the blood",
+        "Registering the specimen and assigning an identifier",
+        "Calibrating the analyser",
+        "Printing a bill"
+      ],
+      "correct_index": 1,
+      "explanation": "Accessioning gives the specimen its unique laboratory identity.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mlis-structure-implementation-q03",
+      "number": 229,
+      "stem": "Which is the best first step in LIS implementation?",
+      "options": [
+        "Buy the cheapest system",
+        "Document clinical and operational requirements",
+        "Train users",
+        "Go live"
+      ],
+      "correct_index": 1,
+      "explanation": "Requirements define what the system must do and how success will be measured.",
+      "bloom_level": "apply",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mlis-structure-implementation-q04",
+      "number": 230,
+      "stem": "A critical result is not flagged by the LIS. What is the main risk?",
+      "options": [
+        "A delayed clinical response",
+        "A billing error",
+        "A printer jam",
+        "A longer report"
+      ],
+      "correct_index": 0,
+      "explanation": "The clinician may not act promptly on a life-threatening result.",
+      "bloom_level": "evaluate",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mlis-structure-implementation-q05",
+      "number": 231,
+      "stem": "Which is a key downtime control?",
+      "options": [
+        "Shared passwords",
+        "A rehearsed manual reporting procedure",
+        "Ignoring results until the system returns",
+        "Deleting the queue"
+      ],
+      "correct_index": 1,
+      "explanation": "A written, stocked and rehearsed downtime procedure keeps care running.",
+      "bloom_level": "apply",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

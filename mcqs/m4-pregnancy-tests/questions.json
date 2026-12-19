@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "chapter_id": "m4-pregnancy-tests",
+  "title": "Pregnancy Tests and Related Disorders",
+  "subject_id": "mclinical_pathology",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "m4-pregnancy-tests-q01",
+      "number": 102,
+      "stem": "The hook effect in a urine hCG test causes:",
+      "options": [
+        "A false-positive result",
+        "A false-negative result at very high hCG concentrations",
+        "Cross-reactivity with LH",
+        "A raised specificity"
+      ],
+      "correct_index": 1,
+      "explanation": "Very high antigen concentrations saturate both capture and detection antibodies, preventing sandwich formation; dilution of the sample reveals the true positive result.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

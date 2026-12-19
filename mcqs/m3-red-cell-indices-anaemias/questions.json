@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "chapter_id": "m3-red-cell-indices-anaemias",
+  "title": "Red Cell Indices, Morphology and Anaemias",
+  "subject_id": "mhematology",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "m3-red-cell-indices-anaemias-q01",
+      "number": 81,
+      "stem": "A microcytic anaemia with a high RDW is most typical of:",
+      "options": [
+        "Thalassaemia trait",
+        "Iron deficiency anaemia",
+        "Anaemia of chronic disease",
+        "Aplastic anaemia"
+      ],
+      "correct_index": 1,
+      "explanation": "Iron deficiency typically raises the RDW because microcytic and normocytic cells coexist; thalassaemia trait usually has a normal RDW with a very low MCV.",
+      "bloom_level": "apply",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

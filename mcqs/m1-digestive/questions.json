@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "chapter_id": "m1-digestive",
+  "title": "Digestive System",
+  "subject_id": "m1-anatomy-physiology",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "m1-digestive-q01",
+      "number": 30,
+      "stem": "Intrinsic factor is secreted by:",
+      "options": [
+        "Chief cells",
+        "Parietal cells",
+        "G cells",
+        "Goblet cells"
+      ],
+      "correct_index": 1,
+      "explanation": "Parietal cells secrete hydrochloric acid and intrinsic factor; intrinsic factor is needed for vitamin B12 absorption.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "m1-digestive-q02",
+      "number": 31,
+      "stem": "The main function of bile salts in digestion is to:",
+      "options": [
+        "Hydrolyse triglycerides",
+        "Emulsify fat",
+        "Digest protein",
+        "Absorb glucose"
+      ],
+      "correct_index": 1,
+      "explanation": "Bile salts emulsify fat, increasing the surface area for pancreatic lipase.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "m1-digestive-q03",
+      "number": 32,
+      "stem": "Vitamin B12 is absorbed mainly in the:",
+      "options": [
+        "Duodenum",
+        "Jejunum",
+        "Terminal ileum",
+        "Colon"
+      ],
+      "correct_index": 2,
+      "explanation": "The B12-intrinsic factor complex is absorbed by receptors in the terminal ileum.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "m1-digestive-q04",
+      "number": 33,
+      "stem": "Most nutrient absorption occurs in the:",
+      "options": [
+        "Stomach",
+        "Small intestine",
+        "Large intestine",
+        "Oesophagus"
+      ],
+      "correct_index": 1,
+      "explanation": "Villi and microvilli of the small intestine provide a large surface area for absorption.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "m1-digestive-q05",
+      "number": 34,
+      "stem": "A patient with biliary obstruction is most likely to have:",
+      "options": [
+        "Raised unconjugated bilirubin with normal ALP",
+        "Raised conjugated bilirubin with raised ALP and GGT",
+        "Isolated low albumin",
+        "Low GGT"
+      ],
+      "correct_index": 1,
+      "explanation": "Obstruction impairs bile flow, causing conjugated hyperbilirubinaemia and reactive rises in ALP and GGT.",
+      "bloom_level": "analyze",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "m1-digestive-q06",
+      "number": 35,
+      "stem": "Which hormone stimulates gallbladder contraction and pancreatic enzyme secretion?",
+      "options": [
+        "Gastrin",
+        "Secretin",
+        "Cholecystokinin",
+        "Motilin"
+      ],
+      "correct_index": 2,
+      "explanation": "CCK is released from duodenal I cells in response to fat and protein and stimulates gallbladder contraction and pancreatic enzyme secretion.",
+      "bloom_level": "understand",
+      "tier": "B",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "chapter_id": "m2-renal-electrolytes-acidbase",
+  "title": "Renal Function, Electrolytes and Acid-Base Balance",
+  "subject_id": "mclinical_biochemistry",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "m2-renal-electrolytes-acidbase-q01",
+      "number": 69,
+      "stem": "The anion gap is calculated as:",
+      "options": [
+        "Na+ − (Cl− + HCO3−)",
+        "Na+ + Cl− − HCO3−",
+        "K+ − (Cl− + HCO3−)",
+        "Na+ − Cl− + HCO3−"
+      ],
+      "correct_index": 0,
+      "explanation": "The anion gap is the difference between the main measured cation and the main measured anions: Na+ − (Cl− + HCO3−).",
+      "bloom_level": "apply",
+      "tier": "A",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}

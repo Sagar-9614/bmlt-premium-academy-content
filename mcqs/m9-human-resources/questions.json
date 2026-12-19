@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "chapter_id": "m9-human-resources",
+  "title": "Human Resource Management and Training",
+  "subject_id": "mlaboratory_management",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "m9-human-resources-q01",
+      "number": 163,
+      "stem": "Competency of laboratory staff should be assessed at least:",
+      "options": [
+        "Once at recruitment only",
+        "Annually and after significant changes",
+        "Every five years",
+        "Only when an error occurs"
+      ],
+      "correct_index": 1,
+      "explanation": "Accreditation standards require initial and ongoing competency assessment, typically annually, and after new methods, instruments or prolonged absence.",
+      "bloom_level": "apply",
+      "tier": "A",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "chapter_id": "m2-enzymes-cardiac-endocrine",
+  "title": "Enzymes, Cardiac Markers and Endocrinology",
+  "subject_id": "mclinical_biochemistry",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "m2-enzymes-cardiac-endocrine-q01",
+      "number": 70,
+      "stem": "Which marker is most specific for myocardial injury?",
+      "options": [
+        "Total CK",
+        "AST",
+        "Lactate dehydrogenase",
+        "Cardiac troponin"
+      ],
+      "correct_index": 3,
+      "explanation": "Cardiac troponin I and T are expressed in cardiac muscle and are more specific than CK, AST or LDH.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}

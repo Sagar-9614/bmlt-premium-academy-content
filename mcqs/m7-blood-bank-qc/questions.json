@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "chapter_id": "m7-blood-bank-qc",
+  "title": "Quality Management and Regulatory Standards in Blood Banking",
+  "subject_id": "mblood_banking_transfusion",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "m7-blood-bank-qc-q01",
+      "number": 137,
+      "stem": "A look-back investigation in a blood bank is performed to:",
+      "options": [
+        "Check refrigerator temperature",
+        "Trace a transfusion-transmitted infection from donor to recipients",
+        "Audit staff training",
+        "Verify blood bag labels"
+      ],
+      "correct_index": 1,
+      "explanation": "Look-back traces a donor with a confirmed positive infectious disease test to previous recipients so that they can be informed, tested and treated.",
+      "bloom_level": "analyze",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

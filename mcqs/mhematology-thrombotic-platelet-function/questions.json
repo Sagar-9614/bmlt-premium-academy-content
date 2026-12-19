@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "chapter_id": "mhematology-thrombotic-platelet-function",
+  "title": "Thrombotic Disorders and Platelet Function Testing",
+  "subject_id": "mhematology",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "mhematology-thrombotic-platelet-function-q01",
+      "number": 91,
+      "stem": "Which inherited thrombophilia is caused by resistance to activated protein C?",
+      "options": [
+        "Prothrombin G20210A",
+        "Factor V Leiden",
+        "Antithrombin deficiency",
+        "Protein S deficiency"
+      ],
+      "correct_index": 1,
+      "explanation": "Factor V Leiden resists inactivation by activated protein C.",
+      "bloom_level": "remember",
+      "tier": "B",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mhematology-thrombotic-platelet-function-q02",
+      "number": 92,
+      "stem": "Antiphospholipid antibodies should be repeated after at least:",
+      "options": [
+        "1 week",
+        "4 weeks",
+        "12 weeks",
+        "1 year"
+      ],
+      "correct_index": 2,
+      "explanation": "Persistence is required for the diagnosis; repeat after at least 12 weeks.",
+      "bloom_level": "remember",
+      "tier": "B",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mhematology-thrombotic-platelet-function-q03",
+      "number": 93,
+      "stem": "HIT is caused by antibodies against:",
+      "options": [
+        "Heparin alone",
+        "Heparin-platelet factor 4 complexes",
+        "Platelet glycoprotein IIb/IIIa",
+        "Von Willebrand factor"
+      ],
+      "correct_index": 1,
+      "explanation": "The immune complex activates platelets and causes thrombosis.",
+      "bloom_level": "understand",
+      "tier": "B",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mhematology-thrombotic-platelet-function-q04",
+      "number": 94,
+      "stem": "PFA-100 measures:",
+      "options": [
+        "Platelet count",
+        "Closure time under high shear",
+        "Clot lysis",
+        "Factor VIII activity"
+      ],
+      "correct_index": 1,
+      "explanation": "The cartridge measures the time to occlude an aperture.",
+      "bloom_level": "remember",
+      "tier": "B",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mhematology-thrombotic-platelet-function-q05",
+      "number": 95,
+      "stem": "Which test assesses whole-blood clot strength and lysis?",
+      "options": [
+        "Aggregometry",
+        "Thromboelastography",
+        "PT",
+        "aPTT"
+      ],
+      "correct_index": 1,
+      "explanation": "TEG/ROTEM provides a global picture of clot formation and lysis.",
+      "bloom_level": "understand",
+      "tier": "B",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

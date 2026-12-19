@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "chapter_id": "m3-leucocytes",
+  "title": "White Blood Cells and Leucocyte Disorders",
+  "subject_id": "mhematology",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "m3-leucocytes-q01",
+      "number": 82,
+      "stem": "An absolute neutrophil count of 1.2 x 10^9/L is classified as:",
+      "options": [
+        "Normal",
+        "Neutrophilia",
+        "Neutropenia",
+        "Lymphocytosis"
+      ],
+      "correct_index": 2,
+      "explanation": "The lower limit of normal for adults is about 1.5 x 10^9/L; 1.2 x 10^9/L is mild neutropenia and warrants review of drugs, infection and marrow disease.",
+      "bloom_level": "apply",
+      "tier": "A",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}

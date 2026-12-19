@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "chapter_id": "mbasictech-spectrophotometry-chromatography",
+  "title": "Spectrophotometry and Chromatography",
+  "subject_id": "mbasic_laboratory_techniques",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "mbasictech-spectrophotometry-chromatography-q01",
+      "number": 217,
+      "stem": "Absorbance is directly proportional to:",
+      "options": [
+        "Path length and concentration",
+        "Wavelength only",
+        "Temperature only",
+        "Cuvette width only"
+      ],
+      "correct_index": 0,
+      "explanation": "A = εcl; both path length and concentration affect absorbance.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mbasictech-spectrophotometry-chromatography-q02",
+      "number": 218,
+      "stem": "Which cuvette is suitable for UV measurements?",
+      "options": [
+        "Glass",
+        "Quartz",
+        "Polystyrene",
+        "Any plastic"
+      ],
+      "correct_index": 1,
+      "explanation": "Quartz transmits UV light; ordinary glass and plastic absorb it.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mbasictech-spectrophotometry-chromatography-q03",
+      "number": 219,
+      "stem": "Flame photometry is commonly used to measure:",
+      "options": [
+        "Sodium and potassium",
+        "Glucose",
+        "Creatinine",
+        "Haemoglobin"
+      ],
+      "correct_index": 0,
+      "explanation": "Sodium and potassium emit strongly in a flame and are measured by emission photometry.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mbasictech-spectrophotometry-chromatography-q04",
+      "number": 220,
+      "stem": "In HPLC, retention time is:",
+      "options": [
+        "The time from injection to detection",
+        "The column length",
+        "The flow rate",
+        "The peak height"
+      ],
+      "correct_index": 0,
+      "explanation": "Retention time is the elapsed time between injection and detection of a component.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mbasictech-spectrophotometry-chromatography-q05",
+      "number": 221,
+      "stem": "A calibration curve bends at high concentration. This is most likely due to:",
+      "options": [
+        "Too few samples",
+        "Stray light or detector saturation",
+        "A dirty cuvette only",
+        "Wrong units"
+      ],
+      "correct_index": 1,
+      "explanation": "Non-linearity at high absorbance commonly reflects stray light or detector saturation.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

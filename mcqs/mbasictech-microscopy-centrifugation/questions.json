@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "chapter_id": "mbasictech-microscopy-centrifugation",
+  "title": "Microscopy and Centrifugation",
+  "subject_id": "mbasic_laboratory_techniques",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "mbasictech-microscopy-centrifugation-q01",
+      "number": 212,
+      "stem": "Which factor most directly limits microscope resolution?",
+      "options": [
+        "Eyepiece colour",
+        "Numerical aperture",
+        "Stage size",
+        "Lamp brightness alone"
+      ],
+      "correct_index": 1,
+      "explanation": "Resolution is approximately 0.61λ/NA; a higher NA improves it.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mbasictech-microscopy-centrifugation-q02",
+      "number": 213,
+      "stem": "Phase-contrast microscopy is especially useful for:",
+      "options": [
+        "Stained tissue sections",
+        "Unstained living cells",
+        "Electron-dense viruses",
+        "Bone specimens"
+      ],
+      "correct_index": 1,
+      "explanation": "Phase contrast converts refractive index differences into visible contrast in unstained cells.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mbasictech-microscopy-centrifugation-q03",
+      "number": 214,
+      "stem": "RCF is proportional to which power of rpm?",
+      "options": [
+        "First",
+        "Second",
+        "Third",
+        "Square root"
+      ],
+      "correct_index": 1,
+      "explanation": "RCF is proportional to rpm squared.",
+      "bloom_level": "apply",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mbasictech-microscopy-centrifugation-q04",
+      "number": 215,
+      "stem": "In isopycnic centrifugation, particles stop moving when:",
+      "options": [
+        "They reach the bottom",
+        "Their density equals the gradient density",
+        "The rotor stops",
+        "The tube is full"
+      ],
+      "correct_index": 1,
+      "explanation": "At isopycnic equilibrium, particles band at their buoyant density.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mbasictech-microscopy-centrifugation-q05",
+      "number": 216,
+      "stem": "What is the first action if a centrifuge vibrates strongly?",
+      "options": [
+        "Increase speed",
+        "Stop it and check the balance and tube seating",
+        "Open the lid",
+        "Add more tubes"
+      ],
+      "correct_index": 1,
+      "explanation": "Stop, inspect and correct the cause before restarting.",
+      "bloom_level": "apply",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

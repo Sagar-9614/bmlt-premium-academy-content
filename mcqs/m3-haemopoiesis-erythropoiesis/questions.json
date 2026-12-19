@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "chapter_id": "m3-haemopoiesis-erythropoiesis",
+  "title": "Haemopoiesis and Erythropoiesis",
+  "subject_id": "mhematology",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "m3-haemopoiesis-erythropoiesis-q01",
+      "number": 79,
+      "stem": "A raised reticulocyte count in anaemia most directly indicates:",
+      "options": [
+        "Reduced red cell survival",
+        "Increased bone marrow erythropoietic activity",
+        "Iron overload",
+        "A haemoglobin variant"
+      ],
+      "correct_index": 1,
+      "explanation": "Reticulocytes are newly released red cells; a raised count shows the marrow is responding, whereas a low count suggests hypoproduction.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}

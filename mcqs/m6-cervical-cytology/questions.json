@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "chapter_id": "m6-cervical-cytology",
+  "title": "Cervical Cytology and Bethesda Reporting",
+  "subject_id": "mcytology",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "m6-cervical-cytology-q01",
+      "number": 129,
+      "stem": "A cervical smear reported as HSIL should be managed with:",
+      "options": [
+        "Repeat smear in three years",
+        "Colposcopy and biopsy",
+        "Antibiotics",
+        "No action"
+      ],
+      "correct_index": 1,
+      "explanation": "HSIL carries a significant risk of high-grade dysplasia or invasive cancer and requires colposcopic evaluation with biopsy and appropriate treatment.",
+      "bloom_level": "apply",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "chapter_id": "m2-tdm-toxicology",
+  "title": "Therapeutic Drug Monitoring and Toxicology",
+  "subject_id": "mclinical_biochemistry",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "m2-tdm-toxicology-q01",
+      "number": 71,
+      "stem": "A trough drug level should be collected:",
+      "options": [
+        "Immediately after the dose",
+        "Just before the next dose",
+        "At the expected peak",
+        "At any random time"
+      ],
+      "correct_index": 1,
+      "explanation": "A trough is collected just before the next dose, when the drug concentration is lowest and most reproducible.",
+      "bloom_level": "apply",
+      "tier": "A",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}

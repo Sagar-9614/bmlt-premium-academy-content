@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "chapter_id": "m5-sterilisation-media",
+  "title": "Sterilisation, Disinfection and Culture Media",
+  "subject_id": "mmicrobiology",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "m5-sterilisation-media-q01",
+      "number": 110,
+      "stem": "The standard autoclave cycle for routine media is:",
+      "options": [
+        "100 degrees C at atmospheric pressure for 30 minutes",
+        "121 degrees C at 15 psi for 15 minutes",
+        "160 degrees C for 2 hours",
+        "134 degrees C at 30 psi for 3 minutes"
+      ],
+      "correct_index": 1,
+      "explanation": "Moist heat at 121 degrees C (15 psi) for 15 minutes kills spores; 134 degrees C cycles are used for rapid instrument sterilisation, and dry heat requires 160-170 degrees C for 2 hours.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}

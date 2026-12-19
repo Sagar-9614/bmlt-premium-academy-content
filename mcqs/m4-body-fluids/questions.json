@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "chapter_id": "m4-body-fluids",
+  "title": "Body Fluid Examination: CSF, Pleural, Peritoneal and Synovial",
+  "subject_id": "mclinical_pathology",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "m4-body-fluids-q01",
+      "number": 100,
+      "stem": "Xanthochromia in cerebrospinal fluid most strongly indicates:",
+      "options": [
+        "Recent subarachnoid haemorrhage",
+        "Bacterial meningitis",
+        "Multiple sclerosis",
+        "Traumatic tap only"
+      ],
+      "correct_index": 0,
+      "explanation": "Yellow discolouration from bilirubin persists after red cells are cleared and suggests bleeding that occurred hours earlier; a traumatic tap usually clears between tubes.",
+      "bloom_level": "analyze",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

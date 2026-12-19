@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "chapter_id": "mlabmath-statistics-reference",
+  "title": "Descriptive Statistics and Reference Intervals",
+  "subject_id": "mlab_mathematics_statistics",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "mlabmath-statistics-reference-q01",
+      "number": 202,
+      "stem": "Which statistic is most affected by a single extreme outlier?",
+      "options": [
+        "Median",
+        "Mean",
+        "Mode",
+        "Interquartile range"
+      ],
+      "correct_index": 1,
+      "explanation": "The mean uses every value, so an extreme value pulls it strongly.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mlabmath-statistics-reference-q02",
+      "number": 203,
+      "stem": "A CV of 5% means:",
+      "options": [
+        "SD is 5% of the mean",
+        "Mean is 5% of the SD",
+        "The result is 5% inaccurate",
+        "5% of samples are abnormal"
+      ],
+      "correct_index": 0,
+      "explanation": "CV expresses SD as a percentage of the mean.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mlabmath-statistics-reference-q03",
+      "number": 204,
+      "stem": "A reference interval usually covers:",
+      "options": [
+        "50% of healthy people",
+        "95% of healthy people",
+        "95% of patients",
+        "All healthy people"
+      ],
+      "correct_index": 1,
+      "explanation": "The central 95% is the conventional reference interval.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mlabmath-statistics-reference-q04",
+      "number": 205,
+      "stem": "Which measure falls when prevalence falls, if sensitivity and specificity are unchanged?",
+      "options": [
+        "Sensitivity",
+        "Specificity",
+        "Positive predictive value",
+        "Likelihood ratio"
+      ],
+      "correct_index": 2,
+      "explanation": "PPV depends on prevalence; fewer true positives among positives lowers PPV.",
+      "bloom_level": "analyze",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mlabmath-statistics-reference-q05",
+      "number": 206,
+      "stem": "Which is the best first step before establishing a reference interval?",
+      "options": [
+        "Collect patient samples from the ward",
+        "Define the reference population and exclusion criteria",
+        "Calculate the mean",
+        "Remove all high values"
+      ],
+      "correct_index": 1,
+      "explanation": "The population definition determines whether the interval is valid.",
+      "bloom_level": "evaluate",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

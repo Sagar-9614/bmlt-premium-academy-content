@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "chapter_id": "mintro-specimen-collection",
+  "title": "Specimen Collection and Patient Preparation",
+  "subject_id": "mintroduction_mls",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "mintro-specimen-collection-q01",
+      "number": 192,
+      "stem": "Which tube is used for coagulation tests?",
+      "options": [
+        "Lavender EDTA",
+        "Light blue sodium citrate",
+        "Grey fluoride-oxalate",
+        "Green heparin"
+      ],
+      "correct_index": 1,
+      "explanation": "Citrate binds calcium reversibly and preserves clotting factors for PT and APTT.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mintro-specimen-collection-q02",
+      "number": 193,
+      "stem": "Why should tubes be labelled at the bedside?",
+      "options": [
+        "To save time later",
+        "To link the specimen to the patient at the moment of collection",
+        "To avoid using a computer",
+        "To keep the label warm"
+      ],
+      "correct_index": 1,
+      "explanation": "Bedside labelling is the strongest defence against misidentification.",
+      "bloom_level": "apply",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mintro-specimen-collection-q03",
+      "number": 194,
+      "stem": "A prolonged tourniquet time is most likely to falsely raise which analyte?",
+      "options": [
+        "Sodium",
+        "Potassium",
+        "Chloride",
+        "Bicarbonate"
+      ],
+      "correct_index": 1,
+      "explanation": "Venous stasis and cellular leakage increase potassium; it also raises lactate and protein.",
+      "bloom_level": "apply",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mintro-specimen-collection-q04",
+      "number": 195,
+      "stem": "Which specimen is preferred for a fasting glucose test?",
+      "options": [
+        "Serum or fluoride-oxalate plasma collected after 8–12 hours fasting",
+        "Random urine",
+        "Whole blood in EDTA left at room temperature",
+        "Serum collected after a meal"
+      ],
+      "correct_index": 0,
+      "explanation": "Fasting serum or fluoride-oxalate plasma prevents glycolysis and reflects the fasting state.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "mintro-specimen-collection-q05",
+      "number": 196,
+      "stem": "What is the correct action for an unlabelled specimen received in the laboratory?",
+      "options": [
+        "Label it from the request form",
+        "Reject it and request a repeat",
+        "Analyse it and label later",
+        "Store it indefinitely"
+      ],
+      "correct_index": 1,
+      "explanation": "The laboratory cannot verify identity after collection; the specimen must be rejected and recollected.",
+      "bloom_level": "evaluate",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

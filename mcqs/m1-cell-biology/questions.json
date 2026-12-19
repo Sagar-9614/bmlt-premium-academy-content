@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "chapter_id": "m1-cell-biology",
+  "title": "Cell Biology",
+  "subject_id": "m1-anatomy-physiology",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "m1-cell-biology-q01",
+      "number": 1,
+      "stem": "Which organelle is the principal site of ATP production by oxidative phosphorylation?",
+      "options": [
+        "Golgi apparatus",
+        "Mitochondrion",
+        "Lysosome",
+        "Smooth endoplasmic reticulum"
+      ],
+      "correct_index": 1,
+      "explanation": "Mitochondria contain the electron transport chain and ATP synthase; oxidative phosphorylation produces most cellular ATP.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "m1-cell-biology-q02",
+      "number": 2,
+      "stem": "The basic structural framework of the plasma membrane is a:",
+      "options": [
+        "Single layer of protein",
+        "Phospholipid bilayer",
+        "Cellulose wall",
+        "Network of microtubules"
+      ],
+      "correct_index": 1,
+      "explanation": "The fluid-mosaic model describes a phospholipid bilayer with embedded proteins, cholesterol and carbohydrates.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "m1-cell-biology-q03",
+      "number": 3,
+      "stem": "Movement of water across a semipermeable membrane from a region of lower solute concentration to a region of higher solute concentration is called:",
+      "options": [
+        "Diffusion",
+        "Osmosis",
+        "Facilitated diffusion",
+        "Phagocytosis"
+      ],
+      "correct_index": 1,
+      "explanation": "Osmosis is the net movement of water down its concentration gradient across a selectively permeable membrane.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "m1-cell-biology-q04",
+      "number": 4,
+      "stem": "DNA replication occurs during which phase of the cell cycle?",
+      "options": [
+        "G1 phase",
+        "S phase",
+        "G2 phase",
+        "M phase"
+      ],
+      "correct_index": 1,
+      "explanation": "S phase is the synthesis phase, when each chromosome is replicated to produce two sister chromatids.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "id": "m1-cell-biology-q05",
+      "number": 5,
+      "stem": "The sodium-potassium ATPase is an example of:",
+      "options": [
+        "Simple diffusion",
+        "Primary active transport",
+        "Facilitated diffusion",
+        "Osmosis"
+      ],
+      "correct_index": 1,
+      "explanation": "It hydrolyses ATP directly to move three sodium ions out and two potassium ions into the cell against their gradients.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "id": "m1-cell-biology-q06",
+      "number": 6,
+      "stem": "Which feature best distinguishes apoptosis from necrosis?",
+      "options": [
+        "Cellular swelling with membrane rupture",
+        "Controlled, energy-dependent cell death with minimal inflammation",
+        "Always caused by ischaemia",
+        "Release of large amounts of intracellular enzymes"
+      ],
+      "correct_index": 1,
+      "explanation": "Apoptosis is programmed and ATP-dependent, produces apoptotic bodies and usually evokes little inflammation. Necrosis is pathological and associated with swelling, rupture and inflammation.",
+      "bloom_level": "analyze",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

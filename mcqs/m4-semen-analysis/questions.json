@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "chapter_id": "m4-semen-analysis",
+  "title": "Semen Analysis and Fertility Testing",
+  "subject_id": "mclinical_pathology",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "m4-semen-analysis-q01",
+      "number": 101,
+      "stem": "The WHO 2021 lower reference limit for sperm concentration is:",
+      "options": [
+        "10 million/mL",
+        "15 million/mL",
+        "16 million/mL",
+        "20 million/mL"
+      ],
+      "correct_index": 2,
+      "explanation": "The WHO 6th edition lower fifth-centile reference limit is 16 million spermatozoa per mL; values below this do not by themselves prove infertility.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "chapter_id": "m5-gram-positive-cocci",
+  "title": "Gram-Positive Cocci",
+  "subject_id": "mmicrobiology",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "m5-gram-positive-cocci-q01",
+      "number": 112,
+      "stem": "A Gram-positive coccus that is catalase-positive and coagulase-positive is most likely:",
+      "options": [
+        "Staphylococcus epidermidis",
+        "Staphylococcus aureus",
+        "Streptococcus pyogenes",
+        "Enterococcus faecalis"
+      ],
+      "correct_index": 1,
+      "explanation": "S. aureus is the only commonly encountered Staphylococcus that is coagulase-positive; coagulase-negative species include S. epidermidis and S. saprophyticus.",
+      "bloom_level": "apply",
+      "tier": "A",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}

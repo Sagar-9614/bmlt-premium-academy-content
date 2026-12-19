@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "chapter_id": "m9-intro-lab-management",
+  "title": "Introduction to Laboratory Management and Organisation",
+  "subject_id": "mlaboratory_management",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "m9-intro-lab-management-q01",
+      "number": 161,
+      "stem": "The primary responsibility of a laboratory manager is to:",
+      "options": [
+        "Maximise test volume at any cost",
+        "Ensure quality, safety and efficient service delivery",
+        "Perform every test personally",
+        "Purchase the cheapest reagents"
+      ],
+      "correct_index": 1,
+      "explanation": "Management balances quality, safety, timeliness and cost; volume alone is not a goal if accuracy or safety is compromised.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}

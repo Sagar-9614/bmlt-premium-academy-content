@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "chapter_id": "m5-mycobacteria-spirochetes",
+  "title": "Mycobacteria, Spirochaetes and Atypical Bacteria",
+  "subject_id": "mmicrobiology",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "m5-mycobacteria-spirochetes-q01",
+      "number": 114,
+      "stem": "Ziehl-Neelsen staining of sputum is used to detect:",
+      "options": [
+        "Acid-fast bacilli",
+        "Gram-negative bacilli",
+        "Fungal spores",
+        "Viral inclusions"
+      ],
+      "correct_index": 0,
+      "explanation": "Mycolic acid in the mycobacterial cell wall retains carbol fuchsin after acid-alcohol, so AFB appear red against a blue background.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}

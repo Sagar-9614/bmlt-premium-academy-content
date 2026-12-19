@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "chapter_id": "m7-collection-processing",
+  "title": "Blood Collection, Processing and Storage",
+  "subject_id": "mblood_banking_transfusion",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "m7-collection-processing-q01",
+      "number": 131,
+      "stem": "Packed red cells are stored at:",
+      "options": [
+        "-30 degrees C",
+        "2-6 degrees C",
+        "20-24 degrees C with agitation",
+        "37 degrees C"
+      ],
+      "correct_index": 1,
+      "explanation": "Red cells are stored at 2-6 degrees C; platelets require 20-24 degrees C with continuous agitation, and fresh frozen plasma is stored at -30 degrees C or colder.",
+      "bloom_level": "remember",
+      "tier": "A",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}

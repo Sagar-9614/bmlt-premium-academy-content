@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "chapter_id": "m8-intro-immunology",
+  "title": "Introduction to Immunology and Immune Cells",
+  "subject_id": "mimmunology_serology",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "m8-intro-immunology-q01",
+      "number": 148,
+      "stem": "Antigen-presenting cells present exogenous peptides to CD4 T cells using:",
+      "options": [
+        "MHC class I",
+        "MHC class II",
+        "CD40",
+        "Fc receptors"
+      ],
+      "correct_index": 1,
+      "explanation": "Exogenous antigens are processed in endosomes and loaded onto MHC class II for presentation to CD4 helper T cells; endogenous antigens use MHC class I and CD8 T cells.",
+      "bloom_level": "understand",
+      "tier": "A",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

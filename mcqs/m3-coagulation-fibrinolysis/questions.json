@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "chapter_id": "m3-coagulation-fibrinolysis",
+  "title": "Coagulation, Fibrinolysis and Anticoagulant Therapy",
+  "subject_id": "mhematology",
+  "note": "Starter questions from the bundled bank. Add more with any AI using README.md.",
+  "questions": [
+    {
+      "id": "m3-coagulation-fibrinolysis-q01",
+      "number": 84,
+      "stem": "The prothrombin time is used to monitor:",
+      "options": [
+        "Unfractionated heparin",
+        "Warfarin therapy",
+        "Aspirin therapy",
+        "Thrombolytic therapy"
+      ],
+      "correct_index": 1,
+      "explanation": "PT reflects the extrinsic and common pathways and is sensitive to vitamin K-dependent factors, so it is used to monitor warfarin; aPTT is used for unfractionated heparin.",
+      "bloom_level": "apply",
+      "tier": "A",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}
